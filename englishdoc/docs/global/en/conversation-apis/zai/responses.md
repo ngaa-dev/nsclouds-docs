@@ -1,0 +1,25 @@
+# Responses
+
+### 1. Overview
+
+Z.AI exposes Responses capabilities in this environment.
+
+{% hint style="success" %}
+This endpoint provides an OpenAI-compatible Responses path. Actual parameter support may vary by vendor and model.
+{% endhint %}
+
+**Supported models：**
+
+* `glm-5.3`
+
+### 2. Session Stickiness
+
+{% hint style="info" %}
+To ensure concurrent resource availability, the backend uses multi-account load balancing. To improve cache hit rates in multi-turn conversation mode, include the HTTP request header X-Session-Id with a random string in your request, keeping it unchanged within the same session. The platform will preferentially route requests to the same backend account.
+{% endhint %}
+
+### 3. API Details
+
+{% openapi-operation spec="zai-en-global" path="/v1/responses" method="post" %}
+[OpenAPI zai-en-global](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/global/en/zai.bundled.yaml)
+{% endopenapi-operation %}
