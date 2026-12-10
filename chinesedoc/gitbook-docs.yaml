@@ -37,9 +37,9 @@ site:
           key: space-5
           title: 管理API
           path: api-reference-1
+          draft: true
           content:
             directory: ./api-reference/api-reference-1
-            language: zh
     - type: section
       key: section-3
       title: 账号用户指南
