@@ -1,0 +1,30 @@
+# Management API
+
+Connect model usage with financial operations. The NewStream Management API brings consumption records, usage summaries, and account balances into your business systems, giving your team a unified view of model spending and account funds.
+
+## Available endpoints
+
+| Endpoint | Method | Path |
+| --- | --- | --- |
+| [Consumption records](consumptions.md) | GET or POST | `/open-api/ai/v1/billing/consumptions` |
+| [Usage summary](usage.md) | GET or POST | `/open-api/ai/v1/billing/usage` |
+| [Account balance](balance.md) | GET or POST | `/open-api/account/v1/balance` |
+
+## Account scope
+
+| Identity at the time of the request | Account queried |
+| --- | --- |
+| Administrator of the current team | The current team's financial account |
+| User without a team, regular team member, or read-only member | The user's own financial account |
+
+Historical queries also use your identity at the time of the API request. After a team or role change, subsequent requests use the new account scope. Consumption records and usage summaries cover all API Keys in that account. To filter by a specific Key, supply its public identifier as `app_key_id`. Balance queries return the account's shared funds.
+
+## Get started
+
+Create an API Token in the console and read the [request structure](request.md). All endpoints support GET and POST and return JSON. Replace the placeholder `https://api.example.com` in examples with your actual endpoint.
+
+* [Consumption records](consumptions.md): inspect the model, Token usage, and settled amount for individual calls.
+* [Usage summary](usage.md): review spending and settlement by API Key, hour, or calendar day.
+* [Account balance](balance.md): retrieve a snapshot of the balance, credit limit, and outstanding credit usage.
+
+See [response structure](response.md) and [status codes](errors.md) for response handling and troubleshooting.

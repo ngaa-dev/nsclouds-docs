@@ -30,6 +30,13 @@ site:
           default: true
           content:
             directory: ./docs/global/en
+        - type: space
+          key: space-5
+          title: Management API
+          path: api-reference-1
+          content:
+            directory: ./api-reference/api-reference-1
+            language: en
     - type: section
       key: section-3
       title: Account Management User Manual
