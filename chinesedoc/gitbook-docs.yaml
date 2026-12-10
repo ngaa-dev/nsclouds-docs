@@ -37,7 +37,6 @@ site:
           key: space-5
           title: 管理API
           path: api-reference-1
-          draft: true
           content:
             directory: ./api-reference/api-reference-1
     - type: section
