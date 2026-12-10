@@ -28,7 +28,7 @@ icon: square-github
 
 访问[**财务概览页面**](https://console.nsclouds.com/finance/overview)，完成账户充值。付款方式支持支付宝、微信和对公账户<br>
 
-<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

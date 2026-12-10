@@ -15,8 +15,6 @@ icon: sunglasses
 ### 实名认证
 
 访问[**代理中心页面**](https://console.nsclouds.com/agent/center)，未实名认证账号先参考[**实名认证**](shi-ming-ren-zheng.md) **。**
-
-
 {% endstep %}
 
 {% step %}
@@ -24,7 +22,7 @@ icon: sunglasses
 
 根据所需的信息填写，提交申请；
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
