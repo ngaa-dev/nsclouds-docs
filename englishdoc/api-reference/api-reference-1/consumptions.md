@@ -1,4 +1,8 @@
-# Consumption records
+---
+description: Trace models, Token usage, and settled amounts for individual requests.
+---
+
+# Query consumption records
 
 Query each consumption record by the start time of the model request, including its model, Token usage, and settled amount.
 
@@ -49,7 +53,7 @@ Fields within `usage` follow. Unknown quantities are null; known zero quantities
 | `promptTokensDetails.cachedTokens` | int64 or null | Cached input Tokens. |
 | `completionTokensDetails.reasoningTokens` | int64 or null | Reasoning Tokens within the output. |
 
-See [response structure](response.md) for amount precision and int64 encoding.
+See [response format](response.md) for amount precision and int64 encoding.
 
 ## Request examples
 

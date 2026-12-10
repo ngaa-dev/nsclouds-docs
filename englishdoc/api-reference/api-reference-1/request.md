@@ -1,4 +1,8 @@
-# Request structure
+---
+description: Configure API Token authentication, request formats, pagination, and query time ranges.
+---
+
+# Integration guide
 
 ## Endpoint and format
 

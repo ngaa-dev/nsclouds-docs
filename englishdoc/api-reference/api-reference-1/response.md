@@ -1,4 +1,8 @@
-# Response structure
+---
+description: Understand the response envelope, monetary precision, timestamps, and paginated results.
+---
+
+# Response format
 
 ## Common response fields
 

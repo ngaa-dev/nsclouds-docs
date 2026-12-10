@@ -1,9 +1,18 @@
 # Table of contents
 
-* [Management API](README.md)
-* [Request structure](request.md)
-* [Response structure](response.md)
-* [Status codes](errors.md)
-* [Consumption records](consumptions.md)
-* [Usage summary](usage.md)
-* [Account balance](balance.md)
+* [Management API overview](README.md)
+
+## Integration
+
+* [Integration guide](request.md)
+* [Response format](response.md)
+* [Status codes and error handling](errors.md)
+
+## Consumption and usage
+
+* [Query consumption records](consumptions.md)
+* [Query usage summaries](usage.md)
+
+## Account funds
+
+* [Query account balance](balance.md)

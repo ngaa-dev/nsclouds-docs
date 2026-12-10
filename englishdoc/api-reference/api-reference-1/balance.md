@@ -1,4 +1,8 @@
-# Account balance
+---
+description: Retrieve a snapshot of account balance, total credit limit, and outstanding credit usage.
+---
+
+# Query account balance
 
 Query the current account's balance, total credit limit, and outstanding credit usage. The response describes shared account funds; see [account scope](README.md#account-scope).
 
@@ -24,7 +28,7 @@ Fields are directly under `data`. No `list` or `total` is returned.
 
 Amounts are strings with exactly 10 decimal places; zero is `"0.0000000000"`. Top-ups first repay used credit, and the remainder becomes account balance.
 
-This endpoint returns an account snapshot at query time. Historical query ranges and delay boundaries in [time limits](request.md#time-zones-and-query-limits) do not apply. The snapshot time does not mean all earlier consumption has already been reflected in the account. A missing or unavailable account returns business code `1030100007`. See [response structure](response.md) for int64 encoding.
+This endpoint returns an account snapshot at query time. Historical query ranges and delay boundaries in [time limits](request.md#time-zones-and-query-limits) do not apply. The snapshot time does not mean all earlier consumption has already been reflected in the account. A missing or unavailable account returns business code `1030100007`. See [response format](response.md) for int64 encoding.
 
 ## Request examples
 

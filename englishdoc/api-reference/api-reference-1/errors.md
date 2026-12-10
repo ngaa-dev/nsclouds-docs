@@ -1,4 +1,8 @@
-# Status codes
+---
+description: Diagnose failures and adjust requests using HTTP and business status codes.
+---
+
+# Status codes and error handling
 
 ## HTTP status
 

@@ -1,4 +1,8 @@
-# Usage summary
+---
+description: Review request counts, settlements, and spending by API Key, hour, or calendar day.
+---
+
+# Query usage summaries
 
 Return request counts, settlement counts, and total spending grouped by the selected hour or calendar day, API Key, and currency. When `app_key_id` is omitted, each Key is listed separately.
 
@@ -32,7 +36,7 @@ Fields below are in `data.list[]`.
 | `isFinal` | boolean | True when the spending amount for this summary has been settled and posted; false otherwise. |
 | `amount` | string | Total spending, with exactly 10 decimal places. |
 
-`data.total` counts groups at the selected granularity. See [response structure](response.md) for int64 encoding and pagination consistency.
+`data.total` counts groups at the selected granularity. See [response format](response.md) for int64 encoding and pagination consistency.
 
 ## Request examples
 

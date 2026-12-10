@@ -1,6 +1,20 @@
-# Management API
+---
+description: Connect consumption records, usage analytics, and account funds in a unified view of model operations.
+---
+
+# Management API overview
 
 Connect model usage with financial operations. The NewStream Management API brings consumption records, usage summaries, and account balances into your business systems, giving your team a unified view of model spending and account funds.
+
+## From individual calls to account funds
+
+The Management API connects request-level records, periodic usage, and shared account funds through a consistent query interface for day-to-day model operations.
+
+| Scenario | Capability |
+| --- | --- |
+| Reconciliation and investigation | Locate a call by request identifier and verify its model, Token usage, and posted amount. |
+| Usage analysis and cost management | Review request volumes, settlements, and spending trends by API Key, hour, or calendar day. |
+| Account funds monitoring | Read the balance, credit limit, and outstanding credit usage to understand the current funding position. |
 
 ## Available endpoints
 
@@ -21,10 +35,16 @@ Historical queries also use your identity at the time of the API request. After 
 
 ## Get started
 
-Create an API Token in the console and read the [request structure](request.md). All endpoints support GET and POST and return JSON. Replace the placeholder `https://api.example.com` in examples with your actual endpoint.
+For your first integration:
+
+1. Create and save an API Token under **Account & Security → API Permissions** in the console.
+2. Read the [integration guide](request.md) to confirm authentication, API time zones, and query limits.
+3. Select an endpoint for your scenario and handle results using the [response format](response.md).
+
+All endpoints support GET and POST and return JSON. Replace the placeholder `https://api.example.com` in examples with your actual endpoint.
 
 * [Consumption records](consumptions.md): inspect the model, Token usage, and settled amount for individual calls.
 * [Usage summary](usage.md): review spending and settlement by API Key, hour, or calendar day.
 * [Account balance](balance.md): retrieve a snapshot of the balance, credit limit, and outstanding credit usage.
 
-See [response structure](response.md) and [status codes](errors.md) for response handling and troubleshooting.
+See [response format](response.md) and [status codes and error handling](errors.md) for response handling and troubleshooting.
