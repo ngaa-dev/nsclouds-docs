@@ -33,12 +33,21 @@ site:
           content:
             directory: ./docs/cn/zh
             language: zh
+    - type: section
+      key: section-5
+      title: 管理API手册
+      path: management-api
+      description: 模型服务消费明细、用量汇总与账户资金查询指南。
+      icon: book-open
+      children:
         - type: space
           key: space-5
-          title: 管理API
-          path: api-reference-1
+          title: 管理API手册
+          path: management-api
+          default: true
           content:
-            directory: ./api-reference/api-reference-1
+            directory: ./management-api
+            language: zh
     - type: section
       key: section-3
       title: 账号用户指南
