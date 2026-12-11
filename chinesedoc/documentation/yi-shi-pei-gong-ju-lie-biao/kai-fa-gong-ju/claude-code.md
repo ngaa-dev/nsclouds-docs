@@ -1,12 +1,8 @@
 ---
-icon: ../../.gitbook/assets/claude-code-logo.svg
+icon: claude
 ---
 
 # Claude Code
-
-<!-- 官方品牌图标来源：https://claude.com/icon.svg -->
-
-<img src="../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code 官方图标" width="64">
 
 如果你已经安装了 Claude Code，只需修改以下环境变量即可。API Key 在 <https://aillm.nscloud.ai> 中获取（以 deepseek 为例）。
 

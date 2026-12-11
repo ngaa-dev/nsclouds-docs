@@ -1,12 +1,12 @@
 ---
-icon: ../../.gitbook/assets/opencode-logo.png
+icon: terminal
 ---
 
 # OpenCode
 
 <!-- 官方品牌图标来源：https://opencode.ai/favicon-96x96-v3.png -->
 
-<img src="../../.gitbook/assets/opencode-logo.png" alt="OpenCode 官方图标" width="64">
+<figure><img src="../../.gitbook/assets/opencode-logo.png" alt="OpenCode 官方图标" width="64"><figcaption></figcaption></figure>
 
 OpenCode 是一个开源 AI 编程助手，提供终端、网页等运行形式。
 

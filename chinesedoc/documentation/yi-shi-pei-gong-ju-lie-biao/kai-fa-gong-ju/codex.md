@@ -1,12 +1,8 @@
 ---
-icon: ../../.gitbook/assets/codex-logo.svg
+icon: openai
 ---
 
 # Codex
-
-<!-- 官方品牌图标来源：https://cdn.oaistatic.com/assets/favicon-l4nq08hd.svg -->
-
-<img src="../../.gitbook/assets/codex-logo.svg" alt="Codex 官方图标" width="64">
 
 Codex 是 OpenAI 推出的 AI 编程助手，通过网关 Responses 协议与模型交互，新流云 AI 网关原生支持该格式。
 
