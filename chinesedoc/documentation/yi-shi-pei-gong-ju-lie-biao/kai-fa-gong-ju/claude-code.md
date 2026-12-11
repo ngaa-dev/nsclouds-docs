@@ -1,8 +1,12 @@
 ---
-icon: terminal
+icon: ../../.gitbook/assets/claude-code-logo.svg
 ---
 
 # Claude Code
+
+<!-- 官方品牌图标来源：https://claude.com/icon.svg -->
+
+<img src="../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code 官方图标" width="64">
 
 如果你已经安装了 Claude Code，只需修改以下环境变量即可。API Key 在 <https://aillm.nscloud.ai> 中获取（以 deepseek 为例）。
 
@@ -12,7 +16,7 @@ icon: terminal
 
 ```bash
 export ANTHROPIC_BASE_URL="https://aillm.nscloud.ai/v1"
-export ANTHROPIC_AUTH_TOKEN="<你的 DeepSeek API Key>"
+export ANTHROPIC_AUTH_TOKEN="<你的网关 API Key>"
 export ANTHROPIC_MODEL="deepseek-flash[1m]"
 export ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
 export ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
@@ -28,7 +32,7 @@ PowerShell 中执行：
 
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://aillm.nscloud.ai/v1"
-$env:ANTHROPIC_AUTH_TOKEN="<你的 DeepSeek API Key>"
+$env:ANTHROPIC_AUTH_TOKEN="<你的网关 API Key>"
 $env:ANTHROPIC_MODEL="deepseek-flash[1m]"
 $env:ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
 $env:ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
@@ -45,6 +49,10 @@ cd /path/to/my-project
 claude
 ```
 
+{% hint style="info" %}
+以上命令仅对当前终端会话及其启动的程序生效。需要长期使用时，Linux / macOS 可将 `export` 配置写入所用 Shell 的启动文件（如 `~/.bashrc` 或 `~/.zshrc`）；Windows 可在系统的用户环境变量中添加对应变量，然后重新打开终端。
+{% endhint %}
+
 ## 3、从零安装 Claude Code
 
 {% stepper %}
@@ -57,17 +65,23 @@ claude
 winget install OpenJS.NodeJS.LTS
 ```
 
+<figure><img src="../../.gitbook/assets/claude-code-install-nodejs.png" alt="使用 winget 安装 Node.js"><figcaption><p>使用 winget 安装 Node.js</p></figcaption></figure>
+
 安装 claude-code：
 
 ```bash
 npm install -g @anthropic-ai/claude-code
 ```
 
+<figure><img src="../../.gitbook/assets/claude-code-install.png" alt="安装 Claude Code"><figcaption><p>安装 Claude Code</p></figcaption></figure>
+
 重启终端后校验版本：
 
 ```bash
 claude --version
 ```
+
+<figure><img src="../../.gitbook/assets/claude-code-version.png" alt="查看 Claude Code 版本"><figcaption><p>查看 Claude Code 版本</p></figcaption></figure>
 
 {% endstep %}
 
@@ -78,7 +92,7 @@ Linux / Mac 用户执行：
 
 ```bash
 export ANTHROPIC_BASE_URL="https://aillm.nscloud.ai/v1"
-export ANTHROPIC_AUTH_TOKEN="<你的 API Key>"
+export ANTHROPIC_AUTH_TOKEN="<你的网关 API Key>"
 export ANTHROPIC_MODEL="deepseek-flash[1m]"
 export ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
 export ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
@@ -92,7 +106,7 @@ Windows PowerShell 执行：
 
 ```powershell
 $env:ANTHROPIC_BASE_URL="https://aillm.nscloud.ai/v1"
-$env:ANTHROPIC_AUTH_TOKEN="<你的 DeepSeek API Key>"
+$env:ANTHROPIC_AUTH_TOKEN="<你的网关 API Key>"
 $env:ANTHROPIC_MODEL="deepseek-flash[1m]"
 $env:ANTHROPIC_DEFAULT_OPUS_MODEL="deepseek-flash[1m]"
 $env:ANTHROPIC_DEFAULT_SONNET_MODEL="deepseek-flash[1m]"
@@ -114,7 +128,23 @@ cd /path/to/my-project
 claude
 ```
 
-> 使用示例：向 Claude Code 下达指令，例如：`帮我创建一个静态的页面，打开后，是星空的动态效果`。AI 会直接生成 `starry-sky.html`，包含闪烁星星、流星、渐变夜空背景、响应式布局等效果，浏览器打开即可预览。
+<figure><img src="../../.gitbook/assets/claude-code-start.png" alt="Claude Code 启动界面示例"><figcaption><p>Claude Code 启动界面示例</p></figcaption></figure>
+
+{% hint style="info" %}
+截图用于展示操作界面，版本、模型和账号信息以实际配置为准。
+{% endhint %}
+
+提出需求，例如：`帮我创建一个静态的页面，打开后，是星空的动态效果`。
+
+<figure><img src="../../.gitbook/assets/claude-code-prompt.png" alt="向 Claude Code 提出页面开发需求"><figcaption><p>向 Claude Code 提出页面开发需求</p></figcaption></figure>
+
+Claude Code 生成 `starry-sky.html` 后，会说明生成结果及文件位置。
+
+<figure><img src="../../.gitbook/assets/claude-code-result.png" alt="Claude Code 生成文件及功能说明"><figcaption><p>Claude Code 生成文件及功能说明</p></figcaption></figure>
+
+使用浏览器打开生成的 HTML 文件，查看星空页面效果。
+
+<figure><img src="../../.gitbook/assets/claude-code-preview.png" alt="浏览器预览星空页面效果"><figcaption><p>浏览器预览星空页面效果</p></figcaption></figure>
 
 {% endstep %}
 {% endstepper %}

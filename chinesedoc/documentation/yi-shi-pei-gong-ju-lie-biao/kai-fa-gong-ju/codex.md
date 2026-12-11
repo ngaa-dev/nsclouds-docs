@@ -1,8 +1,12 @@
 ---
-icon: terminal
+icon: ../../.gitbook/assets/codex-logo.svg
 ---
 
 # Codex
+
+<!-- 官方品牌图标来源：https://cdn.oaistatic.com/assets/favicon-l4nq08hd.svg -->
+
+<img src="../../.gitbook/assets/codex-logo.svg" alt="Codex 官方图标" width="64">
 
 Codex 是 OpenAI 推出的 AI 编程助手，通过网关 Responses 协议与模型交互，新流云 AI 网关原生支持该格式。
 
@@ -117,6 +121,12 @@ enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "max"]
 cd /path/to/my-project
 codex
 ```
+
+<figure><img src="../../.gitbook/assets/codex-start.png" alt="Codex CLI 启动与对话示例"><figcaption><p>Codex CLI 启动与对话示例</p></figcaption></figure>
+
+{% hint style="info" %}
+截图中的版本和模型信息仅作界面示例，请以实际启动信息及配置文件中的模型为准。
+{% endhint %}
 
 - **ChatGPT 桌面端**：模型选择器会显示「自定义」或你选择的模型名，具体取决于客户端版本。显示「自定义」时，Codex 使用配置文件中 `model` 指定的模型；显示模型名时，可直接在客户端里切换模型。
 - **VS Code 的 Codex 插件（Codex IDE extension）**：与 Codex CLI 共用同一份配置，安装插件后即可直接使用。
