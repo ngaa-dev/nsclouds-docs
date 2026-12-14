@@ -4,69 +4,16 @@ site:
   structure:
     - type: section
       key: section-1
-      title: AI网关用户指南
+      title: 文档中心
       path: documentation
-      description: ""
       icon: book-blank
       default: true
       children:
         - type: space
           key: space-1
-          title: Documentation
+          title: 文档中心
           path: documentation
           default: true
           content:
-            directory: ./documentation
-            language: zh
-    - type: section
-      key: section-2
-      title: API文档
-      path: api-reference
-      description: ""
-      icon: terminal
-      children:
-        - type: space
-          key: space-2
-          title: AI网关模型API
-          path: api-reference
-          default: true
-          content:
-            directory: ./docs/cn/zh
-            language: zh
-        - type: space
-          key: space-5
-          title: 管理端API
-          path: management-api
-          content:
-            directory: ./management-api
-            language: zh
-    - type: section
-      key: section-3
-      title: 账号用户指南
-      path: zhanghao
-      description: ""
-      icon: user-group
-      children:
-        - type: space
-          key: space-3
-          title: User
-          path: changelog
-          default: true
-          content:
-            directory: ./zhanghao/changelog
-            language: zh
-    - type: section
-      key: section-4
-      title: 问题集合
-      path: help-center
-      description: ""
-      icon: file-circle-question
-      children:
-        - type: space
-          key: space-4
-          title: Help Center
-          path: help-center
-          default: true
-          content:
-            directory: ./help-center
+            directory: ./
             language: zh
