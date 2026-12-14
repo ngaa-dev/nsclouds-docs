@@ -1,6 +1,6 @@
 # OpenAI
 
-### 1. 概述
+## 1. 概述
 
 OpenAI 在当前环境中提供的向量嵌入能力。
 
@@ -12,7 +12,7 @@ OpenAI 在当前环境中提供的向量嵌入能力。
 
 * `bge-m3`
 
-### 2. 接口详情
+## 2. 接口详情
 
 {% openapi-operation spec="openai-zh-cn" path="/v1/embeddings" method="post" %}
 [Broken link](/broken/openapi/openai-zh-cn)

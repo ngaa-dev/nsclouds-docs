@@ -1,6 +1,6 @@
 # Z.AI
 
-### 1. 概述
+## 1. 概述
 
 Z.AI 在当前环境中提供的图像生成能力。
 
@@ -12,7 +12,7 @@ Z.AI 在当前环境中提供的图像生成能力。
 
 * `cogview-4-250304`
 
-### 2. 接口详情
+## 2. 接口详情
 
 {% openapi-operation spec="zai-zh-cn" path="/v1/images/generations" method="post" %}
 [OpenAPI zai-zh-cn](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/cn/zh/zai.bundled.yaml)

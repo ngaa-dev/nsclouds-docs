@@ -1,6 +1,6 @@
 # Z.AI
 
-### 1. 概述
+## 1. 概述
 
 Z.AI 在当前环境中提供的音频转写能力。
 
@@ -12,7 +12,7 @@ Z.AI 在当前环境中提供的音频转写能力。
 
 * `glm-asr-2512`
 
-### 2. 接口详情
+## 2. 接口详情
 
 {% openapi-operation spec="zai-zh-cn" path="/v1/audio/transcriptions" method="post" %}
 [OpenAPI zai-zh-cn](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/cn/zh/zai.bundled.yaml)

@@ -20,31 +20,23 @@ site:
             language: zh
     - type: section
       key: section-2
-      title: 模型服务API接口
+      title: API文档
       path: api-reference
       description: ""
       icon: terminal
       children:
         - type: space
           key: space-2
-          title: API Reference
+          title: AI网关模型API
           path: api-reference
           default: true
           content:
             directory: ./docs/cn/zh
             language: zh
-    - type: section
-      key: section-5
-      title: 管理API手册
-      path: management-api
-      description: 模型服务消费明细、用量汇总与账户资金查询指南。
-      icon: book-open
-      children:
         - type: space
           key: space-5
-          title: 管理API手册
+          title: 管理端API
           path: management-api
-          default: true
           content:
             directory: ./management-api
             language: zh

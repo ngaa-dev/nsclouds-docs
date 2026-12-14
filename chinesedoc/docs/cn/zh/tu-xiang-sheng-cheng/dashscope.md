@@ -1,6 +1,6 @@
 # DashScope
 
-### 1. 概述
+## 1. 概述
 
 DashScope 在当前环境中提供的图像生成能力。
 
@@ -13,7 +13,7 @@ DashScope 在当前环境中提供的图像生成能力。
 * `qwen-image-2.0`
 * `qwen-image-2.0-pro`
 
-### 2. 接口详情
+## 2. 接口详情
 
 {% openapi-operation spec="dashscope-zh-cn" path="/v1/images/generations" method="post" %}
 [OpenAPI dashscope-zh-cn](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/cn/zh/dashscope.bundled.yaml)

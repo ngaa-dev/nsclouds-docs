@@ -2,9 +2,20 @@
 description: 统一连接消费明细、用量分析与账户资金，构建清晰的模型服务运营视图。
 ---
 
-# 管理 API 概览
+# 管理端API
 
 连接模型调用与财务管理，让每一笔消费清晰可查。NewStream 管理 API 提供逐笔消费明细、用量汇总与账户余额查询，帮助企业将费用核对、用量分析与资金监控融入业务系统，构建统一的模型服务运营视图。
+
+## 接口导航
+
+<table data-column-title-hidden data-view="cards">
+<thead><tr><th align="center"></th><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead>
+<tbody>
+<tr><td align="center"><a href="consumptions.md"><strong>消费明细查询</strong></a></td><td align="center">追踪单次模型调用、Token 用量与结算金额。</td><td><a href="consumptions.md">消费明细查询</a></td></tr>
+<tr><td align="center"><a href="usage.md"><strong>用量汇总查询</strong></a></td><td align="center">按小时或自然日查看模型用量与消费。</td><td><a href="usage.md">用量汇总查询</a></td></tr>
+<tr><td align="center"><a href="balance.md"><strong>账户余额查询</strong></a></td><td align="center">查询余额、信用额度及已用信用。</td><td><a href="balance.md">账户余额查询</a></td></tr>
+</tbody>
+</table>
 
 ## 从调用记录到资金全貌
 

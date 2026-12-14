@@ -1,6 +1,6 @@
 # DashScope
 
-### 1. 概述
+## 1. 概述
 
 DashScope 在当前环境中提供的向量嵌入能力。
 
@@ -12,7 +12,7 @@ DashScope 在当前环境中提供的向量嵌入能力。
 
 * `Qwen3-Embedding-V4`
 
-### 2. 接口详情
+## 2. 接口详情
 
 {% openapi-operation spec="dashscope-zh-cn" path="/v1/embeddings" method="post" %}
 [OpenAPI dashscope-zh-cn](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/cn/zh/dashscope.bundled.yaml)
