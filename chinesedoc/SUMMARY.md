@@ -26,7 +26,7 @@
     * [智能体](documentation/yi-shi-pei-gong-ju-lie-biao/zhi-neng-ti/README.md)
       * [OpenClaw](documentation/yi-shi-pei-gong-ju-lie-biao/zhi-neng-ti/openclaw.md)
 
-* [API文档](api-reference/README.md)
+* [API中心](api-reference/README.md)
   * [AI网关模型API](docs/cn/zh/README.md "AI网关模型API")
     * [对话接口](docs/cn/zh/dui-hua-jie-kou/README.md)
       * [DashScope](docs/cn/zh/dui-hua-jie-kou/dashscope/README.md)
