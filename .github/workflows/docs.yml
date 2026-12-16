@@ -1,0 +1,21 @@
+name: Validate bilingual GitBook docs
+on:
+  push:
+    branches: [main, feature/zheng]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scripts/requirements.txt
+      - run: python scripts/sync_site.py --check
+      - name: Validate against GitBook official schema
+        run: |
+          curl --fail --location https://api.gitbook.com/gitbook-docs.yaml -o /tmp/gitbook-schema.yaml
+          python scripts/validate_schema.py /tmp/gitbook-schema.yaml
