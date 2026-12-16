@@ -9,8 +9,8 @@
 两套配置由 `scripts/sync_site.py` 统一生成，区别仅为默认语言：
 
 - 文档中心：中文 `chinesedoc`，英文 `englishdoc`。
-- API中心 → AI网关模型API：中文 `chinesedoc/docs/cn/zh`，英文 `englishdoc/docs/global/en`。
-- API中心 → 管理端API：中文 `chinesedoc/management-api`，英文 `englishdoc/management-api`。
+- API中心 → AI网关模型API：中文 `chinesedoc/api-reference/zh`，英文 `englishdoc/docs/global/en`。
+- API中心 → 管理端API：中文 `chinesedoc/api-reference/management-api`，英文 `englishdoc/management-api`。
 
 API中心作为最后一个 section-group，包含两个 section；不再作为文档中心侧栏的一节。
 每个 section 均有中英文 space，语言由 `content.language` 标识，切换和菜单由 GitBook 原生组件渲染。

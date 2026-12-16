@@ -31,9 +31,9 @@ def config(language):
             dict(type='section-group', key='api-center', title='API中心',
                  localizedTitle={'en': 'API Center'}, icon='terminal', children=[
                      section('section-2', 'AI网关模型API', 'AI Gateway Model API', 'api-reference',
-                             ('chinesedoc/docs/cn/zh', 'englishdoc/docs/global/en'), language),
+                             ('chinesedoc/api-reference/zh', 'englishdoc/docs/global/en'), language),
                      section('section-5', '管理端API', 'Management API', 'management-api',
-                             ('chinesedoc/management-api', 'englishdoc/management-api'), language)
+                             ('chinesedoc/api-reference/management-api', 'englishdoc/management-api'), language)
                  ])]}}
 
 

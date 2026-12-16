@@ -48,7 +48,7 @@ site:
         path: zh
         default: true
         content:
-          directory: /chinesedoc/docs/cn/zh
+          directory: /chinesedoc/api-reference/zh
           language: zh
       - type: space
         key: section-2-en
@@ -72,7 +72,7 @@ site:
         path: zh
         default: true
         content:
-          directory: /chinesedoc/management-api
+          directory: /chinesedoc/api-reference/management-api
           language: zh
       - type: space
         key: section-5-en
