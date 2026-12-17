@@ -1,10 +1,12 @@
 ---
-icon: code
+layout:
+  title:
+    visible: false
 ---
 
 # WorkBuddy / CodeBuddy
 
-<figure><img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="Official WorkBuddy / CodeBuddy icon" width="64"><figcaption></figcaption></figure>
+## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="" data-size="line"> WorkBuddy / CodeBuddy
 
 WorkBuddy / CodeBuddy provides agents and coding assistance. It supports custom models through local configuration and connects to NewStream AI Gateway using the OpenAI-compatible Chat Completions API.
 
