@@ -1,7 +1,7 @@
 # Welcome
 
-Welcome to NewStream documentation. Select a guide in the sidebar, or open API Center in the top navigation.
+Welcome to NewStream documentation. Open API Center in the top navigation for API documentation. Expand the sidebar or select a guide below.
 
-* [AI Gateway User Guide](navigation/ai-guide.md)
-* [Account User Guide](navigation/account-guide.md)
-* [Help Center](navigation/help-center.md)
+* [AI Gateway User Guide](ai-guide/README.md)
+* [Account User Guide](account-guide/README.md)
+* [Help Center](help-center/README.md)

@@ -9,7 +9,7 @@
 两套配置由 `scripts/sync_site.py` 统一生成，区别仅为默认语言：
 
 - 文档中心：中文 `chinesedoc`，英文 `englishdoc`。
-- API中心 → AI网关模型API：中文 `chinesedoc/api-reference/zh`，英文 `englishdoc/docs/global/en`。
+- API中心 → AI网关模型API：中文 `chinesedoc/api-reference/zh`，英文 `englishdoc/api-reference/zh`（沿用中文页面相对路径的英文译文）。`englishdoc/docs/global/en` 是不同模型范围的全球版，不作为语言切换目标。
 - API中心 → 管理端API：中文 `chinesedoc/api-reference/management-api`，英文 `englishdoc/management-api`。
 
 API中心作为最后一个 section-group，包含两个 section；不再作为文档中心侧栏的一节。
@@ -28,7 +28,7 @@ GitBook 的 `gitbook-docs.yaml` 官方 schema 只接受站点标题、结构、�
 
 ## 内容与导航维护
 
-正文始终直接读取原有语言文件夹，没有额外内容副本；GitBook 和仓库之间仍沿用 Git Sync。
+正文读取各语言文件夹；GitBook 和仓库之间仍沿用 Git Sync。已发布中英文页面必须使用相同相对路径，并在 SUMMARY 中保持相同层级、顺序和页面数量；标题及正文按语言翻译。旧英文目录保留，但未列入当前导航，不作为语言切换目标。
 修改导航结构时编辑生成脚本，然后运行：
 
 ```sh
@@ -37,17 +37,17 @@ python scripts/sync_site.py
 python scripts/sync_site.py --check
 ```
 
-中文和英文现有正文并非完整互译，国内与全球 API 的模型范围也不同，不能用文件覆盖来“同步”。
-中文新增了部分工具、语义缓存、实名认证及协议文档，英文尚无对应译文；本次保留已有内容，不伪造英文翻译。
-新增或修改内容时，需要同步维护对应译文与各自 SUMMARY；内容变化不会自动机器翻译。
-CI 检查两套配置是否由同一规则生成、所有已发布导航链接是否有效，并使用官方 schema 验证配置。
+新增或修改内容时，需要同步维护对应译文与各自 SUMMARY；内容变化不会自动机器翻译。接口的模型范围、地址、参数、示例及限制应保持一致，不能把国内版和全球版当成互译内容。
+CI 检查两套配置是否由同一规则生成、所有已发布导航链接是否有效、中英文页面路径/层级/顺序是否一致，并使用官方 schema 验证配置。
 这些检查不代表译文语义一致，也不代表线上布局已经验收。
+
+GitBook 原生语言菜单优先使用页面的 alternate 链接，否则将当前页面路径拼到目标语言入口；保持相同相对路径可避免找不到译文后回退到首页。实现参考：[GitBook 官方语言菜单源码](https://github.com/GitbookIO/gitbook/blob/main/packages/gitbook/src/components/Header/SpacesDropdownMenuItem.tsx)。如后台曾自定义页面 slug 或 alternate 链接，也须核对两种语言是否指向对应页面。本仓库仅包含托管文档，无法控制浏览器整页刷新或保留滚动位置。
 
 ## 发布后验收
 
 1. 在 GitBook 确认已拉取本次提交，且没有同步冲突。
-2. 从中文版文档中心切到 English，再切回中文，检查文档语言和欢迎页。
-3. 分别在模型 API、管理 API 中切换语言，检查目录和正文。
+2. 从文档中心的深层页面（如 Cursor、语义缓存、实名认证）切到 English，再切回中文，确认仍为同一篇文档，没有回到欢迎页或跳到其他章节。
+3. 分别从模型 API 的 DashScope Chat Completions、管理 API 的消费明细页面双向切换语言，确认路径后缀、模型、参数和示例相对应；检查旧的自定义 slug/alternate 是否覆盖了预期路径。
 4. 检查 API中心的两个入口均可访问，文档中心侧栏没有重复 API 节。
 5. 桌面检查菜单悬停/点击和右侧间距，手机检查触摸展开；核对语言选择器位置。
 

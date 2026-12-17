@@ -9,6 +9,27 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def sidebar(directory):
+    """Return ordered (depth, target) pairs; titles may differ by language."""
+    entries = []
+    for line in (directory / 'SUMMARY.md').read_text().splitlines():
+        match = re.match(r'^(\s*)[*+-] \[[^\]]+\]\(([^\s)]+)', line)
+        if match:
+            entries.append((len(match[1].expandtabs(4)), match[2]))
+    assert entries, f'{directory}: empty sidebar'
+    assert len({target for _, target in entries}) == len(entries), directory
+    return entries
+
+
+def validate_translations(children):
+    """Prevent a language switch from selecting a different content tree."""
+    directories = [ROOT / child['content']['directory'].lstrip('/') for child in children]
+    source, translation = map(sidebar, directories)
+    assert source == translation, (
+        f'Bilingual sidebar paths/order/depth differ: {directories[0]} / {directories[1]}'
+    )
+
+
 def space(key, language, directory, default):
     return dict(type='space', key=key, title={'zh': '简体中文', 'en': 'English'}[language],
                 path=language, default=language == default,
@@ -31,7 +52,7 @@ def config(language):
             dict(type='section-group', key='api-center', title='API中心',
                  localizedTitle={'en': 'API Center'}, icon='terminal', children=[
                      section('section-2', 'AI网关模型API', 'AI Gateway Model API', 'api-reference',
-                             ('chinesedoc/api-reference/zh', 'englishdoc/docs/global/en'), language),
+                             ('chinesedoc/api-reference/zh', 'englishdoc/api-reference/zh'), language),
                      section('section-5', '管理端API', 'Management API', 'management-api',
                              ('chinesedoc/api-reference/management-api', 'englishdoc/management-api'), language)
                  ])]}}
@@ -46,6 +67,7 @@ def validate(data):
             if node['type'] == 'section':
                 assert sum(child.get('default', False) for child in node['children']) == 1
                 assert {child['content']['language'] for child in node['children']} == {'zh', 'en'}
+                validate_translations(node['children'])
             if node['type'] == 'space':
                 directory = ROOT / node['content']['directory'].lstrip('/')
                 assert (directory / 'README.md').is_file(), directory

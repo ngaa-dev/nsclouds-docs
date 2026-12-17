@@ -56,7 +56,7 @@ site:
         path: en
         default: true
         content:
-          directory: /englishdoc/docs/global/en
+          directory: /englishdoc/api-reference/zh
           language: en
     - type: section
       key: section-5

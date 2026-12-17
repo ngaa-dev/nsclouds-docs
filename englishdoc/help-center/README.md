@@ -1,13 +1,6 @@
----
-icon: message-question
----
+# Help Center
 
-# Frequently Asked Questions
+Select a topic below to find answers or submit a support ticket.
 
-Q：Not receiving the registration link email?
-
-A：Our email may have been blocked. Check your spam folder. If it is not there, contact our customer service.
-
-Q：Which top-up methods are supported?
-
-A：Currently 2 top-up methods are supported: Alipay and bank card
+* [Frequently Asked Questions](help-center.md)
+* [Support Ticket Submission](wen-ti-gong-dan-ti-jiao.md)
