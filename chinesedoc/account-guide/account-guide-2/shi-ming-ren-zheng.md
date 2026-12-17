@@ -18,7 +18,7 @@ icon: chalkboard-user
 {% step %}
 进入[实名认证页面](https://console.nsclouds.com/account/certification)，个人认证栏中单击【提交认证】
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/个人认证.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -40,7 +40,7 @@ icon: chalkboard-user
 {% step %}
 进入[实名认证页面](https://console.nsclouds.com/account/certification)，企业认证栏中单击【提交认证】
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/企业认证.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

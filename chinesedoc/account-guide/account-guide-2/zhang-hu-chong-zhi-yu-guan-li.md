@@ -12,7 +12,7 @@ icon: square-dollar
 {% step %}
 进入左侧菜单【财务中心】进入[财务概览页面](https://console.nsclouds.com/finance/overview)；
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/财务.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

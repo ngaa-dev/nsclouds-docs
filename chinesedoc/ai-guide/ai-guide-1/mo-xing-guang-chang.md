@@ -6,7 +6,7 @@ icon: compass
 
 新流云模型广场聚合众多主流的大模型资源，产品为开发者和企业提供更快、更强、更稳定的大模型 API 接入服务，全面赋能多领域 AI 应用的高效构建与规模化落地。
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/微信图片_20261217162611_179_137.png" alt=""><figcaption></figcaption></figure>
 
 ## 全模态模型广场，轻松接入
 

@@ -24,7 +24,7 @@ icon: book
 {% step %}
 对比模型效果
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/语言.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -42,6 +42,6 @@ icon: book
 {% step %}
 与模型对话
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/生成图片.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
