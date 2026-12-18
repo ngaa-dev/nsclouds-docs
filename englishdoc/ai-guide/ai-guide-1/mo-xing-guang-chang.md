@@ -6,7 +6,7 @@ icon: compass
 
 NewStream Model Marketplace aggregates leading models and provides developers and enterprises with faster, more capable, and more reliable model API access to build and scale AI applications across different fields.
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/模型工厂 (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Multimodal model access made easy
 

@@ -18,7 +18,7 @@ Verification determines **ownership of accounts and resources**. If a business v
 {% step %}
 Open [Identity Verification](https://console.nsclouds.com/account/certification) and click Submit Verification under Personal Verification.
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/个人认证.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -40,7 +40,7 @@ Return to Identity Verification and confirm the personal status is Verified.
 {% step %}
 Open [Identity Verification](https://console.nsclouds.com/account/certification) and click Submit Verification under Enterprise Verification.
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/企业认证.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

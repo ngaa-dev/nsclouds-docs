@@ -22,7 +22,7 @@ Visit the [**Agent Center**](https://console.nsclouds.com/agent/center). If your
 
 Fill in the required information and submit your application.
 
-<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/微信公众号文章转发数变化原因.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -36,7 +36,7 @@ Review takes 1–3 business days.
 
 Once the agent account is enabled, invite users to register.
 
-<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/agent代理.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -52,12 +52,12 @@ Share your invitation link or agent code. After new customers register and link 
 {% step %}
 ### View customers
 
-<figure><img src="../../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/yonghu.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### View customer bills
 
-<figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/bills.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

@@ -8,4 +8,4 @@ icon: rectangle-vertical-history
 
 Open [**Transactions**](https://console.nsclouds.com/finance/transactions) to view charges and changes in funds.
 
-<figure><img src="../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/账单.png" alt=""><figcaption></figcaption></figure>

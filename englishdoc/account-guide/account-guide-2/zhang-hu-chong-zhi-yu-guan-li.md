@@ -12,7 +12,7 @@ Choose from **Alipay**, **WeChat Pay**, and **corporate bank transfer**.
 {% step %}
 Select Financial Center in the left menu and open the [Financial Overview](https://console.nsclouds.com/finance/overview).
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/财务.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

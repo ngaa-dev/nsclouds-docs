@@ -6,6 +6,6 @@ icon: square-list
 
 ## View top-up orders
 
-Open [**Top-Up Orders**](https://console.nsclouds.com/finance/orders) to view payment status for each order.
+Open **Top-Up Orders** to view payment status for each order.
 
-<figure><img src="../../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/recharge order.png" alt=""><figcaption></figcaption></figure>

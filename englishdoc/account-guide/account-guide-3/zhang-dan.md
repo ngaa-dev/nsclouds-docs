@@ -8,9 +8,9 @@ icon: money-check-dollar
 
 {% stepper %}
 {% step %}
-Open [Bills](https://console.nsclouds.com/finance/bill) in the left menu.
+Open Bills in the left menu.
 
-<figure><img src="../../.gitbook/assets/image (8) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/zong.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -20,7 +20,7 @@ Select usage-based bills according to the billing method of the product resource
 {% step %}
 Select the product resource or billing item as needed.
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/llm.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

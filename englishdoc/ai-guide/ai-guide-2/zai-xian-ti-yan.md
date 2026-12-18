@@ -24,7 +24,7 @@ Chat with the model
 {% step %}
 Compare model results
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/duihua-edit.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -42,6 +42,6 @@ Select a model
 {% step %}
 Chat with the model
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image-edit.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

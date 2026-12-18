@@ -24,7 +24,7 @@ Note: Deselect other models.
 
 Open [API Keys Management](https://console.nscloud.ai/aillm/api-keys), then select Products → AI Gateway to enter the console.
 
-<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (2).png" alt=""><figcaption></figcaption></figure>
 
 Click + Create Key and enter a key name. The **key is shown only when created; copy and save it for later use**.
 {% endstep %}
