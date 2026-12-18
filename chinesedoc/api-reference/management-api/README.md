@@ -22,11 +22,11 @@ description: 统一连接消费明细、用量分析与账户资金，构建清�
 
 ## 接口概览
 
-| 接口                        | 方法         | 路径                                     |
-| ------------------------- | ---------- | -------------------------------------- |
-| [消费明细查询](consumptions.md) | GET 或 POST | `/open-api/ai/v1/billing/consumptions` |
-| [用量汇总查询](usage.md)        | GET 或 POST | `/open-api/ai/v1/billing/usage`        |
-| [账户余额查询](balance.md)      | GET 或 POST | `/open-api/account/v1/balance`         |
+| 接口                               | 方法         | 路径                                     |
+| -------------------------------- | ---------- | -------------------------------------- |
+| [消费明细查询](readme/consumptions.md) | GET 或 POST | `/open-api/ai/v1/billing/consumptions` |
+| [用量汇总查询](readme/usage.md)        | GET 或 POST | `/open-api/ai/v1/billing/usage`        |
+| [账户余额查询](readme/balance.md)      | GET 或 POST | `/open-api/account/v1/balance`         |
 
 ## 查询账户
 
@@ -42,13 +42,13 @@ description: 统一连接消费明细、用量分析与账户资金，构建清�
 首次使用时，建议按以下顺序完成接入：
 
 1. 在控制台“账号与安全 → API 权限”中创建并保存 API Token。
-2. 阅读[接入指南](request.md)，确认认证方式、接口时区与查询范围。
-3. 根据业务场景选择接口，并按[响应格式](response.md)处理查询结果。
+2. 阅读[接入指南](readme/request.md)，确认认证方式、接口时区与查询范围。
+3. 根据业务场景选择接口，并按[响应格式](readme/response.md)处理查询结果。
 
 所有接口均支持 GET 与 POST，统一返回 JSON。示例中的 `https://api.example.com` 为占位地址，请替换为实际接入地址。
 
-* [逐笔消费明细](consumptions.md)：追踪单次调用的模型、Token 用量与结算金额。
-* [用量汇总](usage.md)：按小时或自然日查看各 API Key 的消费与结算情况。
-* [查询账户余额](balance.md)：获取余额、信用额度及已用信用的账户快照。
+* [逐笔消费明细](readme/consumptions.md)：追踪单次调用的模型、Token 用量与结算金额。
+* [用量汇总](readme/usage.md)：按小时或自然日查看各 API Key 的消费与结算情况。
+* [查询账户余额](readme/balance.md)：获取余额、信用额度及已用信用的账户快照。
 
-有关返回值与故障处理，请参阅[响应格式](response.md)和[状态码与错误处理](errors.md)。
+有关返回值与故障处理，请参阅[响应格式](readme/response.md)和[状态码与错误处理](readme/errors.md)。
