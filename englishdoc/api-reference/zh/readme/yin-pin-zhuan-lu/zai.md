@@ -1,0 +1,19 @@
+# Z.AI
+
+## 1. Overview
+
+Z.AI audio transcription capabilities available in this environment.
+
+{% hint style="success" %}
+This endpoint provides an OpenAI Audio Transcriptions-compatible request path. Capabilities may vary by provider and model.
+{% endhint %}
+
+**Models:**
+
+* `glm-asr-2512`
+
+## 2. API details
+
+{% openapi-operation spec="zai-zh-cn" path="/v1/audio/transcriptions" method="post" %}
+[OpenAPI zai-zh-cn](https://raw.githubusercontent.com/liujia-hbu/nsclouds-api-docs/main/docs/bundled/cn/zh/zai.bundled.yaml)
+{% endopenapi-operation %}
