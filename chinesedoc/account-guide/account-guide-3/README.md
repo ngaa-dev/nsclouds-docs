@@ -5,4 +5,4 @@
 * [账单](zhang-dan.md)
 * [交易记录](jiao-yi-ji-lu.md)
 * [充值订单](chong-zhi-ding-dan.md)
-* [管理API接口](guan-li-api-jie-kou.md)
+* [管理API接口](/broken/pages/9So4syk99adj9p28oY5E)
