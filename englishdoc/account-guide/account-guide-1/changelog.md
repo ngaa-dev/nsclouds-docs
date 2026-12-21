@@ -2,7 +2,7 @@
 icon: square-github
 ---
 
-# Beginner Guide
+# Getting started
 
 {% stepper %}
 {% step %}
@@ -32,9 +32,9 @@ Open the [**Financial Overview**](https://console.nsclouds.com/finance/overview)
 {% endstep %}
 
 {% step %}
-**Get an API Key**
+**Create an API Key**
 
-To use the API, open [**API Keys Management**](https://console.nsclouds.com/aillm/api-keys) and create an API Key.
+To use the API, open [**API Keys**](https://console.nsclouds.com/aillm/api-keys) and create an API Key.
 
 <figure><img src="../../.gitbook/assets/key.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -50,7 +50,7 @@ Open New Chat on the [**AI Gateway product page**](https://console.nsclouds.com/
 {% step %}
 **View model information**
 
-Visit [**Model Marketplace**](https://console.nsclouds.com/aillm/model) for model names, providers, prices, and other information.
+Visit [**Model catalog**](https://console.nsclouds.com/aillm/model) for model names, providers, prices, and other information.
 
 <figure><img src="../../.gitbook/assets/模型工厂.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

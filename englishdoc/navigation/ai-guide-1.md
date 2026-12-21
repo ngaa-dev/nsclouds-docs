@@ -1,4 +1,4 @@
 # Product Overview
 
 * [Product Introduction](../documentation/README.md)
-* [Model Marketplace](../documentation/product-overview/model-marketplace.md)
+* [Model catalog](../documentation/product-overview/model-marketplace.md)

@@ -8,7 +8,7 @@ OpenAI exposes Responses capabilities in this environment.
 This endpoint provides an OpenAI-compatible Responses path. Actual parameter support may vary by vendor and model.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `gpt-5.5`
 * `gpt-5.6-luna`

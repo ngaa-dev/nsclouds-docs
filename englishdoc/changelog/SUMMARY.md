@@ -2,11 +2,11 @@
 
 ## Getting Started
 
-* [Beginner Guide](README.md)
+* [Getting started](README.md)
 
 ## Account Management
 
-* [Account Top-Up and Management](account-management/account-top-up-and-management.md)
+* [Account Top-up and Management](account-management/account-top-up-and-management.md)
 * [Team Management](account-management/team-management.md)
 * [Team Monthly Spend Limit](account-management/team-monthly-spend-limit.md)
 

@@ -8,7 +8,7 @@ icon: circle-z
 
 Download the client from [https://zed.dev/download](https://zed.dev/download).
 
-## 1、Configure a model in Zed
+## 1. Configure a model in Zed
 
 {% stepper %}
 {% step %}
@@ -24,6 +24,6 @@ Download the client from [https://zed.dev/download](https://zed.dev/download).
 {% endstep %}
 {% endstepper %}
 
-## 2、Chat in Zed
+## 2. Chat in Zed
 
 <figure><img src="../../../.gitbook/assets/698304b58544f (1).png" alt=""><figcaption></figcaption></figure>

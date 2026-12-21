@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-Z.AI audio transcription capabilities available in this environment.
+This endpoint provides Z.AI audio transcription capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Audio Transcriptions-compatible request path. Capabilities may vary by provider and model.

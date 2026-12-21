@@ -2,12 +2,12 @@
 icon: bolt
 ---
 
-# Beginner Guide
+# Getting started
 
-NS.AI AI Gateway is a unified API platform that integrates large language models (LLMs), semantic-level caching, and other AI models. It is designed to provide enterprises and developers with an efficient, flexible, and more economical solution..
+NSCloud AI Gateway provides unified access to supported models, including large language models, with semantic caching for supported request types.
 
 {% hint style="success" %}
-**Estimated time: 5 minutes**. You only need to register an account and create one API key.
+Prepare an active account, sufficient funds or applicable subscription entitlements, and a model API Key before submitting a request.
 {% endhint %}
 
 ## Steps
@@ -22,11 +22,11 @@ Go to the [**registration page**](https://console.nscloud.ai/register) and regis
 {% step %}
 #### Top Up Account
 
-Go to the account overview page and top up your account. Payment methods include Alipay, WeChat Pay, and corporate bank transfer. For details, see Account Top-Up and Management.
+Go to the account overview page and top up your account. Payment methods include Alipay, WeChat Pay, and corporate bank transfer. For details, see Account Top-up and Management.
 {% endstep %}
 
 {% step %}
-#### Get an API Key
+#### Create an API Key
 
 If you use the API, go to the API [Keys Management page](https://console.nscloud.ai/aillm/api-keys) and create an API key. For details, see Manage API Keys.
 {% endstep %}

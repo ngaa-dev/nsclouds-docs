@@ -2,43 +2,37 @@
 icon: graduation-cap
 ---
 
-# Large Language Models
+# Large language models
 
-A large language model is an **AI model trained on large amounts of text using deep learning** and is a type of **generative AI**.
+A large language model (LLM) is a generative AI model trained on large text datasets. It produces responses based on learned patterns and the context supplied in a request.
 
 ## Core capabilities
 
-* Text generation:Write copy, code, fiction, emails, and speeches.
-* Understanding and reasoning:Reading comprehension, logical reasoning, mathematics, and solution analysis.
-* Translation:Translate between languages.
-* **Summarizing / expanding / rewriting**：Summarize long texts, polish writing, and change styles.
-* Conversation:Maintain multi-turn conversations and context.
-* Coding:Write, debug, and explain code.
-* **Generalization (emergent capabilities)**\
-  Once model parameters and training data reach a threshold, capabilities not explicitly taught during training can emerge, such as simple logic, arithmetic, and common-sense judgments.
+* **Text generation**: Produce documents, correspondence, summaries, and other written content.
+* **Language understanding and reasoning**: Analyze text and perform tasks involving inference, mathematics, and problem solving, subject to model limitations.
+* **Translation**: Translate content between supported languages.
+* **Text transformation**: Summarize, expand, or rewrite content according to instructions.
+* **Conversation**: Generate responses using conversation history supplied within the available context.
+* **Coding assistance**: Generate, explain, and assist with debugging code.
 
-## Common categories
+## Model categories
 
-#### 1. Closed models (commercial, private weights)
+**Proprietary models** are distributed through provider-controlled services, typically without publicly available weights.
 
-Trained by vendors and available through APIs or web clients, such as GPT-4o, Claude 3, ERNIE Bot, and Tongyi Qianwen.
-
-#### 2. Open models (public weights, local deployment)
-
-Examples include Llama3, the open Qwen series, DeepSeek, and Mistral. They support private deployment and further fine-tuning without sending data externally, but require computing hardware.
+**Open-weight models** make model weights available under specified licenses. Deployment and fine-tuning options depend on license terms, model architecture, and available computing resources. Publicly available weights do not imply unrestricted use.
 
 ## Related technologies
 
-* \*\*Retrieval-augmented generation (RAG)\*\*Store private documents such as PDFs and knowledge bases in a vector database. Retrieve relevant information before asking the model to answer, reducing hallucinations. This is widely used in enterprises.
-* **Fine-tuning**Train a base model further on industry-specific data for fields such as healthcare, law, industry, and customer service.
-* **Multimodal models**Extend LLMs to process images, audio, and video as well as text, as in GPT-4o and Qwen-VL.
+* **Retrieval-augmented generation (RAG)**: Retrieve relevant material from application-managed sources and include it in the model context. Retrieval can improve grounding but does not eliminate incorrect responses.
+* **Fine-tuning**: Further train a model on task-specific data where the model and service support this operation.
+* **Multimodal models**: Extend supported inputs or outputs beyond text, such as images, audio, or video.
 
-## Typical use cases
+These concepts describe application architectures and model capabilities. Availability through NSCloud must be confirmed in the model catalog and relevant API reference.
 
-* Consumer: assistants, chatbots, writing support, and tutoring.
-* Business: customer service, document analysis, knowledge-base Q\&A, coding assistance, official writing, and data analysis.
-* Development: agents, automated workflows, and software development assistance.
+## Application scenarios
 
-{% hint style="info" %}
-LLMs learn human language patterns from large text datasets and generate text through probabilistic prediction. They perform many language tasks but do not truly think, and can hallucinate facts.
-{% endhint %}
+Common scenarios include customer-service assistance, document analysis, knowledge retrieval, content generation, coding assistance, and agent workflows.
+
+## Limitations
+
+LLMs may generate incorrect or unsupported information. Validate outputs against task requirements, especially for numerical calculations, factual statements, executable code, and consequential business actions. Conversation continuity depends on the context supplied by the application and the model's context limits.

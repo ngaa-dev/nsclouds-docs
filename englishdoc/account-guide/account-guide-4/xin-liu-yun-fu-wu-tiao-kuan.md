@@ -4,7 +4,7 @@ icon: child-reaching
 
 # NewStream Terms of Service
 
-This agreement is a legally binding contract between Beijing Xinliu Wanlian Network Technology Co., Ltd. ("NewStream") and the user ("you") concerning your use of NewStream AI Gateway model API services. Returning a printed copy bearing your company seal, or confirming acceptance on the relevant page of the NewStream official website, signifies that you and NewStream have reached agreement and that you accept all terms below. Please read every term carefully before entering into this agreement. If you have questions, contact the NewStream commercial department for an explanation. If you disagree with any term or cannot accurately understand NewStream's explanation, do not proceed. Proceeding or clicking Confirm signifies that you understand and unconditionally accept all terms.
+This agreement is a legally binding contract between Beijing Xinliu Wanlian Network Technology Co., Ltd. ("NewStream") and the user ("you") concerning your use of NewStream AI Gateway model API services. Returning a printed copy bearing your company seal, or confirming acceptance on the relevant page of the NewStream official website, signifies that you and NewStream have reached agreement and that you accept all terms below. Please read every term carefully before entering into this agreement. If you have questions, contact the NewStream commercial department for an explanation. If you disagree with any term or do not understand NewStream's explanation, do not proceed. Proceeding or clicking Confirm signifies that you understand and unconditionally accept all terms.
 
 ## 1. Terms and definitions
 
@@ -32,9 +32,9 @@ NewStream provides AI Gateway according to your purchased service version. You m
 
 ### 3.2 Fault recovery
 
-3.2.1 Technical support is available through the online self-service ticket system, customer service telephone, and instant messaging. Use these channels to report faults.
+3.2.1 Technical support is available through the online self-service ticket system, customer service telephone, and instant messaging. Service faults may be reported through these channels.
 
-3.2.2 Problems and bugs occurring during normal service use are prioritized for resolution.
+3.2.2 Issues and software defects arising during normal service use are prioritized for resolution.
 
 3.2.3 To request features or version upgrades, contact NewStream using the channels in section 3.2.1.
 

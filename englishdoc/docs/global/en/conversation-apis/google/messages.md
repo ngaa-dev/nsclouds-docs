@@ -8,7 +8,7 @@ Google exposes Messages protocol capabilities in this environment.
 This endpoint provides an Anthropic Messages-compatible path. Actual behavior depends on current supported capabilities.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `gemini-4-argon-gcp`
 

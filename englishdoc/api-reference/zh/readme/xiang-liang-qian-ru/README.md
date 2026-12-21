@@ -1,6 +1,6 @@
 # Embeddings
 
-Convert text into vectors for retrieval and similarity calculations.Select a provider. Refer to the endpoint page for supported models and parameters.
+Convert text into vectors for retrieval and similarity calculations. Select a provider. Refer to the endpoint page for supported models and parameters.
 
 <table data-column-title-hidden data-view="cards">
 <thead><tr><th align="center"></th><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead>

@@ -2,15 +2,15 @@
 icon: square-dollar
 ---
 
-# Account Top-Up and Management
+# Account Top-up and Management
 
-The product provides **Alipay** and **Stripe** payment methods, which you can choose as needed.
+Available payment methods include **Alipay** and **Stripe**.
 
-## Account Top-Up
+## Account Top-up
 
 {% stepper %}
 {% step %}
-Open \[Financial Center] in the left menu to enter the [Financial Overview page](https://console.nscloud.ai/finance/overview);
+Open \[Finance Center] in the left menu to enter the [Financial Overview page](https://console.nscloud.ai/finance/overview);
 
 <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -27,6 +27,6 @@ Select "Alipay" as the payment method, choose a suitable amount option or enter 
 {% endstep %}
 
 {% step %}
-View account balance and top-up records; view top-up records in top-up orders.
+Review the account balance and verify the payment status under Top-up Orders.
 {% endstep %}
 {% endstepper %}

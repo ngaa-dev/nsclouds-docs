@@ -2,20 +2,20 @@
 icon: compass
 ---
 
-# Model Marketplace
+# Model catalog
 
-NS.AI Model Marketplace aggregates many mainstream large-model resources. The product provides developers and enterprises with faster, stronger, and more stable large-model API access, enabling efficient construction and scaled deployment of AI applications across multiple domains.
+The NSCloud model catalog lists available model services for developers and organizations. Review model capabilities and pricing before integrating a selected service through the API.
 
 <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-## All-Modal Model Marketplace, Easy Access
+## Model categories
 
-NS.AI Model Marketplace already offers mainstream large models, covering language models, vision-language models, reasoning models, and other types to meet diverse needs such as text generation, multimodal understanding, and complex reasoning.
+The catalog covers language, vision-language, and reasoning models for text generation, multimodal understanding, and related tasks.
 
 * **Aggregation of Mainstream Domestic Models**
 
-High-performance large models are already supported, including DeepSeek-v4-pro, MiniMax2.7, Kimi-k3, glm-5.2, and the Qwen3 series, covering typical application scenarios such as language, speech, and images.
+Listed models include DeepSeek-v4-pro, MiniMax2.7, Kimi-k3, glm-5.2, and the Qwen3 series, covering typical application scenarios such as language, speech, and images.
 
 * **Standard Pricing, Pay-As-You-Go**
 
-All model APIs support on-demand invocation and flexible billing, helping applications integrate quickly without deploying servers and lowering the access threshold.
+Model APIs provide remote inference without requiring application operators to deploy the underlying models. Review the selected model's billing rules before use.

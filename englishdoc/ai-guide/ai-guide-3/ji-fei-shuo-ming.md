@@ -2,19 +2,19 @@
 icon: gear
 ---
 
-# Billing Instructions
+# Billing
 
 ## Billing method
 
 Model requests are **billed by token consumption**, with input and output tokens accounted for separately. Each request is recorded for usage and billing queries and auditing. Costs consist of:
 
-* **Input tokens**：Tokens consumed by the prompt sent to the model
-* **Output tokens**：Tokens consumed by the model response
+* **Input tokens**: Tokens consumed by the prompt sent to the model
+* **Output tokens**: Tokens consumed by the model response
 
 Total cost = input tokens × input unit price + output tokens × output unit price
 
 {% hint style="info" %}
-Token prices vary by model. See [Model Marketplace](https://console.nsclouds.com/aillm/model) for current prices.
+Token prices vary by model. See [Model catalog](https://console.nsclouds.com/aillm/model) for current prices.
 {% endhint %}
 
 ## Billing rules

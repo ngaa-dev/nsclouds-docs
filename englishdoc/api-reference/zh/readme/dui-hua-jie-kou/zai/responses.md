@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-Z.AI Responses protocol capabilities available in this environment.
+This endpoint provides Z.AI Responses protocol capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Responses-compatible request path. Supported parameters may vary by provider and model.

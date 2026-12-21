@@ -18,7 +18,7 @@ Go to the Cursor official website to download: [https://www.cursor.com/](https:/
 {% step %}
 **Go to the AI Grid Console to generate an API key**
 
-Go to [API Keys Management](https://console.nscloud.ai/aillm/api-keys), click \[Products] - \[AI Gateway] to enter the console
+Go to [API Keys](https://console.nscloud.ai/aillm/api-keys), click \[Products] - \[AI Gateway] to enter the console
 
 <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 

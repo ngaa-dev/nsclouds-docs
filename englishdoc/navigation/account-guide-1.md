@@ -1,3 +1,3 @@
 # Getting Started
 
-* [Beginner Guide](../changelog/README.md)
+* [Getting started](../changelog/README.md)

@@ -6,15 +6,15 @@ icon: message-question
 
 <details>
 
-<summary>Q: Why have I not received the registration email?</summary>
+<summary>Registration email not received</summary>
 
-A: Our email may have been blocked. Check your spam folder. If the email is not there, contact support.
+Check the spam folder and confirm that the email address was entered correctly. Contact support if the registration email remains unavailable.
 
 </details>
 
 <details>
 
-<summary>Q: Which top-up methods are supported?</summary>
+<summary>Supported payment methods</summary>
 
 Four methods are supported: Alipay, WeChat Pay, bank card, and corporate bank transfer.
 

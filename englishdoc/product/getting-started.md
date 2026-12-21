@@ -7,7 +7,7 @@ Prepare an account, an application environment you can administer, and represent
 ## Workflow
 
 1. Sign in, complete required verification, and check account status in the finance center. Review funds or subscription benefits as appropriate.
-2. Check capabilities, price, availability, and model identifier in the model factory. Display names do not necessarily match API identifiers.
+2. Check capabilities, price, availability, and model identifier in the model catalog. Display names do not necessarily match API identifiers.
 3. Try representative prompts in new chat. Confirm support for image or audio inputs where needed.
 4. Create a model API Key and save its full value in protected server-side configuration.
 5. Select the capability and provider in API Center. Check endpoint, protocol, authentication, parameters, and limits; send the smallest documented request.

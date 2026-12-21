@@ -1,5 +1,5 @@
-# Get started
+# Getting started
 
 Browse the getting started documentation.
 
-* [Beginner Guide](changelog.md)
+* [Getting started](changelog.md)

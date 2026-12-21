@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-DashScope audio transcription capabilities available in this environment.
+This endpoint provides DashScope audio transcription capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Audio Transcriptions-compatible request path. Capabilities may vary by provider and model.

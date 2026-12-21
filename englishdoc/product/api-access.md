@@ -25,8 +25,8 @@ For migrations, check base URL and path joining, authentication, identifiers, re
 4. **Rotate**: Inventory dependencies, update configuration, and validate requests. Follow current console behavior for model keys.
 5. **Retire**: Revoke, delete, or reset credentials when an application stops or exposure is suspected; review unexpected usage.
 
-## Management Token rules
+## Management API Token requirements
 
-Existing management API documentation specifies one active Token per user, shown in full only on successful creation or refresh. Refresh immediately invalidates the old Token and affects every consumer. Coordinate updates to reporting applications.
+Each user can maintain one active API Token. The full value is displayed only after successful creation or refresh. Refreshing immediately invalidates the previous API Token. Coordinate credential updates across all reporting applications.
 
 The queried account also depends on team identity at request time. See [usage and logs](observability.md).

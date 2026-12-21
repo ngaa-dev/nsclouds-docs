@@ -2,7 +2,7 @@
 icon: user-plus
 ---
 
-# Beginner Guide
+# Getting started
 
 {% stepper %}
 {% step %}
@@ -26,9 +26,9 @@ Go to [the financial overview page](https://console.nscloud.ai/finance/recharge)
 {% endstep %}
 
 {% step %}
-**Get API key**
+**Create an API Key**
 
-If you use the API, go to [the API Keys Management page ](https://console.nscloud.ai/aillm/api-keys)and create an API key.
+If you use the API, go to [the API Keys page ](https://console.nscloud.ai/aillm/api-keys)and create an API key.
 
 <figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -44,13 +44,13 @@ Go to the \[New Chat] menu on the AI Gateway product page. Multiple models can a
 {% step %}
 **View model information**
 
-Go to [the Model Factory page](https://console.nscloud.ai/aillm/model) to view model names, providers, prices, and other information.
+Go to [the Model catalog page](https://console.nscloud.ai/aillm/model) to view model names, providers, prices, and other information.
 
 <figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-**Learn more about the product**
+**Related documentation about the product**
 
 Use product documentation and API documentation to understand product usage.
 {% endstep %}

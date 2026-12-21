@@ -1,6 +1,6 @@
 # Image Editing
 
-Edit existing images using images and prompts.Select a provider. Refer to the endpoint page for supported models and parameters.
+Edit existing images using source images and text prompts. Select a provider. Refer to the endpoint page for supported models and parameters.
 
 <table data-column-title-hidden data-view="cards">
 <thead><tr><th align="center"></th><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead>

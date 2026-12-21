@@ -2,46 +2,37 @@
 icon: graduation-cap
 ---
 
-# Large Language Models
+# Large language models
 
-Large language models are AI models trained on massive text datasets using deep learning and are a type of generative AI.
+A large language model (LLM) is a generative AI model trained on large text datasets. It produces responses based on learned patterns and the context supplied in a request.
 
-## Core Capabilities
+## Core capabilities
 
-* **Text generation**: write copy, code, novels, emails, and speeches;
-* **Understanding and reasoning**: reading comprehension, logical reasoning, mathematical calculation, and solution analysis;
-* **Translation**: translation between multiple languages;
-* **Summarization / Expansion / Rewriting**: long-text summaries, polishing, and style transformation;
-* **Conversational interaction**: sustain multi-turn chats and remember context;
-* **Coding capabilities:** write, debug, and explain code;
-* **Generalization capabilities (emergent capabilities)** When model parameters and data scale reach a critical threshold, new capabilities that were not explicitly learned during training can appear, such as simple logical reasoning, simple arithmetic, and commonsense judgment. This is emergence.
+* **Text generation**: Produce documents, correspondence, summaries, and other written content.
+* **Language understanding and reasoning**: Analyze text and perform tasks involving inference, mathematics, and problem solving, subject to model limitations.
+* **Translation**: Translate content between supported languages.
+* **Text transformation**: Summarize, expand, or rewrite content according to instructions.
+* **Conversation**: Generate responses using conversation history supplied within the available context.
+* **Coding assistance**: Generate, explain, and assist with debugging code.
 
-## Common Categories
+## Model categories
 
-**1.Closed-source models (commercial, weights not public)**
+**Proprietary models** are distributed through provider-controlled services, typically without publicly available weights.
 
-Trained by vendors and available only through APIs or web clients, such as GPT-4o, Claude 3, ERNIE Bot, and Qwen.
+**Open-weight models** make model weights available under specified licenses. Deployment and fine-tuning options depend on license terms, model architecture, and available computing resources. Publicly available weights do not imply unrestricted use.
 
-**2.Open-source models (public weights, deployable locally)**
+## Related technologies
 
-Llama3, the Qwen (Tongyi Qianwen) open-source series, DeepSeek, Mistral, and others. Advantages: private deployment, secondary fine-tuning, and no need to send data outside the organization; hardware compute resources are required.
+* **Retrieval-augmented generation (RAG)**: Retrieve relevant material from application-managed sources and include it in the model context. Retrieval can improve grounding but does not eliminate incorrect responses.
+* **Fine-tuning**: Further train a model on task-specific data where the model and service support this operation.
+* **Multimodal models**: Extend supported inputs or outputs beyond text, such as images, audio, or video.
 
-## Mainstream Technology Extensions
+These concepts describe application architectures and model capabilities. Availability through NSCloud must be confirmed in the model catalog and relevant API reference.
 
-RAG (Retrieval-Augmented Generation) stores private documents (PDFs and knowledge bases) in a vector database. When a question is asked, it retrieves relevant materials first and then sends them to the large model for an answer, greatly reducing hallucinations. It is the most common approach in enterprise scenarios.
+## Application scenarios
 
-&#x20;Fine-tuning uses your own industry-specific data to continue training a base large model and adapt it to vertical domains such as healthcare, law, industry, and customer service.
+Common scenarios include customer-service assistance, document analysis, knowledge retrieval, content generation, coding assistance, and agent workflows.
 
-Multimodal large models extend LLMs so they can also process images, audio, and video (GPT-4o, Qwen-VL), instead of supporting only text.
+## Limitations
 
-## Typical Application Scenarios
-
-**Consumer**: intelligent assistants, chatbots, writing assistants, and study tutoring
-
-**Business:** intelligent customer service, document analysis, knowledge-base Q\&A, code assistants, official document writing, and data analysis
-
-**Development:** AI Agents, automated workflows, and software development assistance
-
-{% hint style="info" %}
-A large language model is a giant AI system that learns human language patterns from massive text datasets and generates text through probabilistic prediction. It can complete many language tasks, but it does not truly "think"; users should watch for hallucinated facts.
-{% endhint %}
+LLMs may generate incorrect or unsupported information. Validate outputs against task requirements, especially for numerical calculations, factual statements, executable code, and consequential business actions. Conversation continuity depends on the context supplied by the application and the model's context limits.

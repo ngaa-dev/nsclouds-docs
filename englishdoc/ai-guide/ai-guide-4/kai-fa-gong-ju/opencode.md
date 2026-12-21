@@ -10,7 +10,7 @@ layout:
 
 OpenCode is an open-source AI coding assistant available through a terminal, web interface, and other clients.
 
-## 1、Migrate an existing installation to NewStream AI Gateway
+## 1. Migrate an existing installation to NSCloud AI Gateway
 
 {% stepper %}
 {% step %}
@@ -34,7 +34,7 @@ Enter `/connect`, then `custom`, and select the custom provider.
 {% endstep %}
 
 {% step %}
-Enter the gateway URL:`https://aillm.nscloud.ai/v1`。
+Enter the gateway URL: `https://aillm.nscloud.ai/v1`.
 {% endstep %}
 
 {% step %}
@@ -50,13 +50,13 @@ Select a gateway model, such as `deepseek-flash` or `deepseek-v4-pro`.
 {% endstep %}
 {% endstepper %}
 
-## 2、Install OpenCode from scratch
+## 2. Install and configure OpenCode
 
 {% stepper %}
 {% step %}
 **Install OpenCode**
 
-Install or upgrade from the official download page:[https://opencode.ai/zh/download](https://opencode.ai/zh/download)
+Install or upgrade from the official download page: [https://opencode.ai/zh/download](https://opencode.ai/zh/download)
 
 > To avoid compatibility issues, upgrade to the latest OpenCode release and ensure the version is `>= v1.18.30`.
 {% endstep %}
@@ -69,12 +69,12 @@ opencode
 ```
 
 * Enter `/connect`, then `custom`, and select the custom provider.
-* Enter the gateway URL:`https://aillm.nscloud.ai/v1`。
+* Enter the gateway URL: `https://aillm.nscloud.ai/v1`.
 * Enter your gateway API Key (starting with `sk-`, available from gateway key management).
 * Select a gateway model, such as `deepseek-flash` or `deepseek-v4-pro`.
 {% endstep %}
 {% endstepper %}
 
 {% hint style="info" %}
-For first-time provider setup, API Key entry, and model selection, refer to the migration screenshots above. Actual versions and models may differ.
+For first-time provider setup, API Key entry, and model selection, refer to the migration screenshots above. Available versions and models depend on the installed client and account configuration.
 {% endhint %}

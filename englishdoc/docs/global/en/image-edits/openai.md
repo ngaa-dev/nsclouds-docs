@@ -8,7 +8,7 @@ OpenAI exposes image edit capabilities in this environment.
 This endpoint provides gpt-image-2 image capabilities through the OpenAI Images API.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `gpt-image-2`
 * `gpt-image-2.5-flare-az`
@@ -25,9 +25,9 @@ This endpoint provides gpt-image-2 image capabilities through the OpenAI Images 
 | Parameter       | Support                                                                                                 |
 | --------------- | ------------------------------------------------------------------------------------------------------- |
 | `image`         | Required. Supports a single image or multiple images; accepts URLs, base64, data URIs, or file uploads. |
-| `prompt`        | Required. Reference maximum length is 32000 characters.                                                 |
+| `prompt`        | Required. The documented maximum length is 32000 characters.                                                 |
 | `mask`          | Optional. Transparent areas represent the edit region.                                                  |
-| `n`             | Optional. Reference range is 1-10; the actual number of returned images can be lower than requested.    |
+| `n`             | Optional. The documented range is 1-10; the actual number of returned images can be lower than requested.    |
 | `size`          | Optional. Supports `auto` and the fixed sizes listed below.                                             |
 | `quality`       | Optional. Supports `low`, `medium`, and `high`; omitted, `auto`, and `standard` are billed as `high`.   |
 | `background`    | Optional. Supports `opaque` and `auto`.                                                                 |

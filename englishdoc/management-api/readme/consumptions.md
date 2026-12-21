@@ -1,10 +1,10 @@
 ---
-description: Trace models, Token usage, and settled amounts for individual requests.
+description: Trace models, token usage, and settled amounts for individual requests.
 ---
 
 # Query consumption records
 
-Query each consumption record by the start time of the model request, including its model, Token usage, and settled amount.
+Query each consumption record by the start time of the model request, including its model, token usage, and settled amount.
 
 ## Endpoint
 
@@ -19,7 +19,7 @@ GET or POST `/open-api/ai/v1/billing/consumptions`
 | `startTime` | string | No | Inclusive start in the API time zone, formatted as `yyyy-MM-dd HH:mm:ss`. |
 | `endTime` | string | No | Exclusive end, using the same format and time zone as the start. |
 | `requestId` | string | No | Unique request identifier; 1–128 characters, case-sensitive exact match. |
-| `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all Keys in the current account. |
+| `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all API Keys in the current account. |
 
 With `requestId`, you can omit both times to locate a request across all available consumption history in the current account. Omitting `startTime` searches back to the start of available data; an explicit start filters from that point, and spans longer than 7 days are allowed. Omitting `endTime` uses the current time minus 10 minutes; an explicit end must also be within that boundary. The start must precede the end. If `app_key_id` is also provided, both identifiers must match. No match returns an empty list.
 
@@ -47,13 +47,13 @@ Fields within `usage` follow. Unknown quantities are null; known zero quantities
 
 | Name | Type | Description |
 | --- | --- | --- |
-| `promptTokens` | int64 or null | Input Tokens. |
-| `completionTokens` | int64 or null | Output Tokens. |
-| `totalTokens` | int64 or null | Total Tokens. |
-| `promptTokensDetails.cachedTokens` | int64 or null | Cached input Tokens. |
-| `completionTokensDetails.reasoningTokens` | int64 or null | Reasoning Tokens within the output. |
+| `promptTokens` | int64 or null | Input tokens. |
+| `completionTokens` | int64 or null | Output tokens. |
+| `totalTokens` | int64 or null | Total tokens. |
+| `promptTokensDetails.cachedTokens` | int64 or null | Cached input tokens. |
+| `completionTokensDetails.reasoningTokens` | int64 or null | Reasoning tokens within the output. |
 
-See [response format](response.md) for amount precision and int64 encoding.
+See [response format](request.md#response-format) for amount precision and int64 encoding.
 
 ## Request examples
 

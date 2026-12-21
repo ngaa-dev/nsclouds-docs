@@ -50,7 +50,7 @@ description: 统一连接消费明细、用量分析与账户资金，构建清�
 
 1. 在控制台“账号与安全 → API 权限”中创建并保存 API Token。
 2. 阅读[接入指南](jie-ru-shuo-ming/request.md)，确认认证方式、接口时区与查询范围。
-3. 根据业务场景选择接口，并按[响应格式](jie-ru-shuo-ming/response.md)处理查询结果。
+3. 根据业务场景选择接口，并按[响应格式](jie-ru-shuo-ming/request.md#响应格式)处理查询结果。
 
 所有接口均支持 GET 与 POST，统一返回 JSON。示例中的 `https://api.example.com` 为占位地址，请替换为实际接入地址。
 
@@ -58,4 +58,4 @@ description: 统一连接消费明细、用量分析与账户资金，构建清�
 * [用量汇总](xiao-fei-yu-yong-liang/usage.md)：按小时或自然日查看各 API Key 的消费与结算情况。
 * [查询账户余额](zhang-hu-zi-jin/balance.md)：获取余额、信用额度及已用信用的账户快照。
 
-有关返回值与故障处理，请参阅[响应格式](jie-ru-shuo-ming/response.md)和[状态码与错误处理](jie-ru-shuo-ming/errors.md)。
+有关返回值与故障处理，请参阅[响应格式](jie-ru-shuo-ming/request.md#响应格式)和[状态码与错误处理](jie-ru-shuo-ming/request.md#状态码与错误处理)。

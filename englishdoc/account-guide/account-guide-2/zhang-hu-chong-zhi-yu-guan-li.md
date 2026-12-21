@@ -2,7 +2,7 @@
 icon: square-dollar
 ---
 
-# Account Top-Up and Management
+# Account Top-up and Management
 
 Choose from **Alipay**, **WeChat Pay**, and **corporate bank transfer**.
 
@@ -10,7 +10,7 @@ Choose from **Alipay**, **WeChat Pay**, and **corporate bank transfer**.
 
 {% stepper %}
 {% step %}
-Select Financial Center in the left menu and open the [Financial Overview](https://console.nsclouds.com/finance/overview).
+Select Finance Center in the left menu and open the [Financial Overview](https://console.nsclouds.com/finance/overview).
 
 <figure><img src="../../.gitbook/assets/财务.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -33,6 +33,6 @@ Select a payment method and complete the top-up.
 {% step %}
 View your balance and top-up records
 
-View top-up records under [Top-Up Orders](https://console.nsclouds.com/finance/orders).
+View top-up records under [Top-up Orders](https://console.nsclouds.com/finance/orders).
 {% endstep %}
 {% endstepper %}

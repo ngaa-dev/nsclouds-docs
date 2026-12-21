@@ -247,11 +247,11 @@ If we agree, we also notify recipients to delete the information unless law or y
 
 6.5 Account cancellation: If the account has no assets, unpaid bills, or unresolved disputes, submit a cancellation ticket. We respond within three business days. Cancellation is irreversible and ends account access. Information is deleted or anonymized except where legally required to be retained.
 
-6.6 Copies: You may request a copy of personal information where legally permitted. Where feasible, we can send it directly to your designated third party.
+6.6 Copies: You may request a copy of personal information where legally permitted. Where feasible, we may transmit the copy directly to a third party designated by you.
 
 6.7 Automated decisions: If automated algorithmic results significantly affect your rights, you may request an explanation, and we will offer a feasible way to decline.
 
-6.8 Complaints: Contact us about processing concerns. After identity verification, we respond within 15 business days. If dissatisfied, you may complain to regulators.
+6.8 Complaints: Contact us about processing concerns. After identity verification, we respond within 15 business days. If you are dissatisfied with the response, you may submit a complaint to the relevant regulatory authorities.
 
 6.9 Cessation notice: If NewStream ceases operations, we stop collecting personal information and notify users at least 30 days beforehand through messages or announcements. After closure, we delete or anonymize retained information.
 

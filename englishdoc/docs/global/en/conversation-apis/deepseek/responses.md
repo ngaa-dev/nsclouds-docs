@@ -8,7 +8,7 @@ DeepSeek exposes Responses capabilities in this environment.
 This endpoint provides an OpenAI-compatible Responses path. Actual parameter support may vary by vendor and model.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `deepseek-v4-pro`
 * `deepseek-v4.1-flash`

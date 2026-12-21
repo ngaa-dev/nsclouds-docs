@@ -1,6 +1,6 @@
 # Platform and use cases
 
-## What the platform addresses
+## Product purpose
 
 Applications using multiple models must handle discovery, protocol differences, credentials, and cost reconciliation. NSCloud connects these tasks into a workflow from evaluation through integration to usage and spending review.
 

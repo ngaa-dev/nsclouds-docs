@@ -18,14 +18,14 @@ Before purchase, check supported models, allowance units, validity, rate limits,
 
 ## Financial records
 
-| Record | Question answered |
+| Record | Purpose |
 | --- | --- |
-| Account balance | What funds are currently available? |
-| Recharge orders | What is the recharge order status? |
-| Transactions | What account fund movements occurred? |
-| Bills and consumption details | What spending occurred in a period or request? |
+| Account balance | Current available account funds |
+| Recharge orders | Recharge processing and order status |
+| Transactions | Changes to account funds |
+| Bills and consumption details | Consumption for a reporting period or individual request |
 
-Align account, currency, timezone, and period before reconciling status and settlement. If payment has completed without a credit, retain the order identifier and contact support rather than repeatedly paying to resolve a display delay. Current checkout information defines methods and amount limits.
+Align account, currency, time zone, and period before reconciling status and settlement. If payment has completed without a credit, retain the order identifier and contact support rather than repeatedly paying to resolve a display delay. Current checkout information defines methods and amount limits.
 
 ## Agency and terms
 

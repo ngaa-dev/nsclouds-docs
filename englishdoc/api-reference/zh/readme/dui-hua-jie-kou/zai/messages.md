@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-Z.AI Messages protocol capabilities available in this environment.
+This endpoint provides Z.AI Messages protocol capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an Anthropic Messages-compatible request path. Behavior depends on currently supported capabilities.

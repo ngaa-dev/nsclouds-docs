@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-MiniMax conversation generation capabilities available in this environment.
+This endpoint provides MiniMax conversation generation capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Chat Completions-compatible request path. Supported parameters may vary by provider and model.

@@ -6,13 +6,13 @@ icon: lobster
 
 OpenClaw (formerly Moltbot, transitional name Clawdbot) is an open-source AI agent platform that brings conversational AI into multiple messaging channels, including DingTalk, Feishu, WeChat, and more. It supports multiple LLM providers and allows you to run AI agents that can interact across all these platforms.
 
-## Configure NS.AI Gateway
+## Configure NSCloud AI Gateway
 
 {% stepper %}
 {% step %}
 ### Prerequisites
 
-1. Register and sign in to: [NS.AI Gateway](https://console.nscloud.ai/)
+1. Register and sign in to: [NSCloud AI Gateway](https://console.nscloud.ai/)
 2. Navigate to your: [API Keys page](https://console.nscloud.ai/aillm/api-keys)
 3. Create a new API key
 4. Copy your key
@@ -21,7 +21,7 @@ OpenClaw (formerly Moltbot, transitional name Clawdbot) is an open-source AI age
 {% step %}
 ### Select a model and authenticate your API key
 
-1、Add the NS.AI Gateway address and the selected model to your \~/.openclaw/openclaw.json:
+1. Add the NSCloud AI Gateway address and the selected model to your \~/.openclaw/openclaw.json:
 
 ```json
 {
@@ -66,7 +66,7 @@ OpenClaw (formerly Moltbot, transitional name Clawdbot) is an open-source AI age
 }
 ```
 
-2、Set the API key as an environment variable
+2. Set the API key as an environment variable
 
 ```shellscript
 mkdir -p ~/.config/systemd/user/openclaw-gateway.service.d

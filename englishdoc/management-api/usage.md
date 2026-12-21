@@ -4,7 +4,7 @@ description: Review request counts, settlements, and spending by API Key, hour, 
 
 # Query usage summaries
 
-Return request counts, settlement counts, and total spending grouped by the selected hour or calendar day, API Key, and currency. When `app_key_id` is omitted, each Key is listed separately.
+Return request counts, settlement counts, and total spending grouped by the selected hour or calendar day, API Key, and currency. When `app_key_id` is omitted, each API Key is listed separately.
 
 ## Endpoint
 
@@ -19,7 +19,7 @@ GET or POST `/open-api/ai/v1/billing/usage`
 | `granularity` | string | No | `HOUR` or `DAY` (default). Values must be uppercase; other values return business code `400`. |
 | `startTime` | string | No | Inclusive start in the API time zone, formatted as `yyyy-MM-dd HH:mm:ss`. |
 | `endTime` | string | No | Exclusive end, using the same format and time zone as the start. |
-| `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all Keys in the current account. |
+| `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all API Keys in the current account. |
 
 ## Response fields
 
@@ -36,7 +36,7 @@ Fields below are in `data.list[]`.
 | `isFinal` | boolean | True when the spending amount for this summary has been settled and posted; false otherwise. |
 | `amount` | string | Total spending, with exactly 10 decimal places. |
 
-`data.total` counts groups at the selected granularity. See [response format](response.md) for int64 encoding and pagination consistency.
+`data.total` counts groups at the selected granularity. See [response format](request.md#response-format) for int64 encoding and pagination consistency.
 
 ## Request examples
 
@@ -153,7 +153,7 @@ Two API Keys each have one CNY summary per day: four records in total, all settl
 
 **Hourly summary**
 
-In this example, one Key incurred spending during the 23:00 hour on November 18, and another during the 00:00 hour on November 19.
+In this example, one API Key incurred spending during the 23:00 hour on November 18, and another during the 00:00 hour on November 19.
 
 ```json
 {

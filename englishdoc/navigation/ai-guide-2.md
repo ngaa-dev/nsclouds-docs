@@ -1,4 +1,4 @@
 # Quick Start
 
-* [Beginner Guide](../documentation/quick-start/beginner-guide.md)
-* [Online Experience](../documentation/quick-start/online-experience.md)
+* [Getting started](../documentation/quick-start/beginner-guide.md)
+* [Model playground](../documentation/quick-start/online-experience.md)

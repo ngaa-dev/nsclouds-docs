@@ -2,15 +2,15 @@
 icon: book
 ---
 
-# Online Experience
+# Model playground
 
-The online interface lets you select different types of models for more targeted results.
+The model playground provides browser-based evaluation of supported models.
 
 ## Language models
 
 {% stepper %}
 {% step %}
-Click New Chat in the left console navigation. Open a model detail page in Model Marketplace.
+Click New Chat in the left console navigation. Open a model detail page in Model catalog.
 {% endstep %}
 
 {% step %}

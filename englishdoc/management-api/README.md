@@ -6,7 +6,7 @@ description: >-
 
 # Management API
 
-Connect model usage with financial operations. The NewStream Management API brings consumption records, usage summaries, and account balances into your business systems, giving your team a unified view of model spending and account funds.
+The NSCloud Management API provides consumption records, usage summaries, and account balance queries for integration with internal reporting and financial systems.
 
 ## From individual calls to account funds
 
@@ -14,7 +14,7 @@ The Management API connects request-level records, periodic usage, and shared ac
 
 | Scenario                           | Capability                                                                                               |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Reconciliation and investigation   | Locate a call by request identifier and verify its model, Token usage, and posted amount.                |
+| Reconciliation and investigation   | Locate a call by request identifier and verify its model, token usage, and posted amount.                |
 | Usage analysis and cost management | Review request volumes, settlements, and spending trends by API Key, hour, or calendar day.              |
 | Account funds monitoring           | Read the balance, credit limit, and outstanding credit usage to understand the current funding position. |
 
@@ -35,18 +35,18 @@ The Management API connects request-level records, periodic usage, and shared ac
 
 Historical queries also use your identity at the time of the API request. After a team or role change, subsequent requests use the new account scope. Consumption records and usage summaries cover all API Keys in that account. To filter by a specific Key, supply its public identifier as `app_key_id`. Balance queries return the account's shared funds.
 
-## Get started
+## Getting started
 
-For your first integration:
+Complete the following steps before integration:
 
 1. Create and save an API Token under **Account & Security → API Permissions** in the console.
 2. Read the [integration guide](readme/request.md) to confirm authentication, API time zones, and query limits.
-3. Select an endpoint for your scenario and handle results using the [response format](readme/response.md).
+3. Select an endpoint for your scenario and handle results using the [response format](readme/request.md#response-format).
 
 All endpoints support GET and POST and return JSON. Replace the placeholder `https://api.example.com` in examples with your actual endpoint.
 
-* [Consumption records](readme/consumptions.md): inspect the model, Token usage, and settled amount for individual calls.
+* [Consumption records](readme/consumptions.md): inspect the model, token usage, and settled amount for individual calls.
 * [Usage summary](readme/usage.md): review spending and settlement by API Key, hour, or calendar day.
 * [Account balance](readme/balance.md): retrieve a snapshot of the balance, credit limit, and outstanding credit usage.
 
-See [response format](readme/response.md) and [status codes and error handling](readme/errors.md) for response handling and troubleshooting.
+See [response format](readme/request.md#response-format) and [status codes and error handling](readme/request.md#status-codes-and-error-handling) for response handling and troubleshooting.

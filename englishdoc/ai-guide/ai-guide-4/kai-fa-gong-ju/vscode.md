@@ -2,13 +2,13 @@
 icon: vscode
 ---
 
-# Vscode
+# VS Code
 
 ## VS Code AI Setup
 
 Download VS Code from the official website: [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
-## 1、Configure a model in VS Code
+## 1. Configure a model in VS Code
 
 {% stepper %}
 {% step %}
@@ -34,6 +34,6 @@ Download VS Code from the official website: [https://code.visualstudio.com/downl
 {% endstep %}
 {% endstepper %}
 
-## 2、Chat in VS Code
+## 2. Chat in VS Code
 
 <figure><img src="../../../.gitbook/assets/68c3e11c0000e (1).png" alt=""><figcaption></figcaption></figure>

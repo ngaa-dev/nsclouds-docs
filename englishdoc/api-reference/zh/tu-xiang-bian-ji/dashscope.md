@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-DashScope image editing capabilities available in this environment.
+This endpoint provides DashScope image editing capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Images-compatible request path. Capabilities may vary by provider and model.

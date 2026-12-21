@@ -23,7 +23,7 @@ Review capabilities, pricing, and availability in the [model catalog](https://co
 
 ## 4. Create an API key
 
-Open [API Keys](https://console.nscloud.ai/aillm/api-keys), create a credential for model requests, and save it as instructed. Load the key from an environment variable or protected configuration. Keep it out of public repositories, browser code, and shared documents.
+Open [API Keys](https://console.nscloud.ai/aillm/api-keys), create a credential for model requests, and save it as instructed. Load the key from an environment variable or protected configuration. Do not include the credential in public repositories, browser code, or shared documents.
 
 The Management API uses a separate API Token. Do not use that token as a model API key.
 

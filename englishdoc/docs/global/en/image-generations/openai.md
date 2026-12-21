@@ -8,7 +8,7 @@ OpenAI exposes image generation capabilities in this environment.
 This endpoint provides gpt-image-2 image capabilities through the OpenAI Images API.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `gpt-image-2`
 * `gpt-image-2.5-flare-az`
@@ -24,12 +24,12 @@ This endpoint provides gpt-image-2 image capabilities through the OpenAI Images 
 
 | Parameter            | Support                                                                                               |
 | -------------------- | ----------------------------------------------------------------------------------------------------- |
-| `prompt`             | Required. Reference maximum length is 32000 characters.                                               |
-| `n`                  | Optional. Reference range is 1-10; the actual number of returned images can be lower than requested.  |
+| `prompt`             | Required. The documented maximum length is 32000 characters.                                               |
+| `n`                  | Optional. The documented range is 1-10; the actual number of returned images can be lower than requested.  |
 | `size`               | Optional. Supports `auto` and the fixed sizes listed below.                                           |
 | `quality`            | Optional. Supports `low`, `medium`, and `high`; omitted, `auto`, and `standard` are billed as `high`. |
 | `background`         | Optional. Supports `opaque` and `auto`.                                                               |
-| `moderation`         | Optional. Supported only on image generations; accepts `low` and `auto`.                              |
+| `moderation`         | Optional. Supported only for image generation; accepts `low` and `auto`.                              |
 | `output_format`      | Optional. Supports `png` and `jpeg`.                                                                  |
 | `output_compression` | Optional. Range is 0-100 and applies only to `jpeg`; omit it for `png` or set it to 100.              |
 

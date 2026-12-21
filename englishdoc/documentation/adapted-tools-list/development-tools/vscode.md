@@ -2,17 +2,17 @@
 icon: vscode
 ---
 
-# VScode
+# VS Code
 
-## VScode AI Guide
+## VS Code AI Guide
 
 Go to the VS Code official website to download [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
-## 1. Configure Models in VScode
+## 1. Configure Models in VS Code
 
 {% stepper %}
 {% step %}
-**Open VSCode and find Extensions: Marketplace on the left side of the interface**
+**Open VS Code and find Extensions: Marketplace on the left side of the interface**
 {% endstep %}
 
 {% step %}
@@ -34,6 +34,6 @@ Go to the VS Code official website to download [https://code.visualstudio.com/do
 {% endstep %}
 {% endstepper %}
 
-## 2. Use VScode Chat
+## 2. Use VS Code Chat
 
 <figure><img src="../../.gitbook/assets/68c3e11c0000e.png" alt=""><figcaption></figcaption></figure>

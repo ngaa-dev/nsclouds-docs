@@ -7,7 +7,7 @@ icon: chalkboard-user
 Account identity verification supports **personal verification** and **enterprise verification**.
 
 {% hint style="warning" %}
-Verification determines **ownership of accounts and resources**. If a business verifies using personal details, staff changes or ownership disputes may disrupt business and cause financial losses. Before verification, confirm whether resources purchased and used on [**NS.AI Gateway**](https://console.nsclouds.com/) belong to an **individual** or an **enterprise**.
+Verification determines **ownership of accounts and resources**. If a business verifies using personal details, staff changes or ownership disputes may disrupt business and cause financial losses. Before verification, confirm whether resources purchased and used on [**NSCloud AI Gateway**](https://console.nsclouds.com/) belong to an **individual** or an **enterprise**.
 {% endhint %}
 
 > For help with verification, contact support@ngaa.com.cn.

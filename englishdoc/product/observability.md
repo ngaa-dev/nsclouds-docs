@@ -2,7 +2,7 @@
 
 ## From totals to individual requests
 
-Use [usage](https://console.nscloud.ai/aillm/usage) for scale and costs and [access logs](https://console.nscloud.ai/aillm/logs) for individual requests. Fix the analysis scope, compare models or keys, then correlate unusual records.
+Use [usage](https://console.nscloud.ai/aillm/usage) for scale and costs and [access logs](https://console.nscloud.ai/aillm/logs) for individual requests. Define the analysis scope, compare models or API Keys, and correlate anomalous records.
 
 | Goal | Inspect | Considerations |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Use [usage](https://console.nscloud.ai/aillm/usage) for scale and costs and [acc
 
 ## Investigation workflow
 
-1. Record incident time and timezone, model, application, and public key identifier.
+1. Record incident time and time zone, model, application, and public key identifier.
 2. Check usage for changes over the same period.
 3. Locate the request in access logs and retain any request identifier supplied by the response or logs.
 4. Compare application timeouts, retries, cancellations, and parsing. Keep full credentials and sensitive bodies out of logs.

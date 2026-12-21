@@ -8,7 +8,7 @@ Moonshot AI exposes Messages protocol capabilities in this environment.
 This endpoint provides an Anthropic Messages-compatible path. Actual behavior depends on current supported capabilities.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `kimi-k3`
 * `kimi-k3-large`

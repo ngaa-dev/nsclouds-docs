@@ -2,15 +2,15 @@
 icon: book
 ---
 
-# Online Experience
+# Model playground
 
-The product provides a flexible online experience interface. Users can select different types of models to obtain more targeted output results.
+The model playground provides browser-based evaluation of supported models.
 
 ## Language Models
 
 {% stepper %}
 {% step %}
-In the left navigation bar of the console, click "New Chat". In Model Factory, open the model details page
+In the left navigation bar of the console, click "New Chat". In Model catalog, open the model details page
 {% endstep %}
 
 {% step %}

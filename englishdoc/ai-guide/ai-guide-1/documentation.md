@@ -13,9 +13,9 @@ The platform brings model access, credential management, usage analytics, and ac
 
 ## Core capabilities
 
-| Capability | What you can do | Learn more |
+| Capability | Description | Related documentation |
 | --- | --- | --- |
-| Model discovery and selection | Browse model groups, capabilities, and pricing in the model catalog to find a fit for your task. | [Model catalog](mo-xing-guang-chang.md) |
+| Model discovery and selection | Browse model groups, capabilities, and pricing in the model catalog to find a model appropriate for the workload. | [Model catalog](mo-xing-guang-chang.md) |
 | Browser-based evaluation | Chat with models or try image generation and audio transcription. Available features depend on the selected model. | [Playground](../ai-guide-2/zai-xian-ti-yan.md) |
 | Model API access | Integrate conversation, image generation and editing, audio transcription, and embeddings using protocols supported by each model. | Top navigation: API Center → AI Gateway Model API |
 | API key management | Create, inspect, reset, or delete credentials for model requests. | [Getting started](../ai-guide-2/xin-shou-zhi-yin.md) |
@@ -43,7 +43,7 @@ A shared entry point does not mean every model supports the same features or par
 4. **Connect your application**: Select an endpoint in API Center and configure the service URL, model ID, credentials, and parameters as documented.
 5. **Monitor usage**: Review usage analytics, request logs, and billing records to track results and costs.
 
-For step-by-step instructions, see [Getting started](../ai-guide-2/xin-shou-zhi-yin.md).
+For detailed procedures, see [Getting started](../ai-guide-2/xin-shou-zhi-yin.md).
 
 ## Key terms
 

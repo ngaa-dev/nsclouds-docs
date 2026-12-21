@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-OpenAI embedding capabilities available in this environment.
+This endpoint provides OpenAI embedding capabilities in the current environment.
 
 {% hint style="success" %}
 This endpoint provides an OpenAI Embeddings-compatible request path. Supported parameters may vary by provider and model.

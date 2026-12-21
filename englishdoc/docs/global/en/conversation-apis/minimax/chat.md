@@ -8,7 +8,7 @@ MiniMax exposes conversation capabilities in this environment.
 This endpoint provides an OpenAI-compatible Chat Completions path. Actual parameter support may vary by vendor and model.
 {% endhint %}
 
-**Supported models：**
+**Supported models:**
 
 * `MiniMax-M3`
 

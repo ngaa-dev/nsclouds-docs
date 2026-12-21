@@ -17,10 +17,8 @@
 | Request identifier | Correlation value for requests, logs, and consumption when supplied |
 | Account balance | Financial account funds, distinct from remaining subscription allowances |
 
-## Sources and applicability
+## Applicability
 
-This section uses existing repository gateway, account, and management API documentation as its product source. It follows the task-oriented organization of [Modelink documentation](https://docs.modelink.ai/) with independently written NSCloud content. Models, endpoints, and capabilities on the reference site do not establish NSCloud features.
+This documentation describes NSCloud AI Gateway, console operations, account management, and management APIs. Current model availability, prices, subscription entitlements, and permissions are defined by the console and the applicable API reference.
 
-The [NSCloud console](https://console.nscloud.ai/) requires login and dynamic rendering. A complete screen-by-screen authenticated review was not performed for this documentation. Button positions, exhaustive current model lists, prices, and unverified features are therefore not fixed here. Current console information, endpoint documentation, and applicable agreements govern operational rules, permissions, service assurances, and data processing.
-
-Pages distinguish application recommendations from documented product features. Apply caching controls, query windows, and credential invalidation rules using the corresponding endpoint documentation. Where older guides contain other console domains, locate the same module through current console navigation.
+Endpoint-specific documentation defines request parameters, caching behavior, query boundaries, and credential requirements. Applicable service agreements define data processing and contractual obligations. Access account, team, and financial modules through the current NSCloud console.

@@ -5,8 +5,6 @@
 ## 接入说明
 
 * [接入指南](jie-ru-shuo-ming/request.md)
-* [响应格式](jie-ru-shuo-ming/response.md)
-* [状态码与错误处理](jie-ru-shuo-ming/errors.md)
 
 ## 消费与用量
 

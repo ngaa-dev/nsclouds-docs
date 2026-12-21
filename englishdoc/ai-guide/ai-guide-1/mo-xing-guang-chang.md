@@ -9,7 +9,7 @@ The model catalog introduces the models available through the platform. In the c
 
 ## Choose a model for your task
 
-| Task | What to check |
+| Task | Evaluation criteria |
 | --- | --- |
 | Conversation, writing, and coding assistance | Text generation capabilities, context limits, output quality, and supported protocols. |
 | Image understanding | Image input support, accepted formats, and size limits. |

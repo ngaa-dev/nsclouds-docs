@@ -4,9 +4,9 @@ icon: claude
 
 # Claude Code
 
-If Claude Code is already installed, update the following environment variables. Get an API Key at [https://aillm.nscloud.ai](https://aillm.nscloud.ai). This example uses DeepSeek.
+If Claude Code is already installed, update the following environment variables. Create an API Key at [https://aillm.nscloud.ai](https://aillm.nscloud.ai). This example uses DeepSeek.
 
-## 1、Linux / Mac users
+## 1. Linux / Mac users
 
 Run in a terminal:
 
@@ -22,7 +22,7 @@ export CLAUDE_CODE_EFFORT_LEVEL="max"
 export CLAUDE_CODE_AUTO_COMPACT_WINDOW="786432"
 ```
 
-## 2、Windows users
+## 2. Windows users
 
 Run in PowerShell:
 
@@ -49,7 +49,7 @@ claude
 These commands apply only to the current terminal session and programs started from it. For persistent configuration on Linux / macOS, add the exports to your shell startup file, such as `~/.bashrc` or `~/.zshrc`. On Windows, add the variables to user environment settings and reopen the terminal.
 {% endhint %}
 
-## 3、Install Claude Code from scratch
+## 3. Install and configure Claude Code
 
 {% stepper %}
 {% step %}

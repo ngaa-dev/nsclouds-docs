@@ -11,7 +11,7 @@
 | Audio transcription | Speech to text | Format, size, duration, language |
 | Embeddings | Semantic retrieval and similarity | Input limits, dimensions, storage compatibility |
 
-These are documented capability categories, not capabilities of every model. Consult the model factory and API Center for the actual model scope.
+These are documented capability categories, not capabilities of every model. Consult the model catalog and API Center for the actual model scope.
 
 ## Selection method
 

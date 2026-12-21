@@ -6,7 +6,7 @@ After signing in to the [console](https://console.nscloud.ai/), confirm your acc
 
 | Module | Purpose | Recommended action |
 | --- | --- | --- |
-| [Model factory](https://console.nscloud.ai/aillm/model) | Browse models, capabilities, and prices | Confirm identifiers and task support |
+| [Model catalog](https://console.nscloud.ai/aillm/model) | Browse models, capabilities, and prices | Confirm identifiers and task support |
 | [New chat](https://console.nscloud.ai/aillm/chat) | Evaluate outputs online | Compare fixed examples, then validate through the API |
 | [API Keys](https://console.nscloud.ai/aillm/api-keys) | Maintain model credentials | Track keys and application ownership |
 | [Usage](https://console.nscloud.ai/aillm/usage) | Review costs, requests, and tokens | Compare a fixed period by model or key |
@@ -20,7 +20,7 @@ After signing in to the [console](https://console.nscloud.ai/), confirm your acc
 
 ## Common workflows
 
-1. **First evaluation**: Prepare account → model factory → new chat → API Keys → endpoint documentation → first request.
+1. **First evaluation**: Prepare account → model catalog → new chat → API Keys → endpoint documentation → first request.
 2. **Daily operations**: Usage → access logs → finance center → adjust application usage or team budgets as needed.
 3. **System integration**: API permissions → management API guide → consumption, usage, or balance queries.
 
