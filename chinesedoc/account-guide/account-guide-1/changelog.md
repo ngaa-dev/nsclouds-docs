@@ -10,7 +10,7 @@ icon: square-github
 
 访问[**注册页面**](https://console.nsclouds.com/register)，通过邮箱、手机号、第三方微信账号注册；点击【发送注册链接】
 
-<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/微信图片_20261221110109_209_137.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
