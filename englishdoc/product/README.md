@@ -17,6 +17,6 @@ NSCloud provides model access, application integration, and operational manageme
 
 ## API reference
 
-The top-level **API Center** provides model endpoint references and management APIs. Use model API documentation for protocol-specific parameters and examples. Use the management API integration guide for authentication, query limits, response parsing, and error handling.
+The **API Center** section in the sidebar provides model endpoint references and management APIs. Use model API documentation for protocol-specific parameters and examples. Use the management API integration guide for authentication, query limits, response parsing, and error handling.
 
 [Console](https://console.nscloud.ai/) · [Model catalog](https://console.nscloud.ai/aillm/model) · [API Keys](https://console.nscloud.ai/aillm/api-keys)

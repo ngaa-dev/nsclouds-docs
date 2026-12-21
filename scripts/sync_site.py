@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate both GitBook entry points from one bilingual site structure."""
+"""Generate Free-plan GitBook variants and their complete bilingual sidebars."""
 import argparse
 from pathlib import Path
 import re
@@ -36,38 +36,40 @@ def space(key, language, directory, default):
                 content=dict(directory='/' + directory, language=language))
 
 
-def section(key, title, english, path, directories, default_language, default=False):
-    return dict(type='section', key=key, title=title, localizedTitle={'en': english},
-                path=path, default=default, children=[
-                    space('space-1' if key == 'section-1' and lang == 'zh' else key + '-' + lang,
-                          lang, directory, default_language)
-                    for lang, directory in zip(('zh', 'en'), directories)])
+def summary(folder):
+    """Append API trees as ordinary pages, rather than paid site sections."""
+    directory = ROOT / folder
+    title = 'API中心' if folder == 'chinesedoc' else 'API Center'
+    marker = f'* [{title}](api-reference/README.md)'
+    source = (directory / 'SUMMARY.md').read_text().split(marker)[0].rstrip()
+    entries = [marker]
+    for prefix in ('api-reference/zh', 'api-reference/management-api'):
+        for line in (directory / prefix / 'SUMMARY.md').read_text().splitlines():
+            if re.match(r'^\s*[*+-] \[', line):
+                entries.append('  ' + re.sub(
+                    r'\]\(([^\s)]+)', lambda m: '](' + prefix + '/' + m[1], line))
+    return source + '\n' + '\n'.join(entries) + '\n'
 
 
 def config(language):
     return {'$schema': 'https://api.gitbook.com/gitbook-docs.yaml', 'site': {
         'title': 'NewStream Docs', 'structure': [
-            section('section-1', '文档中心', 'Documentation', 'documentation',
-                    ('chinesedoc', 'englishdoc'), language, True),
-            dict(type='section-group', key='api-center', title='API中心',
-                 localizedTitle={'en': 'API Center'}, icon='terminal', children=[
-                     section('section-2', 'AI网关模型API', 'AI Gateway Model API', 'api-reference',
-                             ('chinesedoc/api-reference/zh', 'englishdoc/api-reference/zh'), language),
-                     section('section-5', '管理端API', 'Management API', 'management-api',
-                             ('chinesedoc/api-reference/management-api', 'englishdoc/management-api'), language)
-                 ])]}}
+            space('space-1', 'zh', 'chinesedoc', language),
+            space('section-1-en', 'en', 'englishdoc', language)]}}
 
 
 def validate(data):
+    nodes = data['site']['structure']
+    assert len(nodes) == 2 and all(node['type'] == 'space' for node in nodes), (
+        'Free-plan sites must use two top-level language variants without sections or groups'
+    )
+    assert {node['content']['language'] for node in nodes} == {'zh', 'en'}
+    validate_translations(nodes)
     keys = set()
     def walk(nodes):
         for node in nodes:
             assert node['key'] not in keys, node['key']
             keys.add(node['key'])
-            if node['type'] == 'section':
-                assert sum(child.get('default', False) for child in node['children']) == 1
-                assert {child['content']['language'] for child in node['children']} == {'zh', 'en'}
-                validate_translations(node['children'])
             if node['type'] == 'space':
                 directory = ROOT / node['content']['directory'].lstrip('/')
                 assert (directory / 'README.md').is_file(), directory
@@ -85,6 +87,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
+    for folder in ('chinesedoc', 'englishdoc'):
+        target = ROOT / folder / 'SUMMARY.md'
+        output = summary(folder)
+        if args.check:
+            if target.read_text() != output:
+                sys.exit(f'{target}: API sidebar out of sync; run python3 scripts/sync_site.py')
+        else:
+            target.write_text(output)
     for language, folder in [('zh', 'chinesedoc'), ('en', 'englishdoc')]:
         data = config(language)
         validate(data)

@@ -29,7 +29,7 @@ The Management API uses a separate API Token. Do not use that token as a model A
 
 ## 5. Make your first request
 
-In the top navigation, open **API Center → AI Gateway Model API** and select the capability, provider, and endpoint:
+In the sidebar, open **API Center → AI Gateway Model API** and select the capability, provider, and endpoint:
 
 1. Confirm the model ID and supported protocol.
 2. Configure the service URL, authentication headers, and required parameters as documented.

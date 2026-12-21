@@ -6,7 +6,7 @@ description: Model capabilities, integration workflows, billing, and supported t
 
 NSCloud AI Gateway provides application access to models from multiple service providers. This guide covers model discovery, online evaluation, application integration, and operational optimization, including model capabilities, console workflows, billing, semantic caching, and configuration of development tools and agents.
 
-For platform scope, overall functionality, and operational workflows, refer to the [product documentation](../product/README.md). For endpoint parameters and response structures, use **API Center → AI Gateway Model API** in the top navigation.
+For platform scope, overall functionality, and operational workflows, refer to the [product documentation](../product/README.md). For endpoint parameters and response structures, use **API Center → AI Gateway Model API** in the sidebar.
 
 ## Intended audience
 

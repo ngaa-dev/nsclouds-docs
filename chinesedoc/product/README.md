@@ -17,6 +17,6 @@
 
 ## API 参考
 
-顶部 **API中心** 提供模型接口及管理端接口文档。模型接口文档说明具体协议的参数与请求示例；管理端接入指南统一说明认证、查询范围、响应解析与错误处理。
+侧栏 **API中心** 提供模型接口及管理端接口文档。模型接口文档说明具体协议的参数与请求示例；管理端接入指南统一说明认证、查询范围、响应解析与错误处理。
 
 [进入控制台](https://console.nscloud.ai/) · [模型工厂](https://console.nscloud.ai/aillm/model) · [API Keys](https://console.nscloud.ai/aillm/api-keys)

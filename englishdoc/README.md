@@ -20,10 +20,10 @@ NSCloud gives developers and organizations a single platform for accessing AI mo
 
 ## API documentation
 
-Open **API Center** in the top navigation to access:
+Open [API Center](api-reference/README.md) in the sidebar to access:
 
-* **AI Gateway Model API**: Models, protocols, parameters, and examples organized by capability and provider. Authenticate with an API Key.
-* **Management API**: Queries for consumption records, usage summaries, and account balances. Authenticate with an API Token.
+* [**AI Gateway Model API**](api-reference/zh/README.md): Models, protocols, parameters, and examples organized by capability and provider. Authenticate with an API Key.
+* [**Management API**](api-reference/management-api/README.md): Queries for consumption records, usage summaries, and account balances. Authenticate with an API Token.
 
 Model requests and management queries use separate credentials. Follow the authentication requirements in the relevant API reference.
 

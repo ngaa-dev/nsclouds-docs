@@ -17,12 +17,12 @@ The platform brings model access, credential management, usage analytics, and ac
 | --- | --- | --- |
 | Model discovery and selection | Browse model groups, capabilities, and pricing in the model catalog to find a model appropriate for the workload. | [Model catalog](mo-xing-guang-chang.md) |
 | Browser-based evaluation | Chat with models or try image generation and audio transcription. Available features depend on the selected model. | [Playground](../ai-guide-2/zai-xian-ti-yan.md) |
-| Model API access | Integrate conversation, image generation and editing, audio transcription, and embeddings using protocols supported by each model. | Top navigation: API Center → AI Gateway Model API |
+| Model API access | Integrate conversation, image generation and editing, audio transcription, and embeddings using protocols supported by each model. | Sidebar: API Center → AI Gateway Model API |
 | API key management | Create, inspect, reset, or delete credentials for model requests. | [Getting started](../ai-guide-2/xin-shou-zhi-yin.md) |
 | Usage analytics and request logs | Review costs, request counts, and token usage by model or API key, and investigate failures using request logs. | [Usage](https://console.nscloud.ai/aillm/usage), [Request logs](https://console.nscloud.ai/aillm/logs) |
 | Cache controls | Configure cache reads and writes for supported endpoints, choosing whether to reuse responses based on your application's freshness requirements. | [Semantic caching](../ai-guide-3/yu-yi-huan-cun-shi-yong.md) |
 | Team and billing administration | Manage team members and review balances, top-up orders, transactions, and bills. | [Account user guide](../../account-guide/README.md) |
-| Management API | Integrate consumption records, usage summaries, and balance queries into internal systems. | Top navigation: API Center → Management API |
+| Management API | Integrate consumption records, usage summaries, and balance queries into internal systems. | Sidebar: API Center → Management API |
 
 {% hint style="info" %}
 A shared entry point does not mean every model supports the same features or parameters. Check the console and the relevant API reference for current availability, supported protocols, billing options, subscription entitlements, and usage limits.

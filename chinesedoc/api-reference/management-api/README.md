@@ -8,7 +8,7 @@ description: 统一连接消费明细、用量分析与账户资金，构建清�
 
 ## 接口导航
 
-<table data-column-title-hidden data-view="cards"><thead><tr><th align="center"></th><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><a href="../../management-api/consumptions.md"><strong>消费明细查询</strong></a></td><td align="center">追踪单次模型调用、Token 用量与结算金额。</td><td><a href="../../management-api/consumptions.md">consumptions.md</a></td></tr><tr><td align="center"><a href="../../management-api/usage.md"><strong>用量汇总查询</strong></a></td><td align="center">按小时或自然日查看模型用量与消费。</td><td><a href="../../management-api/usage.md">usage.md</a></td></tr><tr><td align="center"><a href="../../management-api/balance.md"><strong>账户余额查询</strong></a></td><td align="center">查询余额、信用额度及已用信用。</td><td><a href="../../management-api/balance.md">balance.md</a></td></tr></tbody></table>
+<table data-column-title-hidden data-view="cards"><thead><tr><th align="center"></th><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><a href="readme/consumptions.md"><strong>消费明细查询</strong></a></td><td align="center">追踪单次模型调用、Token 用量与结算金额。</td><td><a href="readme/consumptions.md">consumptions.md</a></td></tr><tr><td align="center"><a href="readme/usage.md"><strong>用量汇总查询</strong></a></td><td align="center">按小时或自然日查看模型用量与消费。</td><td><a href="readme/usage.md">usage.md</a></td></tr><tr><td align="center"><a href="readme/balance.md"><strong>账户余额查询</strong></a></td><td align="center">查询余额、信用额度及已用信用。</td><td><a href="readme/balance.md">balance.md</a></td></tr></tbody></table>
 
 ## 从调用记录到资金全貌
 
