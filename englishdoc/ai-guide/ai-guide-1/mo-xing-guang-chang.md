@@ -1,21 +1,31 @@
 ---
 icon: compass
+description: Explore model capabilities and pricing to select a model for your workload.
 ---
 
-# Model Marketplace
+# Model catalog
 
-NewStream Model Marketplace aggregates leading models and provides developers and enterprises with faster, more capable, and more reliable model API access to build and scale AI applications across different fields.
+The model catalog introduces the models available through the platform. In the console, this area is labeled **模型工厂** in Chinese. Open the [model catalog](https://console.nscloud.ai/aillm/model) to browse model groups, capabilities, and pricing, then consult the API reference for integration requirements.
 
-<figure><img src="../../.gitbook/assets/模型工厂 (1).png" alt=""><figcaption></figcaption></figure>
+## Choose a model for your task
 
-## Multimodal model access made easy
+| Task | What to check |
+| --- | --- |
+| Conversation, writing, and coding assistance | Text generation capabilities, context limits, output quality, and supported protocols. |
+| Image understanding | Image input support, accepted formats, and size limits. |
+| Image generation and editing | Support for the operation, output dimensions and count, and source image requirements. |
+| Audio transcription | Accepted audio formats, file limits, and supported languages. |
+| Semantic retrieval | Embeddings endpoint, output dimensions, and input limits. |
 
-NewStream Model Marketplace offers language, vision-language, reasoning, and other leading models for text generation, multimodal understanding, and complex reasoning.
+Models offering similar capabilities may use different parameters, limits, and billing units. Check the model details and the relevant endpoint in API Center.
 
-* **Leading domestic models**
+## Evaluate before integrating
 
-Supported models include DeepSeek-v4-pro, MiniMax2.7, Kimi-k3, glm-5.2, and the Qwen3 series, covering language, speech, and image applications.
+1. Shortlist models based on the task, capabilities, and pricing.
+2. Test representative inputs in the [playground](../ai-guide-2/zai-xian-ti-yan.md).
+3. Confirm the protocol, model ID, and required parameters, then validate with a small set of API requests.
+4. Review actual usage and costs on the [Usage](https://console.nscloud.ai/aillm/usage) page before expanding adoption.
 
-* **Standard pricing, pay as you go**
-
-All model APIs support on-demand requests and flexible billing, allowing quick application integration without deploying servers.
+{% hint style="info" %}
+Model availability, versions, and prices can change. Refer to the current console listings and API reference rather than relying on a fixed list in this guide.
+{% endhint %}

@@ -1,43 +1,44 @@
 ---
 icon: bolt
+description: 准备 NSCloud 账号、选择模型并完成首次 API 调用。
 ---
 
 # 新手指引
 
-新流云AI网关是一个集成了大型语言模型（LLMs）并引入语义级缓存技术和其他AI模型的统一接口平台，旨在为企业和开发者提供高效，灵活且更经济的解决方案。
+本指南帮助您完成从账号准备到首次模型调用的基本流程。开始前，请准备可用账号，并确认您具备目标服务的访问权限。
 
-{% hint style="success" %}
-**预计时间: 5 分钟。** 您只需要注册一个账号和一个APIkey即可.
-{% endhint %}
+## 1. 注册并登录
 
-## 首次使用步骤
+访问 [NSCloud 控制台](https://console.nscloud.ai/)，按页面提示注册并登录。如已有账号，直接登录即可。
 
-{% stepper %}
-{% step %}
-#### 注册账号并登录
+## 2. 完成账号与费用准备
 
-访问[注册页面](https://console.nsclouds.com/register)，通过邮箱注册或手机号注册的方式来注册新账号。注册成功后，访问登录页面，登录[控制台](https://console.nsclouds.com/)。
-{% endstep %}
+根据页面提示完成必要的[实名认证](../../account-guide/account-guide-2/shi-ming-ren-zheng.md)，并在财务中心确认余额与支付状态。充值操作请参阅[账户充值与管理](../../account-guide/account-guide-2/zhang-hu-chong-zhi-yu-guan-li.md)。
 
-{% step %}
-#### 实名认证
+控制台提供[套餐订阅](https://console.nscloud.ai/aillm/packages)入口。使用套餐前，请核对可用模型、有效期、额度及速率限制；具体购买选项和适用条件以当前页面为准。
 
-访问实名认证页面，完成个人或企业认证。具体请参见[实名认证](https://app.gitbook.com/s/IcZ2cuJ1QX5IpjZ6ztGO/zhang-hao-guan-li/shi-ming-ren-zheng)。
-{% endstep %}
+## 3. 选择并体验模型
 
-{% step %}
-#### 充值账号
+在[模型工厂](https://console.nscloud.ai/aillm/model)查看模型能力、价格和可用状态，再进入[新建对话](https://console.nscloud.ai/aillm/chat)体验效果。操作说明请参阅[在线体验](zai-xian-ti-yan.md)。
 
-访问账户概览页面，完成账户充值。付款方式支持支付宝、微信和对公账户。具体请参见[账户充值和管理](https://app.gitbook.com/s/IcZ2cuJ1QX5IpjZ6ztGO/zhang-hao-guan-li/zhang-hu-chong-zhi-yu-guan-li)。
-{% endstep %}
+## 4. 创建 API Key
 
-{% step %}
-#### 获取APIkey
+打开 [API Keys](https://console.nscloud.ai/aillm/api-keys)，创建用于模型调用的密钥，并按页面提示妥善保存。应用应从环境变量或受保护的配置中读取密钥，避免写入公开代码、前端页面或共享文档。
 
-如果使用 API，访问API [密钥管理页面](https://console.nsclouds.com/aillm/api-keys)，创建一个 API 密钥。具体请参见管理 API 密钥。
-{% endstep %}
-{% endstepper %}
+管理端 API 使用独立的 API Token，不应将其作为模型调用密钥。
 
-## 查看模型
+## 5. 发起首次 API 请求
 
-您可以在大语言模型服务页面查看平台支持的[大语言模型列表](https://console.nsclouds.com/aillm/model)。
+从顶部 **API中心 → AI网关模型API** 选择能力分类和服务提供商，打开目标接口文档：
+
+1. 确认模型标识及其支持的协议。
+2. 按文档配置服务地址、认证头和必填参数。
+3. 使用接口页面的请求示例发起调用，检查状态码与响应内容。
+
+控制台地址用于网页操作；模型 API 的服务地址请以对应接口文档为准。
+
+如需接入编程工具或智能体，请参阅[已适配工具列表](../ai-guide-4/README.md)。
+
+## 6. 查看用量并排查问题
+
+调用后，在[使用情况](https://console.nscloud.ai/aillm/usage)中查看用量与费用，在[访问日志](https://console.nscloud.ai/aillm/logs)中检查请求状态。出现问题时，先核对凭证、模型标识、参数与账户状态；仍无法解决时，请参阅[常见问题](../../help-center/help-center.md)或[提交工单](../../help-center/wen-ti-gong-dan-ti-jiao.md)。

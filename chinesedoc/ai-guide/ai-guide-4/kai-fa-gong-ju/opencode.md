@@ -1,5 +1,4 @@
 ---
-icon: terminal
 layout:
   title:
     visible: false

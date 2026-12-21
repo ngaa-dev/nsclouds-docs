@@ -1,14 +1,57 @@
 ---
 icon: rocket-launch
+description: Learn about NSCloud AI Gateway, its capabilities, use cases, and integration workflow.
 ---
 
-# Product Introduction
+# Product overview
 
-NewStream AI Gateway brings together leading models through a unified API for conversation generation, image creation and processing, audio analysis and generation, embeddings, and other AI services. Integrate once to access multiple providers, reducing the work of adapting APIs and managing separate keys, and improving development and deployment efficiency.\
-Standardized interfaces adapt to different business scenarios and provide low latency and reliable AI capabilities, particularly for edge intelligence and real-time content processing.
+## What is NSCloud AI Gateway?
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><strong>Quick Start</strong></td><td>Start here to try the AI Gateway platform</td><td><a href="../ai-guide-2/xin-shou-zhi-yin.md">xin-shou-zhi-yin.md</a></td></tr><tr><td><h4><i class="fa-compass" style="color:$primary;">:compass:</i></h4></td><td><strong>Online Experience</strong></td><td>Try language, vision, and other model capabilities online</td><td><a href="../ai-guide-2/zai-xian-ti-yan.md">zai-xian-ti-yan.md</a></td></tr></tbody></table>
+NSCloud AI Gateway provides developers and organizations with a single entry point to AI models from multiple providers. Use the console to explore and evaluate models, integrate them into applications through APIs, and track usage and costs in one place.
 
-## Features
+The platform brings model access, credential management, usage analytics, and account administration into a shared workflow, reducing repeated integration work and helping teams monitor their AI applications.
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-hidden></th></tr></thead><tbody><tr><td><strong>One API for multiple models</strong></td><td>The standardized API aggregates leading LLM providers. Enterprises and developers can use a single API Key to access hundreds of models without integrating each provider separately. This reduces SDK and authentication integration work and lets agents, coding tools, and business systems connect and switch models quickly.</td><td>One API for multiple models</td></tr><tr><td><strong>Semantic routing for flexible requests</strong></td><td>Intent-based routing determines the category and reasoning path for each query. It typically uses embedding similarity to route requests to a specialist agent, local knowledge base, or execution tool, targeting a latency of 10 ms or less.</td><td></td></tr><tr><td><strong>Semantic caching to save computation</strong></td><td>Users can enable or disable semantic caching. Results for highly similar requests are cached and reused, reducing token consumption and model costs for frequent questions, batch processing, and repeated agent reasoning. Cache rules and expiration can be configured in the console.</td><td></td></tr><tr><td><strong>Enterprise management, security, and compliance</strong></td><td>Role-based permissions and model usage limits are available for teams and members. Third-party AI guardrails provide multimodal protection for AI applications and user-generated content, including images, text, and documents, with content moderation and detection of prompt attacks, sensitive data, and other harmful or malicious content. Complete API logs support security audits and enterprise data compliance requirements.</td><td></td></tr></tbody></table>
+## Core capabilities
+
+| Capability | What you can do | Learn more |
+| --- | --- | --- |
+| Model discovery and selection | Browse model groups, capabilities, and pricing in the model catalog to find a fit for your task. | [Model catalog](mo-xing-guang-chang.md) |
+| Browser-based evaluation | Chat with models or try image generation and audio transcription. Available features depend on the selected model. | [Playground](../ai-guide-2/zai-xian-ti-yan.md) |
+| Model API access | Integrate conversation, image generation and editing, audio transcription, and embeddings using protocols supported by each model. | Top navigation: API Center → AI Gateway Model API |
+| API key management | Create, inspect, reset, or delete credentials for model requests. | [Getting started](../ai-guide-2/xin-shou-zhi-yin.md) |
+| Usage analytics and request logs | Review costs, request counts, and token usage by model or API key, and investigate failures using request logs. | [Usage](https://console.nscloud.ai/aillm/usage), [Request logs](https://console.nscloud.ai/aillm/logs) |
+| Cache controls | Configure cache reads and writes for supported endpoints, choosing whether to reuse responses based on your application's freshness requirements. | [Semantic caching](../ai-guide-3/yu-yi-huan-cun-shi-yong.md) |
+| Team and billing administration | Manage team members and review balances, top-up orders, transactions, and bills. | [Account user guide](../../account-guide/README.md) |
+| Management API | Integrate consumption records, usage summaries, and balance queries into internal systems. | Top navigation: API Center → Management API |
+
+{% hint style="info" %}
+A shared entry point does not mean every model supports the same features or parameters. Check the console and the relevant API reference for current availability, supported protocols, billing options, subscription entitlements, and usage limits.
+{% endhint %}
+
+## Use cases
+
+* **Application integration**: Add conversational AI, content generation, or multimodal understanding to business applications, choosing models to suit each task.
+* **Developer tools and agents**: Connect supported coding tools and agents to model services for development workflows and task execution.
+* **Knowledge retrieval and question answering**: Build semantic retrieval with embeddings, then use a conversational model to generate answers. Your application supplies the knowledge base and retrieval pipeline.
+* **Team usage management**: Track usage and costs by model or API key, and reconcile spending against consumption records.
+
+## Integration workflow
+
+1. **Prepare your account**: Sign in to the [console](https://console.nscloud.ai/) and complete any verification and account setup required by the service.
+2. **Choose a model**: Review capabilities, pricing, and availability in the [model catalog](https://console.nscloud.ai/aillm/model), then evaluate results in the playground.
+3. **Create credentials**: Generate a model API key on the [API Keys](https://console.nscloud.ai/aillm/api-keys) page.
+4. **Connect your application**: Select an endpoint in API Center and configure the service URL, model ID, credentials, and parameters as documented.
+5. **Monitor usage**: Review usage analytics, request logs, and billing records to track results and costs.
+
+For step-by-step instructions, see [Getting started](../ai-guide-2/xin-shou-zhi-yin.md).
+
+## Key terms
+
+| Term | Meaning |
+| --- | --- |
+| Model ID | The string that identifies the target model in a request. Use the ID specified in the API reference. |
+| API Key | A credential for model API requests. Store it on the server or in protected configuration. |
+| API Token | A credential for the Management API, managed separately from model API keys. |
+| Token | A unit used by models to process text. Token counts differ from character and word counts. |
+| Embeddings | Numerical vector representations of inputs such as text, used for semantic retrieval and similarity comparisons. |
+| Semantic caching | Reusing an existing response based on semantic similarity between requests. See the caching guide for supported operations and controls. |

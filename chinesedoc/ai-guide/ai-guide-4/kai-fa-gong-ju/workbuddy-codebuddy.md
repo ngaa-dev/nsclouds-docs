@@ -1,5 +1,4 @@
 ---
-icon: code
 layout:
   title:
     visible: false

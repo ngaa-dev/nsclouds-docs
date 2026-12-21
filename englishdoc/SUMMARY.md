@@ -1,6 +1,17 @@
 # Table of contents
 
 * [Welcome](README.md)
+* [Product documentation](product/README.md)
+  * [Platform and use cases](product/overview.md)
+  * [Console guide](product/console.md)
+  * [From evaluation to integration](product/getting-started.md)
+  * [Model capabilities and selection](product/models.md)
+  * [API access and credentials](product/api-access.md)
+  * [Usage analytics and access logs](product/observability.md)
+  * [Accounts, teams, and costs](product/governance.md)
+  * [Production practices and caching](product/production.md)
+  * [Troubleshooting and support](product/troubleshooting.md)
+  * [Glossary and scope](product/glossary.md)
 * [AI Gateway User Guide](ai-guide/README.md)
   * [Product Overview](ai-guide/ai-guide-1/README.md)
     * [Product Introduction](ai-guide/ai-guide-1/documentation.md)

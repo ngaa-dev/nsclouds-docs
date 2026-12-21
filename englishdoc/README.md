@@ -1,7 +1,34 @@
+---
+description: NSCloud documentation for AI Gateway, account administration, and API integration.
+---
+
 # Welcome
 
-Welcome to NewStream documentation. Open API Center in the top navigation for API documentation. Expand the sidebar or select a guide below.
+NSCloud gives developers and organizations a single platform for accessing AI models and managing their usage. Connect to models from multiple providers through AI Gateway, then use the console to test models, manage API keys, monitor usage, and review costs.
 
-* [AI Gateway User Guide](ai-guide/README.md)
-* [Account User Guide](account-guide/README.md)
-* [Help Center](help-center/README.md)
+## Find documentation by task
+
+| What you want to do | Start here |
+| --- | --- |
+| Understand the platform and its use cases | [Product overview](ai-guide/ai-guide-1/documentation.md) |
+| Set up your account and make your first request | [Getting started](ai-guide/ai-guide-2/xin-shou-zhi-yin.md) |
+| Explore available models and capabilities | [Model catalog](ai-guide/ai-guide-1/mo-xing-guang-chang.md) |
+| Try models in your browser | [Playground](ai-guide/ai-guide-2/zai-xian-ti-yan.md) |
+| Configure a development tool or agent | [Supported integrations](ai-guide/ai-guide-4/README.md) |
+| Manage verification, teams, accounts, and billing | [Account user guide](account-guide/README.md) |
+| Troubleshoot an issue or submit a ticket | [Help center](help-center/README.md) |
+
+## API documentation
+
+Open **API Center** in the top navigation to access:
+
+* **AI Gateway Model API**: Models, protocols, parameters, and examples organized by capability and provider. Authenticate with an API Key.
+* **Management API**: Queries for consumption records, usage summaries, and account balances. Authenticate with an API Token.
+
+Model requests and management queries use separate credentials. Follow the authentication requirements in the relevant API reference.
+
+[Open the NSCloud console](https://console.nscloud.ai/)
+
+## Product documentation
+
+Read the [product documentation](product/README.md) for platform scope, console workflows, model selection, credentials, operations, and cost management.

@@ -1,43 +1,44 @@
 ---
 icon: bolt
+description: Set up an NSCloud account, select a model, and make your first API request.
 ---
 
-# Beginner Guide
+# Getting started
 
-NewStream AI Gateway is a unified API platform integrating large language models (LLMs), semantic caching, and other AI models to provide enterprises and developers with an efficient, flexible, and more economical solution.
+Follow this guide to prepare your account and make your first model API request. You need an active account with access to the service you intend to use.
 
-{% hint style="success" %}
-**Estimated time: 5 minutes.** You only need to register an account and create an API Key.
-{% endhint %}
+## 1. Create an account and sign in
 
-## First-time setup
+Open the [NSCloud console](https://console.nscloud.ai/) and follow the registration steps. If you already have an account, sign in directly.
 
-{% stepper %}
-{% step %}
-#### Register and sign in
+## 2. Prepare your account and billing
 
-Visit the [registration page](https://console.nsclouds.com/register) and register using an email address or mobile number. Then sign in to the [console](https://console.nsclouds.com/).
-{% endstep %}
+Complete any required [identity verification](../../account-guide/account-guide-2/shi-ming-ren-zheng.md) as prompted, then check your balance and payment status in the billing area. For top-up instructions, see [Account funding and management](../../account-guide/account-guide-2/zhang-hu-chong-zhi-yu-guan-li.md).
 
-{% step %}
-#### Identity Verification
+The console also provides [subscription plans](https://console.nscloud.ai/aillm/packages). Before using a plan, check its eligible models, validity period, allowances, and rate limits. Available purchase options and eligibility depend on the current console offering.
 
-Open the identity verification page and complete personal or enterprise verification. See[Identity Verification](https://app.gitbook.com/s/IcZ2cuJ1QX5IpjZ6ztGO/zhang-hao-guan-li/shi-ming-ren-zheng)。
-{% endstep %}
+## 3. Choose and test a model
 
-{% step %}
-#### Top up your account
+Review capabilities, pricing, and availability in the [model catalog](https://console.nscloud.ai/aillm/model), then open [New chat](https://console.nscloud.ai/aillm/chat) to evaluate the model. See the [Playground](zai-xian-ti-yan.md) guide for details.
 
-Open the account overview and top up your account using Alipay, WeChat Pay, or a corporate bank transfer. See[Account Top-Up and Management](https://app.gitbook.com/s/IcZ2cuJ1QX5IpjZ6ztGO/zhang-hao-guan-li/zhang-hu-chong-zhi-yu-guan-li)。
-{% endstep %}
+## 4. Create an API key
 
-{% step %}
-#### Get an API Key
+Open [API Keys](https://console.nscloud.ai/aillm/api-keys), create a credential for model requests, and save it as instructed. Load the key from an environment variable or protected configuration. Keep it out of public repositories, browser code, and shared documents.
 
-To use the API, open [API Keys Management](https://console.nsclouds.com/aillm/api-keys) and create an API Key. See Manage API Keys for details.
-{% endstep %}
-{% endstepper %}
+The Management API uses a separate API Token. Do not use that token as a model API key.
 
-## View models
+## 5. Make your first request
 
-View the [supported model list](https://console.nsclouds.com/aillm/model) on the model service page.
+In the top navigation, open **API Center → AI Gateway Model API** and select the capability, provider, and endpoint:
+
+1. Confirm the model ID and supported protocol.
+2. Configure the service URL, authentication headers, and required parameters as documented.
+3. Run the endpoint's request example and check the status code and response.
+
+The console URL is for browser access. Use the model API service URL specified in the relevant endpoint documentation.
+
+To connect a coding tool or agent, see [Supported integrations](../ai-guide-4/README.md).
+
+## 6. Review usage and troubleshoot
+
+After making requests, review costs and usage on the [Usage](https://console.nscloud.ai/aillm/usage) page and check request status in [Request logs](https://console.nscloud.ai/aillm/logs). If a request fails, verify the credentials, model ID, parameters, and account status. For further assistance, see the [FAQ](../../help-center/help-center.md) or [submit a support ticket](../../help-center/wen-ti-gong-dan-ti-jiao.md).
