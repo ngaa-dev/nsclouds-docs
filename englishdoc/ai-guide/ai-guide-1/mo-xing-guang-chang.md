@@ -1,21 +1,21 @@
 ---
-icon: compass
 description: Explore model capabilities and pricing to select a model for your workload.
+icon: compass
 ---
 
-# Model catalog
+# Model Factory
 
-The model catalog introduces the models available through the platform. In the console, this area is labeled **模型工厂** in Chinese. Open the [model catalog](https://console.nscloud.ai/aillm/model) to browse model groups, capabilities, and pricing, then consult the API reference for integration requirements.
+The model factory introduces the models available through the platform. In the console, this area is labeled **模型工厂** in Chinese. Open the [model factory](https://console.nscloud.ai/aillm/model)  to browse model groups, capabilities, and pricing, then consult the API reference for integration requirements.
 
 ## Choose a model for your task
 
-| Task | Evaluation criteria |
-| --- | --- |
+| Task                                         | Evaluation criteria                                                                    |
+| -------------------------------------------- | -------------------------------------------------------------------------------------- |
 | Conversation, writing, and coding assistance | Text generation capabilities, context limits, output quality, and supported protocols. |
-| Image understanding | Image input support, accepted formats, and size limits. |
-| Image generation and editing | Support for the operation, output dimensions and count, and source image requirements. |
-| Audio transcription | Accepted audio formats, file limits, and supported languages. |
-| Semantic retrieval | Embeddings endpoint, output dimensions, and input limits. |
+| Image understanding                          | Image input support, accepted formats, and size limits.                                |
+| Image generation and editing                 | Support for the operation, output dimensions and count, and source image requirements. |
+| Audio transcription                          | Accepted audio formats, file limits, and supported languages.                          |
+| Semantic retrieval                           | Embeddings endpoint, output dimensions, and input limits.                              |
 
 Models offering similar capabilities may use different parameters, limits, and billing units. Check the model details and the relevant endpoint in API Center.
 

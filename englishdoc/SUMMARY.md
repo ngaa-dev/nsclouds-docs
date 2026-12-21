@@ -16,7 +16,7 @@
 * [AI Gateway User Guide](ai-guide/README.md)
   * [Product Overview](ai-guide/ai-guide-1/README.md)
     * [Product Introduction](ai-guide/ai-guide-1/documentation.md)
-    * [Model catalog](ai-guide/ai-guide-1/mo-xing-guang-chang.md)
+    * [Model Factory](ai-guide/ai-guide-1/mo-xing-guang-chang.md)
   * [Quick Start](ai-guide/ai-guide-2/README.md)
     * [Getting started](ai-guide/ai-guide-2/xin-shou-zhi-yin.md)
     * [Model playground](ai-guide/ai-guide-2/zai-xian-ti-yan.md)
