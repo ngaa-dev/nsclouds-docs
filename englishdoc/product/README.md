@@ -7,15 +7,15 @@ NSCloud provides model access, application integration, and operational manageme
 | Section | Contents |
 | --- | --- |
 | [Product overview](overview.md) | Product architecture, capabilities, application scenarios, and service scope |
+| [Glossary](glossary.md) | Technical terminology and documentation scope |
 | [Model capabilities and selection](models.md) | Capability categories, evaluation criteria, and integration requirements |
-| [Purchasing and billing](billing.md) | Usage-based billing, subscriptions, cost estimates, and reconciliation |
 | [Quick start](getting-started.md) | Account preparation, model evaluation, credentials, and initial requests |
 | [Operations guide](console.md) | Console modules, credential management, usage analysis, and team administration |
+| [Purchasing and billing](billing.md) | Usage-based billing, subscriptions, cost estimates, and reconciliation |
 | [Best practices](production.md) | Reliability, caching, cost control, and data handling |
-| [Troubleshooting and support](troubleshooting.md) | Diagnostic procedures and support requirements |
-| [Glossary](glossary.md) | Technical terminology and documentation scope |
 | [AI Gateway User Guide](../ai-guide/README.md) | Model evaluation, integration, billing details, and supported tools |
 | [Account and Billing Management Guide](../account-guide/README.md) | Identity verification, team permissions, budgets, top-ups, bills, and service agreements |
+| [Troubleshooting and support](troubleshooting.md) | Diagnostic procedures and support requirements |
 
 ## API reference
 
