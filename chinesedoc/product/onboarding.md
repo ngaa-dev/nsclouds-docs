@@ -32,3 +32,7 @@
 ## 入门之后
 
 首次调用成功后，通过[操作指南](console.md)管理凭证、用量及账户；准备上线时阅读[最佳实践](production.md)。模型能力和工具配置查阅[AI网关用户指南](../ai-guide/README.md)，认证、团队、充值及账单查阅[账户与费用管理指南](../account-guide/README.md)。遇到异常时，从[常见问题与支持](troubleshooting.md)开始排查。
+
+## 环境与接入前检查
+
+首次配置客户端前，请按[环境准备与前置条件](prerequisites.md)检查网络、权限、运行环境与凭证注入方式。开发侧接口分类与集成路径见[开发与 API 参考](development.md)；需要自动选择模型时，先阅读[智能路由](routing.md)并在测试环境验证。

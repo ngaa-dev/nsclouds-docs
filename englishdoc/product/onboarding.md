@@ -32,3 +32,7 @@ Model requests use an API Key; management queries use a separate API Token. Foll
 ## Next steps
 
 After your first successful request, use the [operations guide](console.md) for credentials, usage, and account tasks. Read [best practices](production.md) before launch. Consult the [AI Gateway User Guide](../ai-guide/README.md) for model capabilities and tool configuration, and the [Account and Billing Management Guide](../account-guide/README.md) for verification, teams, top-ups, and bills. Start with [troubleshooting and support](troubleshooting.md) when an issue occurs.
+
+## Environment and integration checks
+
+Before client configuration, review [prerequisites](prerequisites.md) for networking, access, runtime, and credential injection. See [development and API reference](development.md) for integration paths. For model selection through routing, read [intelligent routing](routing.md) and validate in a test environment first.

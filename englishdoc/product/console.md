@@ -1,4 +1,4 @@
-# Console guide
+# Operations and task guides
 
 ## Navigate by task
 
@@ -27,3 +27,18 @@ After signing in to the [console](https://console.nscloud.ai/), confirm your acc
 ## Missing menus
 
 Check login status, team selection, and role permissions. Deep links are provided only for model modules with documented addresses. Use current console menus for other modules rather than relying on older domains or inferred paths. See the [account guide](../account-guide/README.md) for existing procedures.
+
+## Continue by task
+
+| Task | Guide |
+| --- | --- |
+| Prices, packages, and funding | [Billing and commercial terms](billing.md) |
+| Credentials | [API access and credentials](api-access.md) |
+| Usage, logs, and failures | [Usage analytics](observability.md) |
+| Accounts, teams, and cost ownership | [Account and team management](governance.md) |
+| Model evaluation and tools | [AI Gateway guide](../ai-guide/README.md) |
+| Configure and call routers | [Routing overview](routing.md), [tutorial](routing-tutorial.md) |
+| Reliability, caching, and cost | [Best practices](production.md) |
+| Change services or configuration | [Migration and upgrades](migration.md) |
+
+Console entry points may have different authentication and permissions. Confirm environment and team in the routing console; its address does not establish the model API endpoint.

@@ -1,4 +1,4 @@
-# Troubleshooting and support
+# Reference and support
 
 ## Diagnose by symptom
 
@@ -37,3 +37,15 @@ Impact:
 ```
 
 Never include full API Keys, API Tokens, passwords, or sensitive payment information. For suspected exposure, revoke or rotate credentials and review requests and spending. See [support ticket submission](../help-center/wen-ti-gong-dan-ti-jiao.md), or use the support entry in the current console.
+
+## Reference and support
+
+| Need | Entry |
+| --- | --- |
+| Terms and credential distinctions | [Glossary](glossary.md) |
+| Common questions | [FAQ](../help-center/help-center.md) |
+| Routing decisions or invocation | [Routing tutorial](routing-tutorial.md) |
+| Ticket submission | [Support tickets](../help-center/wen-ti-gong-dan-ti-jiao.md) |
+| Version and upgrade impact | [Release notes](releases.md), [migration](migration.md) |
+
+Use current console and ticket channels. Applicable contracts define response commitments and special support scope.

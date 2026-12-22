@@ -1,4 +1,4 @@
-# Billing and subscriptions
+# Billing and commercial terms
 
 ## Billing options
 
@@ -30,3 +30,13 @@ Subscription allowances and account balance represent different resources. Confi
 ## Reconciliation
 
 Use [usage analytics](observability.md) to review model consumption and [account and cost management](governance.md) to distinguish bills, transactions, and recharge orders. Reconcile account, currency, time zone, and settlement status consistently. Consult [model billing](../ai-guide/ai-guide-3/ji-fei-shuo-ming.md) for existing text-model billing rules and the model catalog for current prices.
+
+## Quotas and settlement
+
+Review rate, concurrency, token, and monetary limits separately across model, account, team budget, and package. Balance and package allowances are distinct. Settlement delays, currency, time zone, and retries can affect reconciliation.
+
+## Renewal, cancellation, and refunds
+
+Review checkout conditions, package terms, and the [service agreement](../account-guide/account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md) before purchase. Top-ups, subscriptions, and enterprise contracts may have different conditions.
+
+For unclear rules or a request, follow [ticket instructions](../help-center/wen-ti-gong-dan-ti-jiao.md) with order identifier, purchase time, account scope, and requested action, excluding payment secrets. No unconfirmed refund deadlines, percentages, or automatic processing are promised here.

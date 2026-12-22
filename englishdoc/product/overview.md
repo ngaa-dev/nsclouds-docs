@@ -1,4 +1,4 @@
-# Platform and use cases
+# Product overview
 
 ## Product purpose
 
@@ -9,6 +9,12 @@ Applications using multiple models must handle discovery, protocol differences, 
 | Console | Model discovery and testing, credentials, operational data, and account settings | Developers, administrators, finance |
 | AI gateway model API | Send application requests using protocols supported by the target model | Backend services, tools, agents |
 | Management API | Query consumption details, usage summaries, and account balance | Internal operations and finance systems |
+
+## Value and evaluation criteria
+
+A shared workflow connects model evaluation, application calls, credential management, and cost reconciliation. Developers can centralize integration configuration while administrators manage team and account responsibilities. Evaluate fit using output quality, protocols, limits, total cost, and data requirements.
+
+Use [intelligent routing](routing.md) to organize candidate models and selection rules where task-based selection is needed; validate results with your own tests. Continue with [Getting started](onboarding.md), [commercial terms](billing.md), and [security guidance](security.md).
 
 ## Application patterns
 

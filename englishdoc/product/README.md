@@ -1,20 +1,24 @@
 # Product documentation
 
-NSCloud provides model access, application integration, and operational management for developers and organizations. Use the console to evaluate models, the AI Gateway to integrate supported capabilities, and usage and financial records to manage operations.
+For customers, developers, and administrators. Documentation follows evaluation, onboarding, operations, integration, and support. New users should start with [Getting started](onboarding.md); existing integrations can go directly to task guides or API references.
 
-## Documentation structure
+| Category | Audience | Contents |
+| --- | --- | --- |
+| [Product understanding](understanding.md) | Evaluators and procurement | [Overview](overview.md), [model selection](models.md), [release notes](releases.md), [commercial terms](billing.md), [security](security.md) |
+| [Getting started](onboarding.md) | New users and developers | [Prerequisites](prerequisites.md), [Quick start](getting-started.md), [account and billing guide](../account-guide/README.md) |
+| [Operations and task guides](console.md) | Administrators and users | Console, [routing](routing.md) and [tutorial](routing-tutorial.md), [AI Gateway guide](../ai-guide/README.md), usage, [best practices](production.md), [migration](migration.md) |
+| [Development and API reference](development.md) | Application developers | [Authentication](api-access.md), [clients and integrations](integrations.md), [model and management APIs](../api-reference/README.md) |
+| [Reference and support](troubleshooting.md) | All users | [Glossary](glossary.md), [FAQ](../help-center/help-center.md), diagnosis, and [tickets](../help-center/wen-ti-gong-dan-ti-jiao.md) |
 
-| Section | Contents and reading path |
-| --- | --- |
-| [Product overview](overview.md) | Platform purpose, use cases, and capability boundaries; start with the [glossary](glossary.md), then [model selection](models.md) |
-| [Getting started](onboarding.md) | Account preparation, funding, and workflow selection; follow [Quick start](getting-started.md) for your first application API request |
-| [Operations guide](console.md) | [Purchasing and billing](billing.md), [API access and credentials](api-access.md), [usage analytics and access logs](observability.md), [account and team management](governance.md), and [best practices](production.md) |
-| [AI Gateway User Guide](../ai-guide/README.md) | Model evaluation, capabilities, billing rules, and development tool and agent integration |
-| [Account and Billing Management Guide](../account-guide/README.md) | Identity verification, team permissions, budgets, top-ups, bills, and service agreements |
-| [Troubleshooting and support](troubleshooting.md) | Diagnostic workflow, troubleshooting references, and support requirements |
+## Reading paths
 
-## API reference
+* **Evaluation**: overview → model selection → commercial and security requirements.
+* **First integration**: environment → account and permissions → quick start → usage verification.
+* **Routing**: introduction → test router → connection and decision tests → application invocation → gradual rollout.
+* **Production**: operations → logs and cost reconciliation → best practices → migration validation.
 
-The **API Center** section in the sidebar provides model endpoint references and management APIs. Use model API documentation for protocol-specific parameters and examples. Use the management API integration guide for authentication, query limits, response parsing, and error handling.
+## API and support
 
-[Console](https://console.nscloud.ai/) · [Model catalog](https://console.nscloud.ai/aillm/model) · [API Keys](https://console.nscloud.ai/aillm/api-keys)
+The [API Center](../api-reference/README.md) maintains endpoint paths, fields, responses, and examples. The [Help Center](../help-center/README.md) maintains FAQs and ticket instructions. Topic guides link to these sources to avoid duplicate protocols and support procedures.
+
+[Console](https://console.nscloud.ai/) · [Routing console](https://aigateway.nsclouds.com/ui/models-and-endpoints/?tab=auto-routers)

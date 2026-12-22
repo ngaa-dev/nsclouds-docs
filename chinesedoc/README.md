@@ -14,6 +14,7 @@ NSCloud（新流云）面向开发者与企业提供 AI 模型接入及使用管
 | 准备账号并完成首次调用 | [新手入门](product/onboarding.md) |
 | 查找模型与能力 | [模型广场](ai-guide/ai-guide-1/mo-xing-guang-chang.md) |
 | 在浏览器中体验模型 | [在线体验](ai-guide/ai-guide-2/zai-xian-ti-yan.md) |
+| 了解并使用智能路由 | [智能路由](product/routing.md)、[使用教程](product/routing-tutorial.md) |
 | 配置开发工具或智能体 | [已适配工具列表](ai-guide/ai-guide-4/README.md) |
 | 管理认证、团队、账户与账单 | [账户与费用管理指南](account-guide/README.md) |
 | 排查问题或提交工单 | [帮助中心](help-center/README.md) |

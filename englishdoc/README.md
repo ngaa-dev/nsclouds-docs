@@ -12,6 +12,7 @@ NSCloud gives developers and organizations a single platform for accessing AI mo
 | --- | --- |
 | Understand the platform and its use cases | [Product overview](ai-guide/ai-guide-1/documentation.md) |
 | Set up your account and make your first request | [Getting started](product/onboarding.md) |
+| Configure and call intelligent routers | [Routing](product/routing.md), [tutorial](product/routing-tutorial.md) |
 | Explore available models and capabilities | [Model catalog](ai-guide/ai-guide-1/mo-xing-guang-chang.md) |
 | Try models in your browser | [Playground](ai-guide/ai-guide-2/zai-xian-ti-yan.md) |
 | Configure a development tool or agent | [Supported integrations](ai-guide/ai-guide-4/README.md) |

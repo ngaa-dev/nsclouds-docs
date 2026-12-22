@@ -4,6 +4,8 @@
 
 | Term | Definition |
 | --- | --- |
+| Intelligent routing | An entry point selecting candidate models using configured rules or classification |
+| Router identifier | The exact published name or alias used by clients, distinct from the serving model |
 | AI gateway | Model service access layer with endpoint-specific protocols |
 | Console | Web interface for model evaluation and resource/account management |
 | Model ID | Exact request identifier, potentially different from a display name |
