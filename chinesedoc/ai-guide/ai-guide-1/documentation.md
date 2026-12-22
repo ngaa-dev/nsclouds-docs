@@ -21,7 +21,7 @@ NSCloud（新流云）AI 网关为开发者和企业提供统一的模型接入�
 | API Key 管理 | 在控制台创建、查看、重置或删除模型调用密钥。 | [新手指引](../ai-guide-2/xin-shou-zhi-yin.md) |
 | 用量与访问日志 | 查看费用、请求数、Token 用量及模型或密钥维度的统计，结合访问日志排查调用异常。 | [使用情况](https://console.nscloud.ai/aillm/usage)、[访问日志](https://console.nscloud.ai/aillm/logs) |
 | 缓存控制 | 对支持的接口配置缓存读写，按业务对结果时效性的要求决定是否复用响应。 | [语义缓存使用](../ai-guide-3/yu-yi-huan-cun-shi-yong.md) |
-| 团队与财务管理 | 管理团队成员，查询余额、充值订单、交易记录及账单。 | [账号用户指南](../../account-guide/README.md) |
+| 团队与财务管理 | 管理团队成员，查询余额、充值订单、交易记录及账单。 | [账户与费用管理指南](../../account-guide/README.md) |
 | 管理 API | 将消费明细、用量汇总与账户余额查询集成到内部系统。 | 侧栏 API中心 → 管理端API |
 
 {% hint style="info" %}

@@ -2,7 +2,7 @@
 description: Account preparation, identity verification, funding, team permissions, budgets, and billing for NSCloud.
 ---
 
-# Account User Guide
+# Account and Billing Management Guide
 
 This guide describes NSCloud account preparation and administration, including identity verification, account funding, team collaboration, budgets, agent accounts, and financial records. It helps individuals and organizations establish resource ownership, access responsibilities, and cost reconciliation procedures.
 

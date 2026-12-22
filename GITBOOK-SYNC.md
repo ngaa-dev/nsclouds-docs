@@ -12,12 +12,12 @@
 └── 各语言侧栏
     ├── 欢迎
     ├── 产品文档
-    ├── AI网关用户指南
-    ├── 账号用户指南
-    ├── 问题集合
-    └── API中心
-        ├── AI网关模型API
-        └── 管理端API
+    │   ├── AI网关用户指南
+    │   └── 账户与费用管理指南
+    ├── API中心
+    │   ├── AI网关模型API
+    │   └── 管理端API
+    └── 问题集合
 ```
 
 侧栏的 API中心是普通 Markdown 页面目录，不是 GitBook Site section。两类 API 与用户指南共享同一内容变体，因此在 API 页面也可以切换语言。
@@ -44,7 +44,7 @@
 
 1. 普通章节在各语言根目录 `SUMMARY.md` 中维护。
 2. API 导航在各语言 `api-reference/zh/SUMMARY.md` 和 `api-reference/management-api/SUMMARY.md` 中维护。
-3. 根目录 `SUMMARY.md` 中 API中心开始的子树由脚本生成，不手工修改。
+3. 根目录 `SUMMARY.md` 中 API中心的子树由脚本生成，不手工修改；其后的问题集合等同级章节仍手工维护。
 4. 修改后执行生成与检查：
 
 ```sh

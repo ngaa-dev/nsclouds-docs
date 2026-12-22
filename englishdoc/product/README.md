@@ -14,6 +14,8 @@ NSCloud provides model access, application integration, and operational manageme
 | [Best practices](production.md) | Reliability, caching, cost control, and data handling |
 | [Troubleshooting and support](troubleshooting.md) | Diagnostic procedures and support requirements |
 | [Glossary](glossary.md) | Technical terminology and documentation scope |
+| [AI Gateway User Guide](../ai-guide/README.md) | Model evaluation, integration, billing details, and supported tools |
+| [Account and Billing Management Guide](../account-guide/README.md) | Identity verification, team permissions, budgets, top-ups, bills, and service agreements |
 
 ## API reference
 

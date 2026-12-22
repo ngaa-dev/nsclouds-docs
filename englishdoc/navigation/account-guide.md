@@ -1,4 +1,4 @@
-# Account User Guide
+# Account and Billing Management Guide
 
 * [Getting Started](account-guide-1.md)
 * [Account Management](account-guide-2.md)

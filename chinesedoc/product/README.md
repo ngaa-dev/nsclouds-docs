@@ -14,6 +14,8 @@
 | [最佳实践](production.md) | 稳定性、缓存、成本控制与数据处理 |
 | [常见问题与支持](troubleshooting.md) | 问题定位流程与工单要求 |
 | [术语表](glossary.md) | 技术概念与文档适用范围 |
+| [AI网关用户指南](../ai-guide/README.md) | 模型体验、接入流程、计费说明与工具适配 |
+| [账户与费用管理指南](../account-guide/README.md) | 实名认证、团队权限、预算、充值、账单与服务协议 |
 
 ## API 参考
 
