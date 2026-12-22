@@ -10,6 +10,7 @@
     * [Security and compliance](product/security.md)
   * [Getting started](product/onboarding.md)
     * [Environment and prerequisites](product/prerequisites.md)
+    * [Account and access guide](product/accounts.md)
     * [Quick start](product/getting-started.md)
     * [Account and Billing Management Guide](account-guide/README.md)
       * [Getting started](account-guide/account-guide-1/README.md)

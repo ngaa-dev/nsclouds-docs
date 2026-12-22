@@ -22,6 +22,15 @@
 | 分类与匹配选项 | 按界面说明配置，确认附加调用、耗时及费用 |
 | 默认模型与失败处理 | 分别确认无匹配、分类失败和模型请求失败时的行为 |
 
+### 配置示例：从复杂度分层开始
+
+1. 为测试路由设置独立名称，例如 `docs-routing-test`；该名称仅为示例，不是已开通模型。
+2. 在复杂度配置中，给简单任务和复杂任务的相应档位选择已授权模型，补齐当前表单要求的其他档位与默认模型。
+3. 如选择预设，先检查它是否替换了分类器与候选模型；如分类方式需要模型，补齐相应模型配置。
+4. 先验证简单问答与多约束分析，再根据结果调整分层。每次修改记录预期选择、实际选择和最终输出质量。
+
+使用 Semantic 配置时，按界面要求提供匹配样例、嵌入模型和默认模型；同时准备语义相近与无匹配输入。具体匹配阈值以当前配置为准，不照搬其他环境默认值。
+
 ## 3. 测试候选连接
 
 使用 **Test Connection** 检查已配置模型是否能接受最小请求。该测试可能调用各层候选模型，以及所用分类、默认或嵌入模型，可能产生费用。
@@ -60,7 +69,10 @@
 将 `CHAT_COMPLETIONS_URL` 设置为当前环境完整的 Chat Completions 请求地址，`API_KEY` 设置为模型调用凭证，再执行：
 
 ```bash
-curl --fail-with-body "$CHAT_COMPLETIONS_URL"   -H "Authorization: Bearer $API_KEY"   -H "Content-Type: application/json"   --data-binary @request.json
+curl --fail-with-body "$CHAT_COMPLETIONS_URL" \
+  -H "Authorization: Bearer $API_KEY" \
+  -H "Content-Type: application/json" \
+  --data-binary @request.json
 ```
 
 这些变量均需由当前环境提供。本教程不把控制台域名推定为 API 地址；不要用管理 API Token 替代模型调用凭证，也不要把完整密钥写入示例文件或共享日志。

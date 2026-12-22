@@ -36,3 +36,5 @@ After your first successful request, use the [operations guide](console.md) for 
 ## Environment and integration checks
 
 Before client configuration, review [prerequisites](prerequisites.md) for networking, access, runtime, and credential injection. See [development and API reference](development.md) for integration paths. For model selection through routing, read [intelligent routing](routing.md) and validate in a test environment first.
+
+Use the [account and access guide](accounts.md) to prepare registration, verification, teams, budgets, and credentials.

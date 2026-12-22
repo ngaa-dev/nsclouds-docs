@@ -35,3 +35,16 @@ Review candidate providers under [security guidance](security.md). Validate qual
 ## Sources
 
 [Deployment console](https://aigateway.nsclouds.com/ui/models-and-endpoints/?tab=auto-routers). For generic alias invocation, see [LiteLLM Auto Routing](https://docs.litellm.ai/docs/proxy/auto_routing); upstream defaults do not establish deployment commitments.
+
+## Choosing a configuration
+
+| Mode | Configure | Validate |
+| --- | --- | --- |
+| Complexity | Tiers, candidate models, classifier, and default model | Appropriate selection for simple and complex inputs |
+| Semantic | Matching examples, embedding model, and default model | Paraphrases and unmatched input |
+
+The public frontend provides editors for Complexity and Semantic, with type presentation for Adaptive and Quality. This does not establish creation or editing access for every type.
+
+Complexity settings also include presets, classifiers, and semantic matching. Validate minimal settings first. Changing a preset can replace classifier and model choices; review changes before applying.
+
+These details were checked against public frontend assets on 2026-12-22. Backend availability, saving, and model invocation have not been verified with an authenticated account.

@@ -10,6 +10,7 @@
     * [安全与合规说明](product/security.md)
   * [新手入门](product/onboarding.md)
     * [环境准备与前置条件](product/prerequisites.md)
+    * [账号与权限指南](product/accounts.md)
     * [快速入门](product/getting-started.md)
     * [账户与费用管理指南](account-guide/README.md)
       * [开始使用](account-guide/account-guide-1/README.md)

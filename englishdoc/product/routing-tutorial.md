@@ -14,6 +14,15 @@ When authorized, choose **Add Auto Router** and enter a unique **Auto Router Nam
 
 Check team scope, candidate protocol and modality support, context limits, tools, classification costs, default behavior, and failure handling. A default selection and model-request failure policy are separate concerns. Confirm the saved public invocation identifier rather than using an internal provider path.
 
+### Example: start with complexity tiers
+
+1. Use a separate name such as `docs-routing-test`; this is an example, not a provisioned model.
+2. Assign authorized models to the tiers for simple and complex tasks. Complete other tiers and the default model required by the form.
+3. Review preset changes to classifiers and candidates. Configure a classifier model if the selected method requires one.
+4. Validate a simple question and analysis with multiple constraints before adjusting tiers. Record expected selection, actual selection, and output quality after each change.
+
+For Semantic configuration, supply matching examples, an embedding model, and a default model as required by the UI. Test paraphrases and unmatched input. Use the deployed configuration's threshold rather than copying defaults from other environments.
+
 ## 3. Test connections
 
 Run **Test Connection**. It can call configured tier, classification, default, or embedding models and may incur charges. Resolve permissions, availability, parameters, and quota errors for each target. A successful minimal connection test does not validate business quality or routing decisions.
@@ -50,7 +59,10 @@ Save as `request.json`, replacing `YOUR_ROUTER_MODEL_ID` with the authorized inv
 Set `CHAT_COMPLETIONS_URL` to the full endpoint and `API_KEY` to the model credential:
 
 ```bash
-curl --fail-with-body "$CHAT_COMPLETIONS_URL"   -H "Authorization: Bearer $API_KEY"   -H "Content-Type: application/json"   --data-binary @request.json
+curl --fail-with-body "$CHAT_COMPLETIONS_URL" \
+  -H "Authorization: Bearer $API_KEY" \
+  -H "Content-Type: application/json" \
+  --data-binary @request.json
 ```
 
 Supply values from your environment. The console URL does not establish an API endpoint. Do not substitute a management Token or expose complete credentials in files or shared logs.
