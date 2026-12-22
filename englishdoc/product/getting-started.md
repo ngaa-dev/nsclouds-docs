@@ -1,4 +1,6 @@
-# From evaluation to integration
+# Quick start
+
+Use this page to progress from model evaluation to your first application API request. See [Getting started](onboarding.md) for account preparation and workflow selection, and the [model API reference](../api-reference/zh/README.md) for parameters and request examples.
 
 ## Prerequisites
 
@@ -14,7 +16,7 @@ Prepare an account, an application environment you can administer, and represent
 6. Inspect HTTP status and response content. For streaming, verify event handling and interrupted-stream errors.
 7. Correlate the request with usage and logs. Record time, model, and credential ownership. Reporting and settlement can be delayed; an immediate balance reading alone does not establish request failure.
 
-See the [getting-started guide](../ai-guide/ai-guide-2/xin-shou-zhi-yin.md) for existing procedures and [supported tools](../ai-guide/ai-guide-4/README.md) for tool integration.
+See the [model playground](../ai-guide/ai-guide-2/zai-xian-ti-yan.md) for online evaluation and [supported tools](../ai-guide/ai-guide-4/README.md) for tool integration.
 
 ## Acceptance criteria
 

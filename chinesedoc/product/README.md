@@ -4,18 +4,14 @@
 
 ## 文档章节
 
-| 章节 | 主要内容 |
+| 章节 | 主要内容与阅读入口 |
 | --- | --- |
-| [产品简介](overview.md) | 产品架构、核心能力、应用场景与服务范围 |
-| [术语表](glossary.md) | 技术概念与文档适用范围 |
-| [模型能力与选型](models.md) | 能力类别、评估标准与接入要求 |
-| [快速入门](getting-started.md) | 账号准备、模型体验、凭证创建与首次调用 |
-| [操作指南](console.md) | 控制台模块、凭证管理、用量分析和团队管理 |
-| [购买指南](billing.md) | 按量计费、套餐订阅、费用预估与对账 |
-| [最佳实践](production.md) | 稳定性、缓存、成本控制与数据处理 |
-| [AI网关用户指南](../ai-guide/README.md) | 模型体验、接入流程、计费说明与工具适配 |
+| [产品简介](overview.md) | 了解平台定位、应用场景与能力边界；先查阅[术语表](glossary.md)，再阅读[模型能力与选型](models.md) |
+| [新手入门](onboarding.md) | 统一梳理账号准备、费用准备和使用方式；通过[快速入门](getting-started.md)完成首次应用 API 调用 |
+| [操作指南](console.md) | 按任务查阅[购买指南](billing.md)、[API 接入与凭证管理](api-access.md)、[用量分析与访问日志](observability.md)、[账户与团队管理](governance.md)及[最佳实践](production.md) |
+| [AI网关用户指南](../ai-guide/README.md) | 模型体验、能力说明、计费规则与开发工具、智能体适配 |
 | [账户与费用管理指南](../account-guide/README.md) | 实名认证、团队权限、预算、充值、账单与服务协议 |
-| [常见问题与支持](troubleshooting.md) | 问题定位流程与工单要求 |
+| [常见问题与支持](troubleshooting.md) | 问题定位流程、排查入口与工单要求 |
 
 ## API 参考
 

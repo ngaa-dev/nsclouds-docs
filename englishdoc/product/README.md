@@ -4,18 +4,14 @@ NSCloud provides model access, application integration, and operational manageme
 
 ## Documentation structure
 
-| Section | Contents |
+| Section | Contents and reading path |
 | --- | --- |
-| [Product overview](overview.md) | Product architecture, capabilities, application scenarios, and service scope |
-| [Glossary](glossary.md) | Technical terminology and documentation scope |
-| [Model capabilities and selection](models.md) | Capability categories, evaluation criteria, and integration requirements |
-| [Quick start](getting-started.md) | Account preparation, model evaluation, credentials, and initial requests |
-| [Operations guide](console.md) | Console modules, credential management, usage analysis, and team administration |
-| [Purchasing and billing](billing.md) | Usage-based billing, subscriptions, cost estimates, and reconciliation |
-| [Best practices](production.md) | Reliability, caching, cost control, and data handling |
-| [AI Gateway User Guide](../ai-guide/README.md) | Model evaluation, integration, billing details, and supported tools |
+| [Product overview](overview.md) | Platform purpose, use cases, and capability boundaries; start with the [glossary](glossary.md), then [model selection](models.md) |
+| [Getting started](onboarding.md) | Account preparation, funding, and workflow selection; follow [Quick start](getting-started.md) for your first application API request |
+| [Operations guide](console.md) | [Purchasing and billing](billing.md), [API access and credentials](api-access.md), [usage analytics and access logs](observability.md), [account and team management](governance.md), and [best practices](production.md) |
+| [AI Gateway User Guide](../ai-guide/README.md) | Model evaluation, capabilities, billing rules, and development tool and agent integration |
 | [Account and Billing Management Guide](../account-guide/README.md) | Identity verification, team permissions, budgets, top-ups, bills, and service agreements |
-| [Troubleshooting and support](troubleshooting.md) | Diagnostic procedures and support requirements |
+| [Troubleshooting and support](troubleshooting.md) | Diagnostic workflow, troubleshooting references, and support requirements |
 
 ## API reference
 
