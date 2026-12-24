@@ -1,6 +1,6 @@
-# Supported Tools
+# Tool Integration
 
-Browse the supported tools documentation.
+Select a topic below.
 
-* [Development Tools](kai-fa-gong-ju/)
-* [Agents](zhi-neng-ti/)
+* [Developer Tools](kai-fa-gong-ju/README.md)
+* [Agents](zhi-neng-ti/README.md)

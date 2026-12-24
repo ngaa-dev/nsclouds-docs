@@ -1,4 +1,4 @@
-# Reference and support
+# Troubleshooting
 
 ## Diagnose by symptom
 

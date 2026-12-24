@@ -1,4 +1,4 @@
-# Usage analytics and access logs
+# Usage and Logs
 
 ## From totals to individual requests
 

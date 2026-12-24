@@ -1,4 +1,4 @@
-# Glossary and scope
+# Glossary
 
 ## Common terms
 

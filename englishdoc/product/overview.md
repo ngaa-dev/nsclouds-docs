@@ -1,4 +1,4 @@
-# Product overview
+# Product Overview
 
 ## Product purpose
 

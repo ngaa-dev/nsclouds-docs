@@ -1,4 +1,4 @@
-# Billing and commercial terms
+# Pricing and Plans
 
 ## Billing options
 

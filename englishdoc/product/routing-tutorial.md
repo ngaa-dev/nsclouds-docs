@@ -1,4 +1,4 @@
-# Intelligent routing tutorial
+# Tutorial
 
 Validate candidate connections, routing decisions, then application invocation. Read the [overview](routing.md) and prepare an authorized account, available candidate models, and test credentials.
 

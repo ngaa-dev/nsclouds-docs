@@ -2,7 +2,7 @@
 icon: sunglasses
 ---
 
-# Agent Account Management
+# Agency Accounts
 
 {% hint style="info" %}
 Only verified accounts can apply to become agents.

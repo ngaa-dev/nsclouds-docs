@@ -1,4 +1,4 @@
-# Quick start
+# First API Call
 
 Use this page to progress from model evaluation to your first application API request. See [Getting started](onboarding.md) for account preparation and workflow selection, and the [model API reference](../api-reference/zh/README.md) for parameters and request examples.
 

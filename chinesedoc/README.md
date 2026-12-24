@@ -1,35 +1,11 @@
----
-description: NSCloud（新流云）文档中心，提供 AI 网关、账号管理及 API 接入指南。
----
-
 # 欢迎
 
-NSCloud（新流云）面向开发者与企业提供 AI 模型接入及使用管理能力。通过 AI 网关连接不同服务提供商的模型，并在控制台完成模型体验、API Key 管理、用量分析和费用查询。
+欢迎使用 NSCloud（新流云）文档中心。新流云为开发者和团队提供 AI 模型接入、调用管理及费用查询能力。
 
-## 按任务查找文档
+* [产品文档](product/README.md)：了解产品，完成在线体验与首次 API 调用。
+* [控制台](product/console.md)：管理账号、团队、预算与账单，查阅产品说明。
+* [AI网关](ai-guide/README.md)：配置工具、选择模型、使用智能路由并查看用量。
+* [API 中心](api-reference/README.md)：查阅控制台 API 与模型 API。
+* [问题集合](help-center/README.md)：查找常见问题、排查故障并联系支持。
 
-| 您的目标 | 推荐入口 |
-| --- | --- |
-| 了解平台定位、能力与应用场景 | [产品简介](ai-guide/ai-guide-1/documentation.md) |
-| 准备账号并完成首次调用 | [新手入门](product/onboarding.md) |
-| 查找模型与能力 | [模型广场](ai-guide/ai-guide-1/mo-xing-guang-chang.md) |
-| 在浏览器中体验模型 | [在线体验](ai-guide/ai-guide-2/zai-xian-ti-yan.md) |
-| 了解并使用智能路由 | [智能路由](product/routing.md)、[使用教程](product/routing-tutorial.md) |
-| 配置开发工具或智能体 | [已适配工具列表](ai-guide/ai-guide-4/README.md) |
-| 管理认证、团队、账户与账单 | [账户与费用管理指南](account-guide/README.md) |
-| 排查问题或提交工单 | [帮助中心](help-center/README.md) |
-
-## API 文档
-
-侧栏[**API中心**](api-reference/README.md)提供两类接口文档：
-
-* [**AI网关模型API**](api-reference/zh/README.md)：按能力和服务提供商查阅模型、协议、参数及请求示例，使用 API Key 认证。
-* [**管理端API**](api-reference/management-api/README.md)：查询消费明细、用量汇总和账户余额，使用 API Token 认证。
-
-两类凭证分别用于模型调用与管理查询，请按对应接口文档配置。
-
-[进入 NSCloud 控制台](https://console.nscloud.ai/)
-
-## 产品文档
-
-从[产品文档](product/README.md)了解平台全貌、控制台操作、模型选型、凭证、运行分析与费用治理。
+[进入控制台](https://console.nscloud.ai/)

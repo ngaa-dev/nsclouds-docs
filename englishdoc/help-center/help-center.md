@@ -2,7 +2,7 @@
 icon: message-question
 ---
 
-# Frequently Asked Questions
+# FAQ
 
 <details>
 

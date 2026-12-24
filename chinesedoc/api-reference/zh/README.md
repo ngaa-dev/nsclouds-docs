@@ -2,7 +2,7 @@
 description: NewStream AI 网关模型 API 文档，按能力与服务提供商查找接口。
 ---
 
-# AI网关模型API
+# AI 网关模型 API
 
 欢迎使用 NewStream AI 网关模型 API。
 

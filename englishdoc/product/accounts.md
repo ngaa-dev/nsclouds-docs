@@ -1,4 +1,4 @@
-# Account and access guide
+# Accounts and Authentication
 
 Prepare registration, verification, teams, roles, budgets, and credentials. Establish who calls which resources in which team, and who owns the costs.
 
