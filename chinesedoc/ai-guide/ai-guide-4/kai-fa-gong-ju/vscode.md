@@ -1,13 +1,30 @@
 ---
 icon: vscode
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
-# VS Code
+# Vscode
 
-## <img src="../../../.gitbook/assets/vscode-logo.png" alt="VS Code 官方 Logo" width="32" data-size="line"> VS Code
+## &#x20;VS Code
 
 ## Vscode AI配置教程
 

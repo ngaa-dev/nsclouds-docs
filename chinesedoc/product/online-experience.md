@@ -32,6 +32,14 @@ icon: comments
 {% endstep %}
 
 {% step %}
+##### 进入AI网关产品
+
+点击“产品”中的已开通的“AI网关”，点击后即可进入AI网关
+
+<figure><img src="../.gitbook/assets/中文_进入AI网关.png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
 **获取 API 密钥**
 
 如果使用 API，访问[**API Keys 管理页面**](https://console.nsclouds.com/aillm/api-keys)，创建一个 API 密钥

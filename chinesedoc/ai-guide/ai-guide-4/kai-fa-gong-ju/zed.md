@@ -1,13 +1,30 @@
 ---
 icon: terminal
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Zed
 
-## <img src="../../../.gitbook/assets/zed-logo.png" alt="Zed 官方 Logo" width="32" data-size="line"> Zed
+## &#x20;Zed
 
 ## Zed AI使用教程
 

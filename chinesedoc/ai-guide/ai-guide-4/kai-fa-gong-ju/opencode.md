@@ -1,14 +1,30 @@
 ---
 icon: terminal
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # OpenCode
 
-## <img src="../../../.gitbook/assets/opencode-logo.png" alt="OpenCode 官方 Logo" width="32" data-size="line"> OpenCode
-
+## &#x20;OpenCode
 
 OpenCode 是一个开源 AI 编程助手，提供终端、网页等运行形式。
 
