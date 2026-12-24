@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Development and API reference
 
 Follow this chapter for authentication, references, clients, and integration. The [API Center](../api-reference/README.md) defines endpoint paths, methods, parameters, responses, examples, and error codes, without duplicating protocols in task guides.
@@ -5,7 +9,7 @@ Follow this chapter for authentication, references, clients, and integration. Th
 | API | Purpose | Authentication and reference |
 | --- | --- | --- |
 | Model APIs | Supported conversation, image, audio, and embedding capabilities | Model API Key; [model reference](../api-reference/zh/README.md) |
-| Management APIs | Consumption, usage, and balance queries | Separate API Token; [integration guide](../api-reference/management-api/readme/request.md) |
+| Console APIs | Consumption, usage, and balance queries | Separate API Token; [integration guide](../api-reference/management-api/readme/request.md) |
 
 ## Development workflow
 

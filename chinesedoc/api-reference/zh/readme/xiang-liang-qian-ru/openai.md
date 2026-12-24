@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # OpenAI
 
 ## 1. 概述

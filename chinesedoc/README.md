@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: NSCloud（新流云）文档中心，提供 AI 网关、账号管理及 API 接入指南。
 ---
 
@@ -24,7 +25,7 @@ NSCloud（新流云）面向开发者与企业提供 AI 模型接入及使用管
 侧栏[**API中心**](api-reference/README.md)提供两类接口文档：
 
 * [**AI网关模型API**](api-reference/zh/README.md)：按能力和服务提供商查阅模型、协议、参数及请求示例，使用 API Key 认证。
-* [**管理端API**](api-reference/management-api/README.md)：查询消费明细、用量汇总和账户余额，使用 API Token 认证。
+* [**控制台API**](api-reference/management-api/README.md)：查询消费明细、用量汇总和账户余额，使用 API Token 认证。
 
 两类凭证分别用于模型调用与管理查询，请按对应接口文档配置。
 

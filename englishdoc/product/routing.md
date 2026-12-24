@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Intelligent routing
 
 Intelligent routing gives applications a shared entry point that selects a candidate model according to configured rules or classification. Applications call a published router identifier while administrators maintain candidate selection. Use it when task quality, latency, and cost require different model choices.

@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Security and compliance
 
 Review data processing and access requirements before integration. The [privacy policy](../account-guide/account-guide-4/xin-liu-yun-yin-si-zheng-ce.md), [service terms](../account-guide/account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md), and any applicable contract define obligations.

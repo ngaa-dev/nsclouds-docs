@@ -1,6 +1,6 @@
 # Table of contents
 
-* [管理端API](README.md)
+* [控制台API](README.md)
   * [接入指南](readme/request.md)
   * [消费明细查询](readme/consumptions.md)
   * [用量汇总查询](readme/usage.md)

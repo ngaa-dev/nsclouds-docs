@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Production practices and caching
 
 These are application implementation recommendations. Endpoint documentation defines actual gateway capabilities.

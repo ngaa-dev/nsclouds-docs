@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: 按请求追踪模型调用、Token 用量与结算金额，支持精确对账。
 ---
 

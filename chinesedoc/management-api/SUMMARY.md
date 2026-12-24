@@ -1,6 +1,6 @@
 # Table of contents
 
-* [管理端API](README.md)
+* [控制台API](README.md)
 
 ## 接入说明
 

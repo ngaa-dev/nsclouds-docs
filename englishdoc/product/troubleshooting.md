@@ -1,4 +1,8 @@
-# Reference and support
+---
+icon: wrench
+---
+
+# Troubleshooting
 
 ## Diagnose by symptom
 

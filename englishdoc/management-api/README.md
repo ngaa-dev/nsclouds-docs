@@ -4,13 +4,13 @@ description: >-
   view of model operations.
 ---
 
-# Management API
+# Console API
 
-The NSCloud Management API provides consumption records, usage summaries, and account balance queries for integration with internal reporting and financial systems.
+The NSCloud Console API provides consumption records, usage summaries, and account balance queries for integration with internal reporting and financial systems.
 
 ## From individual calls to account funds
 
-The Management API connects request-level records, periodic usage, and shared account funds through a consistent query interface for day-to-day model operations.
+The Console API connects request-level records, periodic usage, and shared account funds through a consistent query interface for day-to-day model operations.
 
 | Scenario                           | Capability                                                                                               |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------- |

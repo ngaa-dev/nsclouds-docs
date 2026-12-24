@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: >-
   Retrieve a snapshot of account balance, total credit limit, and outstanding
   credit usage.

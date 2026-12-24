@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Model capabilities and selection
 
 ## Capability map

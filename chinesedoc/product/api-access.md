@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # API 接入与凭证管理
 
 ## 区分两类接口与凭证
@@ -5,7 +9,7 @@
 | 类别 | 作用 | 凭证来源 | 认证依据 |
 | --- | --- | --- | --- |
 | AI 网关模型 API | 调用目标模型生成或处理内容 | 控制台 API Keys | 目标接口说明 |
-| 管理端 API | 查询消费、用量和余额 | 账号与安全 → API 权限 | `Authorization: Bearer <API_TOKEN>` |
+| 控制台 API | 查询消费、用量和余额 | 账号与安全 → API 权限 | `Authorization: Bearer <API_TOKEN>` |
 
 API Key 与 API Token 用途不同，不能互换。Token 还可能指词元计量单位，与访问凭证不是同一概念。
 
@@ -13,7 +17,7 @@ API Key 与 API Token 用途不同，不能互换。Token 还可能指词元计�
 
 从 API中心按能力和服务提供商查找文档，确认目标模型是否支持所需的 Chat Completions、Responses、Messages 或其他对应接口。对话能力相似不代表请求体、流式事件、工具调用字段和响应结构相同。
 
-控制台域名用于网页操作，不应直接当作模型 API Base URL。模型 API 地址采用相应接口文档中的实际值；管理端 API 文档中的 `https://api.example.com` 是占位地址，必须替换为所用环境的真实接入地址。
+控制台域名用于网页操作，不应直接当作模型 API Base URL。模型 API 地址采用相应接口文档中的实际值；控制台 API 文档中的 `https://api.example.com` 是占位地址，必须替换为所用环境的真实接入地址。
 
 迁移已有应用时，逐项检查 Base URL 与路径拼接、认证头、模型标识、必填参数、响应解析、流式处理和错误处理，避免重复拼接 `/v1` 等路径。
 

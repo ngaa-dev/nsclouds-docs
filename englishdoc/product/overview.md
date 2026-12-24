@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Product overview
 
 ## Product purpose
@@ -8,7 +12,7 @@ Applications using multiple models must handle discovery, protocol differences, 
 | --- | --- | --- |
 | Console | Model discovery and testing, credentials, operational data, and account settings | Developers, administrators, finance |
 | AI gateway model API | Send application requests using protocols supported by the target model | Backend services, tools, agents |
-| Management API | Query consumption details, usage summaries, and account balance | Internal operations and finance systems |
+| Console API | Query consumption details, usage summaries, and account balance | Internal operations and finance systems |
 
 ## Value and evaluation criteria
 

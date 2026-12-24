@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Product documentation
 
 For customers, developers, and administrators. Documentation follows evaluation, onboarding, operations, integration, and support. New users should start with [Getting started](onboarding.md); existing integrations can go directly to task guides or API references.

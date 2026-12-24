@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Supported Tools
 
 Browse the supported tools documentation.

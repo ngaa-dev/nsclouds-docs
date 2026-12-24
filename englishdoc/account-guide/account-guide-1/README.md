@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Getting started
 
 Browse the getting started documentation.

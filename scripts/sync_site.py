@@ -46,7 +46,7 @@ def summary(folder):
     following = re.search(r'^\* \[', remainder, re.MULTILINE)
     suffix = remainder[following.start():] if following else ''
     entries = [marker]
-    for prefix in ('api-reference/zh', 'api-reference/management-api'):
+    for prefix in ('api-reference/management-api', 'api-reference/zh'):
         for line in (directory / prefix / 'SUMMARY.md').read_text().splitlines():
             if re.match(r'^\s*[*+-] \[', line):
                 entries.append('  ' + re.sub(

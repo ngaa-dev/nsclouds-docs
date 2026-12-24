@@ -1,4 +1,8 @@
-# Operations and task guides
+---
+icon: desktop
+---
+
+# Console
 
 ## Navigate by task
 

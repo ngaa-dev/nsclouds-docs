@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: Account preparation, identity verification, funding, team permissions, budgets, and billing for NSCloud.
 ---
 
@@ -46,6 +47,6 @@ Team and member budgets do not replace application concurrency limits, task iter
 
 ## Related documentation and support
 
-See the [AI Gateway user guide](../ai-guide/README.md) for model evaluation and integration, and the [purchasing guide](../product/billing.md) for subscriptions and cost estimates. To integrate consumption, usage, or balance queries into internal systems, review the integration guide and account scope rules under **API Center → Management API**.
+See the [AI Gateway user guide](../ai-guide/README.md) for model evaluation and integration, and the [purchasing guide](../product/billing.md) for subscriptions and cost estimates. To integrate consumption, usage, or balance queries into internal systems, review the integration guide and account scope rules under **API Center → Console API**.
 
 For account, permission, or payment issues, start with the [help center](../help-center/README.md). Support requests should include necessary account or team identifiers, incident times, and relevant order identifiers, without passwords, full credentials, or sensitive payment information.

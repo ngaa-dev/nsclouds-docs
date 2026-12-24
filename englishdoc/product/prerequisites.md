@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Environment and prerequisites
 
 ## Account and access

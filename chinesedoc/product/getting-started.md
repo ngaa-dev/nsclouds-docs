@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # 快速入门
 
 本页帮助您从模型体验走到首次应用 API 调用。账号准备和使用方式选择见[新手入门](onboarding.md)，具体接口参数与请求示例见[模型 API 参考](../api-reference/zh/README.md)。

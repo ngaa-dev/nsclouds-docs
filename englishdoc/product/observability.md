@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Usage analytics and access logs
 
 ## From totals to individual requests
@@ -21,10 +25,10 @@ Use [usage](https://console.nscloud.ai/aillm/usage) for scale and costs and [acc
 
 Available log fields, retention, and query ranges depend on the current service. This page does not promise complete body retention or indefinite history.
 
-## Management API integration
+## Console API integration
 
-Management APIs provide consumption details, hourly or daily usage summaries, and account balance. Use them for internal reconciliation and funds monitoring. Read parameters, pagination, and business status codes under **API Center → Management API**.
+Console APIs provide consumption details, hourly or daily usage summaries, and account balance. Use them for internal reconciliation and funds monitoring. Read parameters, pagination, and business status codes under **API Center → Console API**.
 
 Request-time identity determines the account: team administrators query the current team's financial account; users without a team, ordinary members, and read-only members query their personal financial account. Consumption and usage cover all keys in that account unless filtered by public `app_key_id`. Balance represents shared account funds.
 
-Domestic APIs use Beijing time; overseas APIs use UTC. Consumption and summaries have distinct reporting boundaries. Missing immediate records do not establish that no request occurred. Respect documented delays, interval limits, history windows, and pagination. Management API query rules do not establish console log retention policy.
+Domestic APIs use Beijing time; overseas APIs use UTC. Consumption and summaries have distinct reporting boundaries. Missing immediate records do not establish that no request occurred. Respect documented delays, interval limits, history windows, and pagination. Console API query rules do not establish console log retention policy.

@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Moonshot AI
 
 * [Chat Completions](chat.md)

@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: 获取账户余额、信用总额度及尚未偿还的信用消费快照。
 ---
 

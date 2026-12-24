@@ -1,4 +1,7 @@
 # Table of contents
 
-* [常见问题](README.md)
-* [问题工单提交](wen-ti-gong-dan-ti-jiao.md)
+* [问题集合](README.md)
+* [术语表](../product/glossary.md)
+* [故障排查](../product/troubleshooting.md)
+* [常见问题](help-center.md)
+* [联系支持与提交工单](wen-ti-gong-dan-ti-jiao.md)

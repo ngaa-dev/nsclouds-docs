@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # 新手入门
 
 本章节面向首次使用 NSCloud 的个人开发者和团队。建议先完成账号与费用准备，再根据使用方式选择在线体验、应用 API 或工具接入，最后核对用量与调用结果。
@@ -25,7 +29,7 @@
 | 在浏览器中体验模型 | [在线体验](../ai-guide/ai-guide-2/zai-xian-ti-yan.md)，评估效果后再决定接入方式 |
 | 将模型集成到自己的应用 | [快速入门](getting-started.md) → [API 接入与凭证管理](api-access.md) → [模型 API 参考](../api-reference/zh/README.md) |
 | 配置开发工具或智能体 | [已适配工具列表](../ai-guide/ai-guide-4/README.md)，按对应工具说明配置模型、地址及凭证 |
-| 对接内部用量或财务系统 | [账户与团队管理](governance.md) → [管理端 API 接入指南](../api-reference/management-api/readme/request.md) |
+| 对接内部用量或财务系统 | [账户与团队管理](governance.md) → [控制台 API 接入指南](../api-reference/management-api/readme/request.md) |
 
 模型调用使用 API Key；管理端查询使用独立的 API Token。地址、认证及参数分别以对应接口文档为准。
 

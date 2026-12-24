@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Conversation APIs
 
 Access conversation generation endpoints for supported models. Select a provider. Refer to the endpoint page for supported models and parameters.

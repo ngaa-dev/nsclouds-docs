@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Product Overview
 
 Browse the product overview documentation.

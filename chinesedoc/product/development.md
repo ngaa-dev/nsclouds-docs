@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # 开发与 API 参考
 
 本章节按开发任务串联鉴权、接口参考、客户端与集成说明。具体路径、方法、入参、出参、示例及错误码由[API中心](../api-reference/README.md)维护，避免在操作指南中重复定义协议。
@@ -7,7 +11,7 @@
 | 类型 | 用途 | 认证与参考 |
 | --- | --- | --- |
 | AI 网关模型 API | 对话、图像、音频、向量等目标模型能力 | 使用模型 API Key，详见[模型 API](../api-reference/zh/README.md)及对应接口 |
-| 管理端 API | 消费、用量及余额查询 | 使用独立 API Token，详见[接入指南](../api-reference/management-api/readme/request.md) |
+| 控制台 API | 消费、用量及余额查询 | 使用独立 API Token，详见[接入指南](../api-reference/management-api/readme/request.md) |
 
 ## 开发顺序
 

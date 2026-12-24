@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Quick Start
 
 Browse the quick start documentation.

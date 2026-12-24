@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Account Management
 
 Browse the account management documentation.

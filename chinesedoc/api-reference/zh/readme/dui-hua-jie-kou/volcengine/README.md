@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Volcengine
 
 * [Chat Completions](chat.md)

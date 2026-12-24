@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Accounts, teams, and costs
 
 ## Identity and teams
@@ -18,12 +22,7 @@ Before purchase, check supported models, allowance units, validity, rate limits,
 
 ## Financial records
 
-| Record | Purpose |
-| --- | --- |
-| Account balance | Current available account funds |
-| Recharge orders | Recharge processing and order status |
-| Transactions | Changes to account funds |
-| Bills and consumption details | Consumption for a reporting period or individual request |
+For record definitions, see the [Glossary](glossary.md).
 
 Align account, currency, time zone, and period before reconciling status and settlement. If payment has completed without a credit, retain the order identifier and contact support rather than repeatedly paying to resolve a display delay. Current checkout information defines methods and amount limits.
 

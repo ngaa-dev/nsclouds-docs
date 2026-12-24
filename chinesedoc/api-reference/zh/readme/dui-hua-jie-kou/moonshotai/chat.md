@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Chat Completions
 
 ## 1. 概述

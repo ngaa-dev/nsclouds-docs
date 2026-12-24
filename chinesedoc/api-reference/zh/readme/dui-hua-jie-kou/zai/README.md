@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Z.AI
 
 * [Chat Completions](chat.md)

@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Billing and commercial terms
 
 ## Billing options

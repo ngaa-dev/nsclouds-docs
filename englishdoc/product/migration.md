@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Migration and upgrades
 
 Use this workflow when migrating providers, changing models or routers, or upgrading clients and protocols. Protocol compatibility does not guarantee identical parameters, capabilities, or errors.

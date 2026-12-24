@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # DeepSeek
 
 * [Chat Completions](chat.md)

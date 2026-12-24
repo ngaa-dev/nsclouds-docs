@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Getting started
 
 This chapter helps individual developers and teams use NSCloud for the first time. Prepare your account and funding, choose online evaluation, application APIs, or tool integration, then verify results and usage.

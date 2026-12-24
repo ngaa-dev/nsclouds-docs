@@ -1,4 +1,5 @@
 ---
+icon: book-open
 description: Review request counts, settlements, and spending by API Key, hour, or calendar day.
 ---
 

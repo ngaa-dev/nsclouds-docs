@@ -1,5 +1,6 @@
 ---
-description: 管理端 API 的认证、请求参数、查询范围、响应解析与错误处理完整指南。
+icon: book-open
+description: 控制台 API 的认证、请求参数、查询范围、响应解析与错误处理完整指南。
 ---
 
 # 接入指南

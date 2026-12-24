@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Model Introduction
 
 Browse the model introduction documentation.

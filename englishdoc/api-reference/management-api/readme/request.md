@@ -1,5 +1,6 @@
 ---
-description: Authentication, request parameters, query limits, response processing, and error handling for the Management API.
+icon: book-open
+description: Authentication, request parameters, query limits, response processing, and error handling for the Console API.
 ---
 
 # Integration guide

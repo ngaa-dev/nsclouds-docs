@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # API access and credentials
 
 ## Two API and credential types
@@ -5,7 +9,7 @@
 | Type | Purpose | Credential source | Authentication |
 | --- | --- | --- | --- |
 | Model API | Generate or process content using models | Console API Keys | Target endpoint documentation |
-| Management API | Query consumption, usage, and balance | Account and security → API permissions | `Authorization: Bearer <API_TOKEN>` |
+| Console API | Query consumption, usage, and balance | Account and security → API permissions | `Authorization: Bearer <API_TOKEN>` |
 
 API Keys and API Tokens serve different purposes and are not interchangeable. A token can also mean a model's text measurement unit; that is distinct from a credential.
 
@@ -13,7 +17,7 @@ API Keys and API Tokens serve different purposes and are not interchangeable. A 
 
 Find the capability and provider in API Center. Confirm whether the model supports Chat Completions, Responses, Messages, or another required endpoint. Similar conversation capabilities do not imply identical bodies, stream events, tool fields, or responses.
 
-The console domain serves the web interface. Use the actual model API endpoint documented for the target service. Management API examples containing `https://api.example.com` use a placeholder that must be replaced with the real endpoint for your environment.
+The console domain serves the web interface. Use the actual model API endpoint documented for the target service. Console API examples containing `https://api.example.com` use a placeholder that must be replaced with the real endpoint for your environment.
 
 For migrations, check base URL and path joining, authentication, identifiers, required parameters, response parsing, streaming, and errors. Avoid duplicating path segments such as `/v1`.
 
@@ -25,7 +29,7 @@ For migrations, check base URL and path joining, authentication, identifiers, re
 4. **Rotate**: Inventory dependencies, update configuration, and validate requests. Follow current console behavior for model keys.
 5. **Retire**: Revoke, delete, or reset credentials when an application stops or exposure is suspected; review unexpected usage.
 
-## Management API Token requirements
+## Console API Token requirements
 
 Each user can maintain one active API Token. The full value is displayed only after successful creation or refresh. Refreshing immediately invalidates the previous API Token. Coordinate credential updates across all reporting applications.
 

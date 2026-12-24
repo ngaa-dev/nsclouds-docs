@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Z.AI
 
 ## 1. 概述

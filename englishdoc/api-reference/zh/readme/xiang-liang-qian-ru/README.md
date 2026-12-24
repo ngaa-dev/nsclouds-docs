@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Embeddings
 
 Convert text into vectors for retrieval and similarity calculations. Select a provider. Refer to the endpoint page for supported models and parameters.

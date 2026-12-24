@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Product understanding
 
 For evaluators and decision makers: assess product fit, commercial conditions, data requirements, and change impact.

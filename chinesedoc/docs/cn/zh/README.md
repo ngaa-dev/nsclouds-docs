@@ -26,7 +26,7 @@ NewStream AI Gateway 通过统一的 API 接口提供对话生成、图像生成
 3. 阅读接口页面中的模型列表、请求参数和调用示例，发起请求。
 
 {% hint style="info" %}
-模型调用使用 API Key。管理端 API 使用 API Token 查询消费、用量与账户余额，两类凭证请按各自文档使用。
+模型调用使用 API Key。控制台 API 使用 API Token 查询消费、用量与账户余额，两类凭证请按各自文档使用。
 {% endhint %}
 
 更多产品信息请访问[官网](https://www.ngaa.com.cn/product/aigateway.html)。如需访问授权或技术支持，请联系 [NewStream 客户支持](mailto:dev@ngaa.com.cn)。

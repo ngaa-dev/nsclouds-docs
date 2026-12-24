@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Clients and integrations
 
 | Method | Purpose | Reference |
@@ -5,7 +9,7 @@
 | HTTP | Protocol verification, minimal reproduction, custom clients | Examples in the [model API reference](../api-reference/zh/README.md) |
 | Compatible protocol client | Reuse an existing SDK | Target endpoint and client documentation |
 | Development tools and agents | Editors, coding assistants, and agents | [Supported tools](../ai-guide/ai-guide-4/README.md) |
-| Management query program | Consumption, usage, and balance reports | [Management API integration](../api-reference/management-api/readme/request.md) |
+| Management query program | Consumption, usage, and balance reports | [Console API integration](../api-reference/management-api/readme/request.md) |
 
 ## Configure and validate
 

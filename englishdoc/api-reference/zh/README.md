@@ -1,4 +1,5 @@
 ---
+icon: code
 description: >-
   NSCloud AI Gateway Model API documentation organized by capability and
   provider.
@@ -19,7 +20,7 @@ NSCloud AI Gateway provides conversation generation, image generation and editin
 3. Review supported models, request parameters, and examples on the endpoint page before submitting a request.
 
 {% hint style="info" %}
-Model requests use an API Key. The Management API uses an API Token to query consumption, usage, and account balances. Use each credential according to its documentation.
+Model requests use an API Key. The Console API uses an API Token to query consumption, usage, and account balances. Use each credential according to its documentation.
 {% endhint %}
 
 Visit the [official website](https://www.ngaa.com.cn/product/aigateway.html) for product information. Contact [NSCloud Support](mailto:dev@ngaa.com.cn) for access or technical support.

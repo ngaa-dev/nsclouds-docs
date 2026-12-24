@@ -1,3 +1,7 @@
+---
+icon: book-open
+---
+
 # Terms and Agreements
 
 Browse the terms and agreements.
