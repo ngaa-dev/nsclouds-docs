@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: code
 description: 按小时或自然日汇总各 API Key 的请求数、结算笔数与消费金额。
 ---
 

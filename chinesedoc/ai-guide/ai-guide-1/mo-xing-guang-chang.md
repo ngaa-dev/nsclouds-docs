@@ -1,5 +1,5 @@
 ---
-icon: compass
+icon: cubes
 description: 通过模型工厂查看模型能力与价格，选择适合业务任务的模型。
 ---
 

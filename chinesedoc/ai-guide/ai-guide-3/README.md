@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: cubes
 ---
 
 # 模型介绍

@@ -1,5 +1,5 @@
 ---
-icon: graduation-cap
+icon: cubes
 ---
 
 # Large language models

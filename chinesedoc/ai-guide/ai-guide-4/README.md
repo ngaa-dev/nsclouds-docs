@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: plug
 ---
 
 # 已适配工具列表

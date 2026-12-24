@@ -1,5 +1,5 @@
 ---
-icon: gear
+icon: cubes
 ---
 
 # Billing

@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: chart-line
 ---
 
 # Usage analytics and access logs

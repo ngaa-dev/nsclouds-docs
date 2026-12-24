@@ -1,5 +1,5 @@
 ---
-icon: money-check-dollar
+icon: receipt
 ---
 
 # 账单

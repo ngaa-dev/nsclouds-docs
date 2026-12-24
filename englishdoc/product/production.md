@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: sliders
 ---
 
 # Production practices and caching

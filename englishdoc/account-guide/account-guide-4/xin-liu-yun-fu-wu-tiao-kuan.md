@@ -1,5 +1,5 @@
 ---
-icon: child-reaching
+icon: file-contract
 ---
 
 # NewStream Terms of Service

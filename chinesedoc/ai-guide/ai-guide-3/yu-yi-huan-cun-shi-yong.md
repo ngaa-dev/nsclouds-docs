@@ -1,5 +1,5 @@
 ---
-icon: tent-double-peak
+icon: database
 ---
 
 # 语义缓存使用

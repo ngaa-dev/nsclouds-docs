@@ -1,5 +1,5 @@
 ---
-icon: globe
+icon: cubes
 ---
 
 # 视觉语言模型

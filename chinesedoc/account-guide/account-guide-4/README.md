@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: scale-balanced
 ---
 
 # 条款与协议

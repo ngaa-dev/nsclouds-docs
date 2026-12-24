@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: route
 ---
 
 # 智能路由使用教程

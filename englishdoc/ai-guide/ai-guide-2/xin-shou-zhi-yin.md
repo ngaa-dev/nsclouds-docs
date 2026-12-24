@@ -1,5 +1,5 @@
 ---
-icon: bolt
+icon: network-wired
 description: Set up an NSCloud account, select a model, and make your first API request.
 ---
 

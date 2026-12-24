@@ -1,5 +1,5 @@
 ---
-icon: claude
+icon: terminal
 ---
 
 # Claude Code

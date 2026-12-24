@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: image
 ---
 
 # 图像编辑

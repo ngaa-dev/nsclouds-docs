@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: house
 description: NSCloud（新流云）文档中心，提供 AI 网关、账号管理及 API 接入指南。
 ---
 
@@ -17,7 +17,7 @@ NSCloud（新流云）面向开发者与企业提供 AI 模型接入及使用管
 | 在浏览器中体验模型 | [在线体验](ai-guide/ai-guide-2/zai-xian-ti-yan.md) |
 | 了解并使用智能路由 | [智能路由](product/routing.md)、[使用教程](product/routing-tutorial.md) |
 | 配置开发工具或智能体 | [已适配工具列表](ai-guide/ai-guide-4/README.md) |
-| 管理认证、团队、账户与账单 | [账户与费用管理指南](account-guide/README.md) |
+| 管理认证、团队、账户与账单 | [账号与账单管理指南](account-guide/README.md) |
 | 排查问题或提交工单 | [帮助中心](help-center/README.md) |
 
 ## API 文档

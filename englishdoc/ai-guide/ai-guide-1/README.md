@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: network-wired
 ---
 
 # Product Overview

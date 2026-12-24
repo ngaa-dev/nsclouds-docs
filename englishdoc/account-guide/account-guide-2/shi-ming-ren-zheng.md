@@ -1,5 +1,5 @@
 ---
-icon: chalkboard-user
+icon: id-card
 ---
 
 # Identity Verification

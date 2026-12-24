@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: plug
 ---
 
 # Supported Tools

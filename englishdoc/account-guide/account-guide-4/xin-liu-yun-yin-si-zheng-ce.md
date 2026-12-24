@@ -1,5 +1,5 @@
 ---
-icon: hexagon-nodes-bolt
+icon: shield-halved
 ---
 
 # NewStream Privacy Policy

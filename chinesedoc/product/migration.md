@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: arrows-rotate
 ---
 
 # 迁移与升级指南

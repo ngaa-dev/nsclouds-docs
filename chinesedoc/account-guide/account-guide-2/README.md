@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: user-gear
 ---
 
 # 账号管理

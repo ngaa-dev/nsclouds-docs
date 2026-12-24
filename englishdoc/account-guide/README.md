@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: user-gear
 description: Account preparation, identity verification, funding, team permissions, budgets, and billing for NSCloud.
 ---
 
@@ -20,7 +20,6 @@ Account administration affects model access. Before creating credentials, collab
 
 | Section | Contents | Recommended references |
 | --- | --- | --- |
-| [Getting started](account-guide-1/README.md) | Registration, sign-in, identity preparation, and initial workflows | [Account setup](account-guide-1/changelog.md) |
 | [Account management](account-guide-2/README.md) | Verification, funding, team members and roles, budgets, and agent accounts | [Identity verification](account-guide-2/shi-ming-ren-zheng.md), [Account funding](account-guide-2/zhang-hu-chong-zhi-yu-guan-li.md), [Team management](account-guide-2/tuan-dui-guan-li.md), [Team budgets](account-guide-2/tuan-dui-yu-suan-guan-li.md), [Agent accounts](account-guide-2/dai-li-zhang-hu-guan-li.md) |
 | [Billing management](account-guide-3/README.md) | Consumption, account fund movements, and recharge order status | [Bills](account-guide-3/zhang-dan.md), [Transactions](account-guide-3/jiao-yi-ji-lu.md), [Top-up orders](account-guide-3/chong-zhi-ding-dan.md) |
 | [Terms and agreements](account-guide-4/README.md) | Service terms and personal information processing rules | [Terms of service](account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md), [Privacy policy](account-guide-4/xin-liu-yun-yin-si-zheng-ce.md) |

@@ -1,5 +1,5 @@
 ---
-icon: book
+icon: comments
 ---
 
 # Model playground

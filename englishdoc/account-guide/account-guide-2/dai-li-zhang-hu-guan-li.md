@@ -1,5 +1,5 @@
 ---
-icon: sunglasses
+icon: handshake
 ---
 
 # Agent Account Management

@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: code
 description: 控制台 API 的认证、请求参数、查询范围、响应解析与错误处理完整指南。
 ---
 

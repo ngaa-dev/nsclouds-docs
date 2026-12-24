@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: receipt
 ---
 
 # 账单管理

@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: diagram-project
 ---
 
 # 向量嵌入

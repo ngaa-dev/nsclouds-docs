@@ -40,4 +40,4 @@ description: 了解新流云 AI 网关的模型能力、接入流程、计费规
 
 ## 相关文档
 
-[账户与费用管理指南](../account-guide/README.md)提供认证、充值、团队与账单操作说明；[生产最佳实践](../product/production.md)提供稳定性、成本和数据管理建议；遇到调用异常时，可通过[问题集合](../help-center/README.md)进行排查并准备工单材料。
+[账号与账单管理指南](../account-guide/README.md)提供认证、充值、团队与账单操作说明；[生产最佳实践](../product/production.md)提供稳定性、成本和数据管理建议；遇到调用异常时，可通过[问题集合](../help-center/README.md)进行排查并准备工单材料。

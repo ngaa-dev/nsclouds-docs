@@ -1,5 +1,5 @@
 ---
-icon: screen-users
+icon: wallet
 ---
 
 # 团队预算管理

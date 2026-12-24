@@ -1,5 +1,5 @@
 ---
-icon: rectangle-vertical-history
+icon: receipt
 ---
 
 # 交易记录

@@ -1,5 +1,5 @@
 ---
-icon: sliders
+icon: robot
 ---
 
 # 智能体

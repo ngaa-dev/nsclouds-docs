@@ -1,5 +1,5 @@
 ---
-icon: lobster
+icon: robot
 ---
 
 # OpenClaw

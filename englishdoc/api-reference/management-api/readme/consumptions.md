@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: code
 description: Trace models, token usage, and settled amounts for individual requests.
 ---
 

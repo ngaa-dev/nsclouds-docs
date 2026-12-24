@@ -1,5 +1,5 @@
 ---
-icon: rocket-launch
+icon: compass
 description: Learn about NSCloud AI Gateway, its capabilities, use cases, and integration workflow.
 ---
 

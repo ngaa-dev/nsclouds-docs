@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: receipt
 ---
 
 # Billing Management

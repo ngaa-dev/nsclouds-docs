@@ -1,5 +1,5 @@
 ---
-icon: circle-z
+icon: terminal
 ---
 
 # Zed

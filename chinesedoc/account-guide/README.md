@@ -1,9 +1,9 @@
 ---
-icon: book-open
+icon: user-gear
 description: 了解新流云账号准备、实名认证、充值、团队权限、预算与账单管理。
 ---
 
-# 账户与费用管理指南
+# 账号与账单管理指南
 
 本指南介绍新流云账号从注册准备到日常管理的操作流程，覆盖实名认证、账户充值、团队协作、预算设置、代理账户及财务记录查询，帮助个人用户和企业团队明确资源归属、访问职责与费用核对方式。
 
@@ -20,7 +20,6 @@ description: 了解新流云账号准备、实名认证、充值、团队权限�
 
 | 章节 | 主要内容 | 推荐入口 |
 | --- | --- | --- |
-| [开始使用](account-guide-1/README.md) | 注册登录、身份准备及基础使用流程 | [新手指引](account-guide-1/changelog.md) |
 | [账号管理](account-guide-2/README.md) | 实名认证、充值、团队成员与角色、预算及代理账户 | [实名认证](account-guide-2/shi-ming-ren-zheng.md)、[账户充值与管理](account-guide-2/zhang-hu-chong-zhi-yu-guan-li.md)、[团队管理](account-guide-2/tuan-dui-guan-li.md)、[团队预算管理](account-guide-2/tuan-dui-yu-suan-guan-li.md)、[代理账户管理](account-guide-2/dai-li-zhang-hu-guan-li.md) |
 | [账单管理](account-guide-3/README.md) | 查看调用消费、资金变动及充值订单状态 | [账单](account-guide-3/zhang-dan.md)、[交易记录](account-guide-3/jiao-yi-ji-lu.md)、[充值订单](account-guide-3/chong-zhi-ding-dan.md) |
 | [条款与协议](account-guide-4/README.md) | 服务使用约定及个人信息处理规则 | [服务条款](account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md)、[隐私政策](account-guide-4/xin-liu-yun-yin-si-zheng-ce.md) |

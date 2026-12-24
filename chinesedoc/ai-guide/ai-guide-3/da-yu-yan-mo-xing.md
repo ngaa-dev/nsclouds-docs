@@ -1,5 +1,5 @@
 ---
-icon: graduation-cap
+icon: cubes
 ---
 
 # 大语言模型

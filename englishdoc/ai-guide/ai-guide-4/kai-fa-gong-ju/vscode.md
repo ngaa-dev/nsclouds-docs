@@ -1,5 +1,5 @@
 ---
-icon: vscode
+icon: terminal
 ---
 
 # VS Code

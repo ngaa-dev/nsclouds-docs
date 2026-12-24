@@ -1,5 +1,5 @@
 ---
-icon: square-dollar
+icon: credit-card
 ---
 
 # Account Top-up and Management

@@ -1,5 +1,5 @@
 ---
-icon: globe
+icon: cubes
 ---
 
 # Vision-language models

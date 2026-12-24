@@ -1,5 +1,5 @@
 ---
-icon: screen-users
+icon: wallet
 ---
 
 # Team Budget Management

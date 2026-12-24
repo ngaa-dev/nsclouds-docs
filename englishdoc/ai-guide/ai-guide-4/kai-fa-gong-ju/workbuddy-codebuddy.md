@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: terminal
 layout:
   title:
     visible: false

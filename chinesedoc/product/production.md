@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: sliders
 ---
 
 # 生产实践与缓存策略

@@ -1,5 +1,5 @@
 ---
-icon: hexagon-nodes-bolt
+icon: shield-halved
 ---
 
 # 新流云隐私政策

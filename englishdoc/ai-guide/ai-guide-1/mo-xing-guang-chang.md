@@ -1,6 +1,6 @@
 ---
 description: Explore model capabilities and pricing to select a model for your workload.
-icon: compass
+icon: cubes
 ---
 
 # Model Factory

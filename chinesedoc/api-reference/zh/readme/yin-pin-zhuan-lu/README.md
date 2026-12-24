@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: microphone
 ---
 
 # 音频转录

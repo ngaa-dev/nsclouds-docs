@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: house
 description: NSCloud documentation for AI Gateway, account administration, and API integration.
 ---
 

@@ -1,5 +1,5 @@
 ---
-icon: child-reaching
+icon: file-contract
 ---
 
 # 新流云服务条款

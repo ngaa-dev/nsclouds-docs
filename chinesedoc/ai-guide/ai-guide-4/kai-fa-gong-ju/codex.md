@@ -1,5 +1,5 @@
 ---
-icon: openai
+icon: terminal
 ---
 
 # Codex

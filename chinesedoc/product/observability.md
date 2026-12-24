@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: chart-line
 ---
 
 # 用量分析与访问日志

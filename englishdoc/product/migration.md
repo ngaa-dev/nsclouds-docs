@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: arrows-rotate
 ---
 
 # Migration and upgrades

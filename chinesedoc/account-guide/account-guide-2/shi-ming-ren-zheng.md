@@ -1,5 +1,5 @@
 ---
-icon: chalkboard-user
+icon: id-card
 ---
 
 # 实名认证

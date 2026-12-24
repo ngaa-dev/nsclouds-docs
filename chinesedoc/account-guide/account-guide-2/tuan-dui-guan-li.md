@@ -1,5 +1,5 @@
 ---
-icon: people-group
+icon: users
 ---
 
 # 团队管理

@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: code
 description: Authentication, request parameters, query limits, response processing, and error handling for the Console API.
 ---
 

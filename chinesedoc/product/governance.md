@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: users
 ---
 
 # 账户、团队与费用管理

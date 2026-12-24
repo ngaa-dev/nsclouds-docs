@@ -1,5 +1,5 @@
 ---
-icon: cursor
+icon: terminal
 ---
 
 # Cursor

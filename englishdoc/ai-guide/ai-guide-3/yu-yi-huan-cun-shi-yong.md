@@ -1,5 +1,5 @@
 ---
-icon: tent-double-peak
+icon: database
 ---
 
 # Semantic Caching

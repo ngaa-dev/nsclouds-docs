@@ -1,5 +1,5 @@
 ---
-icon: message-question
+icon: circle-question
 ---
 
 # Frequently Asked Questions

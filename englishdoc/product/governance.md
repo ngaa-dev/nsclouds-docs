@@ -1,5 +1,5 @@
 ---
-icon: book-open
+icon: users
 ---
 
 # Accounts, teams, and costs
