@@ -8,3 +8,5 @@ icon: layer-group
 
 * [产品概述](overview.md)
 * [快速开始](onboarding/)
+* [控制台](../console/README.md)
+* [AI网关](../ai-guide/README.md)

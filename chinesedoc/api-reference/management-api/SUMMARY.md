@@ -1,7 +1,7 @@
 # Table of contents
 
 * [控制台API](README.md)
-  * [接入指南](readme/request.md)
-  * [消费明细查询](readme/consumptions.md)
-  * [用量汇总查询](readme/usage.md)
-  * [账户余额查询](readme/balance.md)
+  * [接入指南](request.md)
+  * [消费明细查询](consumptions.md)
+  * [用量汇总查询](usage.md)
+  * [账户余额查询](balance.md)

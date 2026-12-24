@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Console API](README.md)
-  * [Integration Guide](readme/request.md)
-  * [Consumption Records](readme/consumptions.md)
-  * [Usage Summary](readme/usage.md)
-  * [Account Balance](readme/balance.md)
+  * [Integration Guide](request.md)
+  * [Consumption Records](consumptions.md)
+  * [Usage Summary](usage.md)
+  * [Account Balance](balance.md)

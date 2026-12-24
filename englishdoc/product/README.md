@@ -8,3 +8,5 @@ Learn about the console and AI gateway, then complete your first evaluation and 
 
 * [Product Overview](overview.md)
 * [Quick Start](onboarding/)
+* [Console](../console/README.md)
+* [AI Gateway](../ai-guide/README.md)
