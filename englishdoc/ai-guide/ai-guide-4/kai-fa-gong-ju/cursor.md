@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: cursor
+layout:
+  title:
+    visible: false
 ---
 
 # Cursor
+
+## <img src="../../../.gitbook/assets/cursor-logo.png" alt="Cursor official logo" width="32" data-size="line"> Cursor
 
 ## Cursor AI Setup
 

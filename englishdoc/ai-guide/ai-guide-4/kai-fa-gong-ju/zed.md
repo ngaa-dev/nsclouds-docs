@@ -1,8 +1,13 @@
 ---
 icon: terminal
+layout:
+  title:
+    visible: false
 ---
 
 # Zed
+
+## <img src="../../../.gitbook/assets/zed-logo.png" alt="Zed official logo" width="32" data-size="line"> Zed
 
 ## Zed AI Setup
 

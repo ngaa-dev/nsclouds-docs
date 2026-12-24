@@ -7,7 +7,8 @@ layout:
 
 # WorkBuddy / CodeBuddy
 
-## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="" data-size="line"> WorkBuddy / CodeBuddy
+## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="WorkBuddy / CodeBuddy official logo" width="32" data-size="line"> WorkBuddy / CodeBuddy
+
 
 WorkBuddy and CodeBuddy provide agent capabilities and coding assistance. It supports custom models through local configuration and connects to NSCloud AI Gateway using the OpenAI-compatible Chat Completions API.
 

@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: openai
+layout:
+  title:
+    visible: false
 ---
 
 # Codex
+
+## <img src="../../../.gitbook/assets/codex-logo.png" alt="Codex official logo" width="32" data-size="line"> Codex
 
 Codex is an AI coding assistant from OpenAI. It communicates with models through the Responses protocol, which NSCloud AI Gateway supports natively.
 

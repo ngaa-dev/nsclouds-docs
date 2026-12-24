@@ -7,7 +7,8 @@ layout:
 
 # OpenCode
 
-## <img src="../../../.gitbook/assets/opencode-logo.png" alt="" data-size="line"> OpenCode
+## <img src="../../../.gitbook/assets/opencode-logo.png" alt="OpenCode official logo" width="32" data-size="line"> OpenCode
+
 
 OpenCode is an open-source AI coding assistant available through a terminal, web interface, and other clients.
 

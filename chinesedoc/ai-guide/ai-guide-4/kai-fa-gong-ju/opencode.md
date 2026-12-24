@@ -7,7 +7,8 @@ layout:
 
 # OpenCode
 
-## <img src="../../../.gitbook/assets/opencode-logo.png" alt="" data-size="line"> OpenCode
+## <img src="../../../.gitbook/assets/opencode-logo.png" alt="OpenCode 官方 Logo" width="32" data-size="line"> OpenCode
+
 
 OpenCode 是一个开源 AI 编程助手，提供终端、网页等运行形式。
 

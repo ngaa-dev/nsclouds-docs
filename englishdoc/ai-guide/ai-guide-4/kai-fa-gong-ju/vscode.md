@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: vscode
+layout:
+  title:
+    visible: false
 ---
 
 # VS Code
+
+## <img src="../../../.gitbook/assets/vscode-logo.png" alt="VS Code official logo" width="32" data-size="line"> VS Code
 
 ## VS Code AI Setup
 

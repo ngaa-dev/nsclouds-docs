@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: claude
+layout:
+  title:
+    visible: false
 ---
 
 # Claude Code
+
+## <img src="../../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code official logo" width="32" data-size="line"> Claude Code
 
 If Claude Code is already installed, update the following environment variables. Create an API Key at [https://aillm.nscloud.ai](https://aillm.nscloud.ai). This example uses DeepSeek.
 

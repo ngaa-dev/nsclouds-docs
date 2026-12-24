@@ -7,7 +7,8 @@ layout:
 
 # WorkBuddy / CodeBuddy
 
-## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="" data-size="line"> WorkBuddy / CodeBuddy
+## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="WorkBuddy / CodeBuddy 官方 Logo" width="32" data-size="line"> WorkBuddy / CodeBuddy
+
 
 WorkBuddy / CodeBuddy 是 AI Agent 与编程助手工具。它支持通过本地模型配置文件添加自定义模型，可以使用 OpenAI 兼容的 Chat Completions API 接入新流云 AI 网关模型。
 

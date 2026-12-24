@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: claude
+layout:
+  title:
+    visible: false
 ---
 
 # Claude Code
+
+## <img src="../../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code 官方 Logo" width="32" data-size="line"> Claude Code
 
 如果你已经安装了 Claude Code，只需修改以下环境变量即可。API Key 在 [https://aillm.nscloud.ai](https://aillm.nscloud.ai) 中获取（以 deepseek 为例）。
 

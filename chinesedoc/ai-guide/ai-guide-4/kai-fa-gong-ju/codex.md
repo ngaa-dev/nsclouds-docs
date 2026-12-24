@@ -1,8 +1,13 @@
 ---
-icon: terminal
+icon: openai
+layout:
+  title:
+    visible: false
 ---
 
 # Codex
+
+## <img src="../../../.gitbook/assets/codex-logo.png" alt="Codex 官方 Logo" width="32" data-size="line"> Codex
 
 Codex 是 OpenAI 推出的 AI 编程助手，通过网关 Responses 协议与模型交互，新流云 AI 网关原生支持该格式。
 
