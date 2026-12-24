@@ -1,3 +1,7 @@
+---
+icon: image
+---
+
 # Image Generation
 
 Generate images from text descriptions.Select a provider. Refer to the endpoint page for supported models and parameters.

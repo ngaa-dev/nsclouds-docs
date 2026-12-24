@@ -1,3 +1,7 @@
+---
+icon: diagram-project
+---
+
 # OpenAI
 
 ## 1. Overview

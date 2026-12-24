@@ -7,4 +7,4 @@ icon: layer-group
 Learn about the console and AI gateway, then complete your first evaluation and API request.
 
 * [Product Overview](overview.md)
-* [Quick Start](onboarding.md)
+* [Quick Start](onboarding/)

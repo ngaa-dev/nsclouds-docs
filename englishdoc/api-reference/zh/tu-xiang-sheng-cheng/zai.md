@@ -1,3 +1,7 @@
+---
+icon: image
+---
+
 # Z.AI
 
 ## 1. Overview

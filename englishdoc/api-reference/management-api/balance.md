@@ -1,10 +1,13 @@
 ---
-description: Retrieve a snapshot of account balance, total credit limit, and outstanding credit usage.
+description: >-
+  Retrieve a snapshot of account balance, total credit limit, and outstanding
+  credit usage.
+icon: code
 ---
 
-# Query account balance
+# Account Balance
 
-Query the current account's balance, total credit limit, and outstanding credit usage. The response describes shared account funds; see [account scope](README.md#account-scope).
+Query the current account's balance, total credit limit, and outstanding credit usage. The response describes shared account funds; see [account scope](./#account-scope).
 
 ## Endpoint
 
@@ -18,13 +21,13 @@ This endpoint does not accept business parameters. GET requests use the endpoint
 
 Fields are directly under `data`. No `list` or `total` is returned.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| `currency` | string | Account currency, such as `CNY` or `USD`, matching the console. |
-| `balance` | string | Account balance; credit and vouchers are accounted for separately. |
-| `creditTotal` | string | Total credit limit granted to the account. |
+| Name            | Type   | Description                                                                                                       |
+| --------------- | ------ | ----------------------------------------------------------------------------------------------------------------- |
+| `currency`      | string | Account currency, such as `CNY` or `USD`, matching the console.                                                   |
+| `balance`       | string | Account balance; credit and vouchers are accounted for separately.                                                |
+| `creditTotal`   | string | Total credit limit granted to the account.                                                                        |
 | `arrearsAmount` | string | Credit spending used but not yet repaid, including unbilled amounts. This does not imply that payment is overdue. |
-| `snapshotTime` | int64 | Time the account snapshot was read, as a Unix timestamp in milliseconds. |
+| `snapshotTime`  | int64  | Time the account snapshot was read, as a Unix timestamp in milliseconds.                                          |
 
 Amounts are strings with exactly 10 decimal places; zero is `"0.0000000000"`. Top-ups first repay used credit, and the remainder becomes account balance.
 

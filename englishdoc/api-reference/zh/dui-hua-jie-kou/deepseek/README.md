@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # DeepSeek
 
 * [Chat Completions](chat.md)

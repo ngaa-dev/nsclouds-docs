@@ -1,40 +1,43 @@
 ---
-description: Authentication, request parameters, query limits, response processing, and error handling for the Console API.
+description: >-
+  Authentication, request parameters, query limits, response processing, and
+  error handling for the Console API.
+icon: code
 ---
 
-# Integration guide
+# Integration Guide
 
 This guide defines authentication, request formatting, query boundaries, response parsing, and error handling for consumption, usage, and account balance queries. Model inference endpoints use separate API documentation and credentials.
 
 ## Prerequisites
 
-Confirm the target endpoint, prepare an active API Token, and verify the account scope associated with the requesting user. Team or role changes can affect the financial account queried. Review [account scope](README.md#account-scope) before integrating reporting or reconciliation tasks.
+Confirm the target endpoint, prepare an active API Token, and verify the account scope associated with the requesting user. Team or role changes can affect the financial account queried. Review [account scope](./#account-scope) before integrating reporting or reconciliation tasks.
 
 ## Guide contents
 
-* [Authentication](#authentication)
-* [Common request parameters](#common-request-parameters)
-* [Time zones and query limits](#time-zones-and-query-limits)
-* [Response format](#response-format)
-* [Status codes and error handling](#status-codes-and-error-handling)
+* [Authentication](request.md#authentication)
+* [Common request parameters](request.md#common-request-parameters)
+* [Time zones and query limits](request.md#time-zones-and-query-limits)
+* [Response format](request.md#response-format)
+* [Status codes and error handling](request.md#status-codes-and-error-handling)
 
 ## Endpoint and format
 
 All endpoints use HTTPS. GET and POST share the same paths, parameter names, defaults, and response format. Replace `https://api.example.com` with your actual endpoint.
 
-| Method | Parameter delivery | Use all defaults |
-| --- | --- | --- |
-| GET | URL query string; URL-encode values using UTF-8 | Request the endpoint directly |
-| POST | Put all parameters in a UTF-8 JSON object. Use strings for times and identifiers, and integers for pagination. | Send `{}` |
+| Method | Parameter delivery                                                                                             | Use all defaults              |
+| ------ | -------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| GET    | URL query string; URL-encode values using UTF-8                                                                | Request the endpoint directly |
+| POST   | Put all parameters in a UTF-8 JSON object. Use strings for times and identifiers, and integers for pagination. | Send `{}`                     |
 
 ## Authentication
 
 Create an API Token under **Account & Security → API Permissions** in the console and copy it when creation succeeds. Each user can have one valid API Token at a time. The full value is shown only once after creation or refresh. Refreshing immediately invalidates the previous API Token and affects every caller using it. Update the credential in your applications.
 
-| Header | Required | Format |
-| --- | --- | --- |
-| `Authorization` | Yes | `Bearer tk_xxxxxx`; replace the example with your full API Token |
-| `Content-Type` | For POST | `application/json` |
+| Header          | Required | Format                                                           |
+| --------------- | -------- | ---------------------------------------------------------------- |
+| `Authorization` | Yes      | `Bearer tk_xxxxxx`; replace the example with your full API Token |
+| `Content-Type`  | For POST | `application/json`                                               |
 
 The curl examples read the full credential from the `API_TOKEN` environment variable.
 
@@ -42,10 +45,10 @@ The curl examples read the full credential from the `API_TOKEN` environment vari
 
 Pagination applies only to consumption records and usage summaries.
 
-| Name | Type | Required | Description |
-| --- | --- | --- | --- |
-| `pageNo` | integer | No | Page number, starting at 1. Default: 1. |
-| `pageSize` | integer | No | 1–10000 records per page. Default: 10. Out-of-range values return business code `400`. |
+| Name       | Type    | Required | Description                                                                            |
+| ---------- | ------- | -------- | -------------------------------------------------------------------------------------- |
+| `pageNo`   | integer | No       | Page number, starting at 1. Default: 1.                                                |
+| `pageSize` | integer | No       | 1–10000 records per page. Default: 10. Out-of-range values return business code `400`. |
 
 Use only parameters documented for the selected endpoint. Omit optional parameters with no value. Each parameter may appear at most once, and all supplied filters apply together. Omitting all parameters for list endpoints returns the first page for the default time range. Unknown API Keys and API Keys outside the current account scope return an empty list. The balance endpoint accepts no business parameters.
 
@@ -53,21 +56,21 @@ Use only parameters documented for the selected endpoint. Omit optional paramete
 
 The target API environment determines the applicable time zone.
 
-| Environment | API time zone | UTC offset |
-| --- | --- | --- |
-| Mainland China | Beijing time (`Asia/Shanghai`) | UTC+08:00 |
-| Overseas | UTC (`UTC`) | UTC+00:00 |
+| Environment    | API time zone                  | UTC offset |
+| -------------- | ------------------------------ | ---------- |
+| Mainland China | Beijing time (`Asia/Shanghai`) | UTC+08:00  |
+| Overseas       | UTC (`UTC`)                    | UTC+00:00  |
 
 `startTime`, `endTime`, the summary `date`, hour and calendar-day boundaries, and time examples use the API time zone. For example, `2026-11-19 08:00:00` in mainland China and `2026-11-19 00:00:00` overseas represent the same instant.
 
 Consumption `requestedAt` and `finishedAt`, and balance `snapshotTime`, are Unix timestamps in milliseconds. The same instant has the same timestamp in both environments. The following limits apply only to consumption records and usage summaries.
 
-| Rule | Consumption records without `requestId` | Usage summary (`HOUR`) | Usage summary (`DAY`, default) |
-| --- | --- | --- | --- |
-| Default interval | Latest queryable 24 hours | Latest queryable 24 complete hours | Latest queryable 7 complete calendar days |
-| Maximum span per request | 7 × 24 hours | 168 hours (7 days) | 31 calendar days |
-| Latest end time | Current time minus 10 minutes, to the second | Current time minus 2 hours, rounded down to the hour | Midnight of the date obtained by subtracting 2 hours from the current time |
-| Time precision | Seconds | Both boundaries on the hour in the API time zone | Both boundaries at midnight in the API time zone |
+| Rule                     | Consumption records without `requestId`      | Usage summary (`HOUR`)                               | Usage summary (`DAY`, default)                                             |
+| ------------------------ | -------------------------------------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| Default interval         | Latest queryable 24 hours                    | Latest queryable 24 complete hours                   | Latest queryable 7 complete calendar days                                  |
+| Maximum span per request | 7 × 24 hours                                 | 168 hours (7 days)                                   | 31 calendar days                                                           |
+| Latest end time          | Current time minus 10 minutes, to the second | Current time minus 2 hours, rounded down to the hour | Midnight of the date obtained by subtracting 2 hours from the current time |
+| Time precision           | Seconds                                      | Both boundaries on the hour in the API time zone     | Both boundaries at midnight in the API time zone                           |
 
 For these queries, the earliest start is the later of midnight 60 calendar days ago and the start of available data for that endpoint. If only one boundary is supplied, the default interval extends forward from the start or backward from the end, stopping at the queryable boundary. If explicit times are out of range, use the available boundaries in the error message to adjust them.
 
@@ -81,13 +84,13 @@ For example, a daily usage query at 01:30 on November 19 in the API time zone ha
 
 Responses are JSON. Success requires both an HTTP 2xx status and `code=0`. An HTTP 200 response may contain a business error; always check `code`.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| `code` | integer | Business status code. 0 means success. |
-| `msg` | string | Failure reason; usually an empty string on success. |
-| `data` | object or null | Endpoint-specific result on success; null on failure. |
-| `data.list` | array | List endpoints only. Records on this page; `[]` if none match. |
-| `data.total` | int64 | List endpoints only. Record count for consumption queries, or group count at the selected granularity for usage summaries. |
+| Name         | Type           | Description                                                                                                                |
+| ------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `code`       | integer        | Business status code. 0 means success.                                                                                     |
+| `msg`        | string         | Failure reason; usually an empty string on success.                                                                        |
+| `data`       | object or null | Endpoint-specific result on success; null on failure.                                                                      |
+| `data.list`  | array          | List endpoints only. Records on this page; `[]` if none match.                                                             |
+| `data.total` | int64          | List endpoints only. Record count for consumption queries, or group count at the selected granularity for usage summaries. |
 
 Consumption `requestedAt` and `finishedAt` are Unix timestamps in milliseconds. Summary `date` uses the API time zone; see [usage response fields](usage.md#response-fields). Monetary amounts are strings with exactly 10 decimal places. Reconcile each currency separately. int64 values are normally JSON numbers; when their absolute value reaches 9,007,199,254,740,991, they are returned as decimal strings.
 
@@ -141,18 +144,18 @@ For HTTP 2xx responses, also read the JSON `code`. For non-2xx responses, check 
 
 ### Business status codes
 
-| Code | Description | Action |
-| --- | --- | --- |
-| 0 | Success | Read `data`. |
-| 400 | Incorrect parameter name, location, format, or value | Check the parameter table. POST requires a JSON object with all query conditions in the body. |
-| 401 | API Token missing, invalid, or replaced | Check the header and current API Token. |
-| 403 | Account disabled or access denied | Check account status and permissions. |
-| 404 / 405 | Incorrect address or method | Check the path and use GET or POST. |
-| 423 / 429 | Conflicting requests or too many calls | Reduce concurrency and retry later. |
-| 1030100001 | Start is not earlier than end, span exceeded, or times misaligned | Check [time limits](request.md#time-zones-and-query-limits). Hourly queries require hour boundaries; daily queries require midnight boundaries. |
-| 1030100002 | Time outside the queryable range | Adjust using the boundaries in the error message. |
-| 1030100007 | Current financial account unavailable | Contact support to check the account. |
-| 500 / 502 / 999 | Request processing error | Record the call time and error code, and contact support. |
+| Code            | Description                                                       | Action                                                                                                                                          |
+| --------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0               | Success                                                           | Read `data`.                                                                                                                                    |
+| 400             | Incorrect parameter name, location, format, or value              | Check the parameter table. POST requires a JSON object with all query conditions in the body.                                                   |
+| 401             | API Token missing, invalid, or replaced                           | Check the header and current API Token.                                                                                                         |
+| 403             | Account disabled or access denied                                 | Check account status and permissions.                                                                                                           |
+| 404 / 405       | Incorrect address or method                                       | Check the path and use GET or POST.                                                                                                             |
+| 423 / 429       | Conflicting requests or too many calls                            | Reduce concurrency and retry later.                                                                                                             |
+| 1030100001      | Start is not earlier than end, span exceeded, or times misaligned | Check [time limits](request.md#time-zones-and-query-limits). Hourly queries require hour boundaries; daily queries require midnight boundaries. |
+| 1030100002      | Time outside the queryable range                                  | Adjust using the boundaries in the error message.                                                                                               |
+| 1030100007      | Current financial account unavailable                             | Contact support to check the account.                                                                                                           |
+| 500 / 502 / 999 | Request processing error                                          | Record the call time and error code, and contact support.                                                                                       |
 
 ### Error classification and retry policy
 

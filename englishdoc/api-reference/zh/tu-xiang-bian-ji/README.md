@@ -1,3 +1,7 @@
+---
+icon: image
+---
+
 # Image Editing
 
 Edit existing images using source images and text prompts. Select a provider. Refer to the endpoint page for supported models and parameters.

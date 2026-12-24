@@ -1,8 +1,8 @@
 ---
-icon: code
 description: >-
   Connect consumption records, usage analytics, and account funds in a unified
   view of model operations.
+icon: code
 ---
 
 # Console API
@@ -21,11 +21,11 @@ The Console API connects request-level records, periodic usage, and shared accou
 
 ## Available endpoints
 
-| Endpoint                                      | Method      | Path                                   |
-| --------------------------------------------- | ----------- | -------------------------------------- |
-| [Consumption records](readme/consumptions.md) | GET or POST | `/open-api/ai/v1/billing/consumptions` |
-| [Usage summary](readme/usage.md)              | GET or POST | `/open-api/ai/v1/billing/usage`        |
-| [Account balance](readme/balance.md)          | GET or POST | `/open-api/account/v1/balance`         |
+| Endpoint                               | Method      | Path                                   |
+| -------------------------------------- | ----------- | -------------------------------------- |
+| [Consumption records](consumptions.md) | GET or POST | `/open-api/ai/v1/billing/consumptions` |
+| [Usage summary](usage.md)              | GET or POST | `/open-api/ai/v1/billing/usage`        |
+| [Account balance](balance.md)          | GET or POST | `/open-api/account/v1/balance`         |
 
 ## Account scope
 
@@ -41,13 +41,13 @@ Historical queries also use your identity at the time of the API request. After 
 Complete the following steps before integration:
 
 1. Create and save an API Token under **Account & Security → API Permissions** in the console.
-2. Read the [integration guide](readme/request.md) to confirm authentication, API time zones, and query limits.
-3. Select an endpoint for your scenario and handle results using the [response format](readme/request.md#response-format).
+2. Read the [integration guide](request.md) to confirm authentication, API time zones, and query limits.
+3. Select an endpoint for your scenario and handle results using the [response format](request.md#response-format).
 
 All endpoints support GET and POST and return JSON. Replace the placeholder `https://api.example.com` in examples with your actual endpoint.
 
-* [Consumption records](readme/consumptions.md): inspect the model, token usage, and settled amount for individual calls.
-* [Usage summary](readme/usage.md): review spending and settlement by API Key, hour, or calendar day.
-* [Account balance](readme/balance.md): retrieve a snapshot of the balance, credit limit, and outstanding credit usage.
+* [Consumption records](consumptions.md): inspect the model, token usage, and settled amount for individual calls.
+* [Usage summary](usage.md): review spending and settlement by API Key, hour, or calendar day.
+* [Account balance](balance.md): retrieve a snapshot of the balance, credit limit, and outstanding credit usage.
 
-See [response format](readme/request.md#response-format) and [status codes and error handling](readme/request.md#status-codes-and-error-handling) for response handling and troubleshooting.
+See [response format](request.md#response-format) and [status codes and error handling](request.md#status-codes-and-error-handling) for response handling and troubleshooting.

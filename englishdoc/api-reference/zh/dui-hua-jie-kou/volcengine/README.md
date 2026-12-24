@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # Volcengine
 
 * [Chat Completions](chat.md)

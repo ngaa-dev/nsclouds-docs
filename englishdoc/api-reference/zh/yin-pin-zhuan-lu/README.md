@@ -1,3 +1,7 @@
+---
+icon: microphone
+---
+
 # Audio Transcription
 
 Convert audio to text. Select a provider. Refer to the endpoint page for supported models and parameters.

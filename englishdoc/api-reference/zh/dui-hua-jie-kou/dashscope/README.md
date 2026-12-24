@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # DashScope
 
 * [Chat Completions](chat.md)

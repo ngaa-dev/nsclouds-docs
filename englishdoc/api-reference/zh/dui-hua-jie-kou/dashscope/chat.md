@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # Chat Completions
 
 ## 1. Overview
