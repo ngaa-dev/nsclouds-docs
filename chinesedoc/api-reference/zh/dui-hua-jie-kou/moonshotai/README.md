@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # Moonshot AI
 
 * [Chat Completions](chat.md)

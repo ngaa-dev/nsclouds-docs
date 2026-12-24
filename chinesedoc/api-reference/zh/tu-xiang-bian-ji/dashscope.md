@@ -1,3 +1,7 @@
+---
+icon: image
+---
+
 # DashScope
 
 ## 1. 概述

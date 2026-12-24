@@ -7,4 +7,4 @@ icon: layer-group
 了解新流云的控制台与 AI 网关，并按快速开始完成体验和接入。
 
 * [产品概述](overview.md)
-* [快速开始](onboarding.md)
+* [快速开始](onboarding/)

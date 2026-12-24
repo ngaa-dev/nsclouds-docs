@@ -1,3 +1,7 @@
+---
+icon: microphone
+---
+
 # DashScope
 
 ## 1. 概述

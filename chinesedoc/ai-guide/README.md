@@ -1,13 +1,13 @@
 ---
-icon: network-wired
 description: 了解新流云 AI 网关的模型能力、接入流程、计费规则及开发工具配置。
+icon: network-wired
 ---
 
 # AI网关
 
 新流云 AI 网关为应用提供多家服务提供商的模型接入入口。本指南围绕“发现模型、在线评估、接入应用、持续优化”的使用流程，介绍模型能力、控制台操作、计费与缓存，以及开发工具和智能体的配置方法。
 
-如需先了解平台定位、整体功能及运营管理流程，可阅读[产品文档](../product/README.md)；如需确认接口参数与响应结构，请通过侧栏 **API中心 → AI网关模型API** 查阅对应接口。
+如需先了解平台定位、整体功能及运营管理流程，可阅读[产品文档](../product/)；如需确认接口参数与响应结构，请通过侧栏 **API中心 → AI网关模型API** 查阅对应接口。
 
 ## 适用对象
 
@@ -18,19 +18,19 @@ description: 了解新流云 AI 网关的模型能力、接入流程、计费规
 
 ## 文档章节
 
-| 章节 | 主要内容 | 推荐入口 |
-| --- | --- | --- |
-| [产品概况](ai-guide-1/README.md) | AI 网关定位、核心能力及模型资源浏览方式 | [产品简介](ai-guide-1/documentation.md)、[模型广场](ai-guide-1/mo-xing-guang-chang.md) |
-| [快速入手](ai-guide-2/README.md) | 账号准备、凭证创建、首次调用与浏览器内模型评估 | [新手指引](ai-guide-2/xin-shou-zhi-yin.md)、[在线体验](ai-guide-2/zai-xian-ti-yan.md) |
-| [模型介绍](ai-guide-3/README.md) | 大语言模型与视觉语言模型的能力、限制，以及计费和语义缓存 | [大语言模型](ai-guide-3/da-yu-yan-mo-xing.md)、[视觉语言模型](ai-guide-3/shi-jue-yu-yan-mo-xing.md)、[计费说明](ai-guide-3/ji-fei-shuo-ming.md)、[语义缓存使用](ai-guide-3/yu-yi-huan-cun-shi-yong.md) |
-| [已适配工具列表](ai-guide-4/README.md) | 开发工具及智能体的模型服务配置方法 | [开发工具](ai-guide-4/kai-fa-gong-ju/README.md)、[智能体](ai-guide-4/zhi-neng-ti/README.md) |
+| 章节                     | 主要内容                         | 推荐入口                                                                                                                                                                           |
+| ---------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [产品概况](ai-guide-1/)    | AI 网关定位、核心能力及模型资源浏览方式        | [产品简介](ai-guide-1/documentation.md)、[模型广场](ai-guide-1/mo-xing-guang-chang.md)                                                                                                  |
+| [快速入手](ai-guide-2/)    | 账号准备、凭证创建、首次调用与浏览器内模型评估      | [新手指引](ai-guide-2/xin-shou-zhi-yin.md)、[在线体验](ai-guide-2/zai-xian-ti-yan.md)                                                                                                   |
+| [模型介绍](ai-guide-3/)    | 大语言模型与视觉语言模型的能力、限制，以及计费和语义缓存 | [大语言模型](ai-guide-3/da-yu-yan-mo-xing.md)、[视觉语言模型](ai-guide-3/shi-jue-yu-yan-mo-xing.md)、[计费说明](ai-guide-3/ji-fei-shuo-ming.md)、[语义缓存使用](ai-guide-3/yu-yi-huan-cun-shi-yong.md) |
+| [已适配工具列表](ai-guide-4/) | 开发工具及智能体的模型服务配置方法            | [开发工具](ai-guide-4/kai-fa-gong-ju/)、[智能体](ai-guide-4/zhi-neng-ti/)                                                                                                              |
 
 ## 推荐使用路径
 
 1. **了解与选型**：阅读产品简介，在模型广场核对能力、价格与可用状态，选择符合任务要求的模型。
 2. **体验与验证**：按新手指引准备账号，在在线体验中评估代表性输入，再创建模型调用 API Key。
 3. **接入应用**：从 API中心选择目标接口，或按已适配工具指南配置客户端，验证服务地址、模型标识、认证及响应处理。
-4. **评估与优化**：阅读计费与缓存说明，结合[用量分析与访问日志](../product/observability.md)核对调用和消费，再调整业务参数。
+4. **评估与优化**：阅读计费与缓存说明，结合[用量分析与访问日志](observability.md)核对调用和消费，再调整业务参数。
 
 ## 接入与使用说明
 
@@ -40,4 +40,4 @@ description: 了解新流云 AI 网关的模型能力、接入流程、计费规
 
 ## 相关文档
 
-[账号与账单管理指南](../account-guide/README.md)提供认证、充值、团队与账单操作说明；[生产最佳实践](../product/production.md)提供稳定性、成本和数据管理建议；遇到调用异常时，可通过[问题集合](../help-center/README.md)进行排查并准备工单材料。
+[账号与账单管理指南](../console/account-guide/)提供认证、充值、团队与账单操作说明；[生产最佳实践](production.md)提供稳定性、成本和数据管理建议；遇到调用异常时，可通过[问题集合](../help-center/)进行排查并准备工单材料。

@@ -10,12 +10,12 @@ icon: compass
 
 控制台用于管理账号认证、团队成员、预算、充值与账单，支持查询账户和费用信息。管理员可按职责分配权限并核对团队消费。
 
-详见[控制台](console.md)及[账号与账单管理指南](../account-guide/README.md)。
+详见[控制台](../console/)及[账号与账单管理指南](../console/account-guide/)。
 
 ## AI网关
 
 AI 网关连接不同服务提供商的模型，提供模型选择、在线体验、API 凭证管理、智能路由、用量统计与访问日志。开发者可通过模型 API、开发工具或智能体接入。
 
-详见[AI网关](../ai-guide/README.md)及[模型 API](../api-reference/zh/README.md)。具体协议、模型能力、价格与使用限制以对应接口说明和控制台为准。
+详见[AI网关](../ai-guide/)及[模型 API](../api-reference/zh/)。具体协议、模型能力、价格与使用限制以对应接口说明和控制台为准。
 
-首次使用请从[快速开始](onboarding.md)进入。
+首次使用请从[快速开始](onboarding/)进入。

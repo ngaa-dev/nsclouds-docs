@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # Z.AI
 
 * [Chat Completions](chat.md)

@@ -1,3 +1,7 @@
+---
+icon: microphone
+---
+
 # Z.AI
 
 ## 1. 概述
