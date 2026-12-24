@@ -32,6 +32,14 @@ Open the [**Financial Overview**](https://console.nsclouds.com/finance/overview)
 {% endstep %}
 
 {% step %}
+##### Access the AI Gateway Product
+
+Click the enabled **AI Gateway** under the Products menu to enter the AI Gateway console.
+
+<figure><img src="../.gitbook/assets/英文_进入AI网关.png" alt=""><figcaption></figcaption></figure>
+{% endstep %}
+
+{% step %}
 **Create an API Key**
 
 To use the API, open [**API Keys**](https://console.nsclouds.com/aillm/api-keys) and create an API Key.

@@ -1,13 +1,30 @@
 ---
 icon: cursor
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Cursor
 
-## <img src="../../../.gitbook/assets/cursor-logo.png" alt="Cursor official logo" width="32" data-size="line"> Cursor
+## &#x20;Cursor
 
 ## Cursor AI Setup
 

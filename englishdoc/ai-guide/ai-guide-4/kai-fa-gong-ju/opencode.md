@@ -1,14 +1,30 @@
 ---
 icon: terminal
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # OpenCode
 
-## <img src="../../../.gitbook/assets/opencode-logo.png" alt="OpenCode official logo" width="32" data-size="line"> OpenCode
-
+## &#x20;OpenCode
 
 OpenCode is an open-source AI coding assistant available through a terminal, web interface, and other clients.
 

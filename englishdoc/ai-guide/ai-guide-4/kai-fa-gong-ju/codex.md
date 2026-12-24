@@ -1,13 +1,30 @@
 ---
 icon: openai
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Codex
 
-## <img src="../../../.gitbook/assets/codex-logo.png" alt="Codex official logo" width="32" data-size="line"> Codex
+## &#x20;Codex
 
 Codex is an AI coding assistant from OpenAI. It communicates with models through the Responses protocol, which NSCloud AI Gateway supports natively.
 
@@ -84,22 +101,22 @@ enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "max"]
 
 ## 2. `config.toml` fields
 
-| Field                                                              | Purpose                                                                   |
-| --------------------------------------------------------------- | -------------------------------------------------------------------- |
-| `model`                                                         | Default model                                                              |
-| `model_provider`                                                | Model provider ID, matching `[model_providers.<id>]`                       |
-| `preferred_auth_method`, `forced_login_method`                   | Authenticate with an API Key and skip ChatGPT account sign-in                                        |
-| `model_reasoning_effort`                                        | Reasoning effort. Higher values use deeper reasoning, improve answer quality, and take longer                                        |
-| `show_raw_agent_reasoning`                                      | Show raw model reasoning in Codex CLI using `Ctrl + T`                    |
-| `suppress_unstable_features_warning`                            | Suppress warnings for unstable Codex features                                              |
-| `model_catalog_json`                                            | Path to the custom model catalog (`models.json`) used to load model metadata                          |
+| Field                                                            | Purpose                                                                                                                    |
+| ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `model`                                                          | Default model                                                                                                              |
+| `model_provider`                                                 | Model provider ID, matching `[model_providers.<id>]`                                                                       |
+| `preferred_auth_method`, `forced_login_method`                   | Authenticate with an API Key and skip ChatGPT account sign-in                                                              |
+| `model_reasoning_effort`                                         | Reasoning effort. Higher values use deeper reasoning, improve answer quality, and take longer                              |
+| `show_raw_agent_reasoning`                                       | Show raw model reasoning in Codex CLI using `Ctrl + T`                                                                     |
+| `suppress_unstable_features_warning`                             | Suppress warnings for unstable Codex features                                                                              |
+| `model_catalog_json`                                             | Path to the custom model catalog (`models.json`) used to load model metadata                                               |
 | In `[features]`: `standalone_web_search`                         | Enable standalone web search (**requires LLM routing and Responses protocol plus search support on the gateway instance**) |
-| In `[model_providers.nscloud]`: `name`                           | Display name of the model provider                                                           |
-| In `[model_providers.nscloud]`: `base_url`                       | NSCloud AI Gateway URL: [https://aillm.nscloud.ai/](https://aillm.nscloud.ai/)   |
-| In `[model_providers.nscloud]`: `wire_api`                       | Model communication protocol; `"responses"` selects the Responses API                         |
-| In `[model_providers.nscloud]`: `experimental_bearer_token`      | Your gateway API Key, written directly in the configuration file                                               |
-| In `[model_providers.nscloud]`: `supports_standalone_web_search` | Declare standalone web search support for the gateway provider                                              |
-| In `[desktop]`: `enabled-reasoning-efforts`                      | Reasoning effort options in the ChatGPT desktop client                                                 |
+| In `[model_providers.nscloud]`: `name`                           | Display name of the model provider                                                                                         |
+| In `[model_providers.nscloud]`: `base_url`                       | NSCloud AI Gateway URL: [https://aillm.nscloud.ai/](https://aillm.nscloud.ai/)                                             |
+| In `[model_providers.nscloud]`: `wire_api`                       | Model communication protocol; `"responses"` selects the Responses API                                                      |
+| In `[model_providers.nscloud]`: `experimental_bearer_token`      | Your gateway API Key, written directly in the configuration file                                                           |
+| In `[model_providers.nscloud]`: `supports_standalone_web_search` | Declare standalone web search support for the gateway provider                                                             |
+| In `[desktop]`: `enabled-reasoning-efforts`                      | Reasoning effort options in the ChatGPT desktop client                                                                     |
 
 ## 3. Web search
 

@@ -1,14 +1,30 @@
 ---
 icon: terminal
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # WorkBuddy / CodeBuddy
 
-## <img src="../../../.gitbook/assets/codebuddy-logo.svg" alt="WorkBuddy / CodeBuddy official logo" width="32" data-size="line"> WorkBuddy / CodeBuddy
-
+## &#x20;WorkBuddy / CodeBuddy
 
 WorkBuddy and CodeBuddy provide agent capabilities and coding assistance. It supports custom models through local configuration and connects to NSCloud AI Gateway using the OpenAI-compatible Chat Completions API.
 

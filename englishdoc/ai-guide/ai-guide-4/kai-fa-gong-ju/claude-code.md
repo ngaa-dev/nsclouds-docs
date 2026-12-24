@@ -1,13 +1,30 @@
 ---
 icon: claude
 layout:
+  width: default
   title:
     visible: false
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Claude Code
 
-## <img src="../../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code official logo" width="32" data-size="line"> Claude Code
+## &#x20;Claude Code
 
 If Claude Code is already installed, update the following environment variables. Create an API Key at [https://aillm.nscloud.ai](https://aillm.nscloud.ai). This example uses DeepSeek.
 
