@@ -1,4 +1,4 @@
-# 安全与服务条款
+# 安全与合规说明
 
 本页汇总业务接入时需要核对的数据和访问控制事项。具体权利义务见[隐私政策](../account-guide/account-guide-4/xin-liu-yun-yin-si-zheng-ce.md)与[服务条款](../account-guide/account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md)；有专项合同的业务还需核对合同约定。
 

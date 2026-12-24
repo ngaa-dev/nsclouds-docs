@@ -2,7 +2,7 @@
 icon: envelope-open
 ---
 
-# Contact Support and Submit a Ticket
+# Support Ticket Submission
 
 ## Submit a ticket
 

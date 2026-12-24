@@ -2,7 +2,7 @@
 icon: book-open
 ---
 
-# Developer Tools
+# Development Tools
 
 Connect popular development tools to NSCloud AI Gateway. Select a tool below for setup instructions.
 

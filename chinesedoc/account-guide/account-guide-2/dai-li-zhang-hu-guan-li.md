@@ -2,7 +2,7 @@
 icon: sunglasses
 ---
 
-# 代理账户
+# 代理账户管理
 
 {% hint style="info" %}
 需要实名认证的账户才能申请为代理

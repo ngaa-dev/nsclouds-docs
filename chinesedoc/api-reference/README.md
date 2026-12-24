@@ -1,6 +1,10 @@
-# API 中心
+# API中心
 
-请选择以下章节。
+API中心在文档侧栏提供模型调用及管理查询的接口参考。
 
-* [控制台 API](management-api/README.md)
-* [AI 网关模型 API](zh/README.md)
+| 接口类别 | 用途 | 凭证 |
+| --- | --- | --- |
+| [AI网关模型API](zh/README.md) | 对话、图像生成与编辑、音频转录及向量嵌入 | API Key |
+| [管理端API](management-api/README.md) | 消费明细、用量汇总及账户余额查询 | API Token |
+
+请选择对应类别，查阅协议、参数、响应及请求示例。模型 API Key 与管理端 API Token 不能互换。

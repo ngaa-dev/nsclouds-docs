@@ -37,8 +37,21 @@ def space(key, language, directory, default):
 
 
 def summary(folder):
-    """Keep the curated navigation; detailed API pages are linked by API indexes."""
-    return (ROOT / folder / 'SUMMARY.md').read_text()
+    """Append API trees as ordinary pages, rather than paid site sections."""
+    directory = ROOT / folder
+    title = 'API中心' if folder == 'chinesedoc' else 'API Center'
+    marker = f'* [{title}](api-reference/README.md)'
+    source, _, remainder = (directory / 'SUMMARY.md').read_text().partition(marker)
+    # Preserve manually maintained top-level sections following the API tree.
+    following = re.search(r'^\* \[', remainder, re.MULTILINE)
+    suffix = remainder[following.start():] if following else ''
+    entries = [marker]
+    for prefix in ('api-reference/zh', 'api-reference/management-api'):
+        for line in (directory / prefix / 'SUMMARY.md').read_text().splitlines():
+            if re.match(r'^\s*[*+-] \[', line):
+                entries.append('  ' + re.sub(
+                    r'\]\(([^\s)]+)', lambda m: '](' + prefix + '/' + m[1], line))
+    return source.rstrip() + '\n' + '\n'.join(entries) + '\n' + suffix
 
 
 def config(language):

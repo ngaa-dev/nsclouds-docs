@@ -2,7 +2,7 @@
 icon: book
 ---
 
-# Online Playground
+# Model playground
 
 The model playground provides browser-based evaluation of supported models.
 

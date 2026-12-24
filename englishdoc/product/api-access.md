@@ -1,4 +1,4 @@
-# API Access and Credentials
+# API access and credentials
 
 ## Two API and credential types
 

@@ -1,4 +1,4 @@
-# Teams and Budgets
+# Accounts, teams, and costs
 
 ## Identity and teams
 

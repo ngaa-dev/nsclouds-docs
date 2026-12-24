@@ -1,4 +1,4 @@
-# Model Factory
+# Model capabilities and selection
 
 ## Capability map
 

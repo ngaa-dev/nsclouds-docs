@@ -1,6 +1,6 @@
-# 工具接入
+# 已适配工具列表
 
-请选择以下章节。
+浏览已适配工具列表相关文档。
 
-* [开发工具](kai-fa-gong-ju/README.md)
-* [智能体](zhi-neng-ti/README.md)
+* [开发工具](kai-fa-gong-ju/)
+* [智能体](zhi-neng-ti/)

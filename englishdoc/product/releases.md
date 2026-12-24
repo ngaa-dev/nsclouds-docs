@@ -1,4 +1,4 @@
-# Changelog
+# Versions and release notes
 
 Models, gateway features, the console, and clients may change independently. Record environment, model identifier, protocol, client version, and validation date; display names alone do not establish compatibility.
 
