@@ -50,7 +50,6 @@ icon: desktop
 | 核对计费、套餐与资金准备   | [计费与商业说明](../product/billing.md)                                               |
 | 创建和维护调用凭证      | [API 接入与凭证管理](../product/api-access.md)                                        |
 | 查看用量、日志与异常     | [用量分析与访问日志](../ai-guide/observability.md)                                      |
-| 管理账号、团队与费用归属   | [账户与团队管理](governance.md)                                                       |
 | 选择模型、在线体验与工具适配 | [AI网关用户指南](../ai-guide/)                                                       |
 | 配置并调用智能路由      | [智能路由介绍](../ai-guide/routing/)、[使用教程](../ai-guide/routing/routing-tutorial.md) |
 | 控制稳定性、缓存和成本    | [最佳实践](../ai-guide/production.md)                                              |

@@ -31,7 +31,6 @@
     * [Terms and Agreements](console/account-guide/account-guide-4/README.md)
       * [NewStream Terms of Service](console/account-guide/account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md)
       * [NewStream Privacy Policy](console/account-guide/account-guide-4/xin-liu-yun-yin-si-zheng-ce.md)
-    * [Account and team management](console/governance.md)
   * [AI Gateway](ai-guide/README.md)
     * [Product Overview](ai-guide/ai-guide-1/README.md)
       * [Product Introduction](ai-guide/ai-guide-1/documentation.md)

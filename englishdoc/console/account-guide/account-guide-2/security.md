@@ -1,3 +1,7 @@
+---
+icon: shield-halved
+---
+
 # Security Settings
 
 Manage your sign-in password and account verification.

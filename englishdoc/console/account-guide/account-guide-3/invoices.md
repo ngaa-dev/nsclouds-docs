@@ -1,3 +1,7 @@
+---
+icon: file-invoice
+---
+
 # Invoice Management
 
 View the invoiceable amount, submit requests, and track invoice status.

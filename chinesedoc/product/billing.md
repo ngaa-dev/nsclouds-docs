@@ -33,7 +33,7 @@ icon: book-open
 
 ## 费用核对
 
-通过[用量分析](observability.md)检查模型消费，通过[账户与费用管理](governance.md)区分账单、交易与充值订单。对账时统一账户、币种、时区及结算状态。已有文本模型计费规则见[计费说明](../ai-guide/ai-guide-3/ji-fei-shuo-ming.md)，当前模型价格以模型工厂为准。
+通过[用量分析](observability.md)检查模型消费，通过[账户与费用管理](../console/account-guide/account-guide-3/)区分账单、交易与充值订单。对账时统一账户、币种、时区及结算状态。已有文本模型计费规则见[计费说明](../ai-guide/ai-guide-3/ji-fei-shuo-ming.md)，当前模型价格以模型工厂为准。
 
 ## 配额与结算核对
 

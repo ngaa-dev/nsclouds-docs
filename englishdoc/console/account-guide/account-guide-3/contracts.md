@@ -1,3 +1,7 @@
+---
+icon: file-contract
+---
+
 # Contract Management
 
 Access contract-related information.

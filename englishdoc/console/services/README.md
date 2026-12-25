@@ -1,3 +1,7 @@
+---
+icon: cubes
+---
+
 # Product Services
 
 Select a product from Product Services in the console.

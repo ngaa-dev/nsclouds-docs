@@ -1,3 +1,7 @@
+---
+icon: headset
+---
+
 # Support Tickets
 
 Submit issues and follow their progress.

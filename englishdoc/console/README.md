@@ -50,7 +50,6 @@ Check login status, team selection, and role permissions. Deep links are provide
 | Prices, packages, and funding       | [Billing and commercial terms](../product/billing.md)                                         |
 | Credentials                         | [API access and credentials](../product/api-access.md)                                        |
 | Usage, logs, and failures           | [Usage analytics](../ai-guide/observability.md)                                               |
-| Accounts, teams, and cost ownership | [Account and team management](governance.md)                                                  |
 | Model evaluation and tools          | [AI Gateway guide](../ai-guide/)                                                              |
 | Configure and call routers          | [Routing overview](../ai-guide/routing/), [tutorial](../ai-guide/routing/routing-tutorial.md) |
 | Reliability, caching, and cost      | [Best practices](../ai-guide/production.md)                                                   |

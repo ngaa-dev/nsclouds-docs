@@ -1,3 +1,7 @@
+---
+icon: chart-line
+---
+
 # Financial Overview
 
 View the current billing account’s available balance, spending trends, and financial summary.

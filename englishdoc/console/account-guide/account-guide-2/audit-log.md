@@ -1,3 +1,7 @@
+---
+icon: clipboard-list
+---
+
 # Audit Logs
 
 Review account activity to check when an action occurred and its result.

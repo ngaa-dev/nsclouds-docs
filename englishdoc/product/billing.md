@@ -33,7 +33,7 @@ Subscription allowances and account balance represent different resources. Confi
 
 ## Reconciliation
 
-Use [usage analytics](observability.md) to review model consumption and [account and cost management](governance.md) to distinguish bills, transactions, and recharge orders. Reconcile account, currency, time zone, and settlement status consistently. Consult [model billing](../ai-guide/ai-guide-3/ji-fei-shuo-ming.md) for existing text-model billing rules and the model catalog for current prices.
+Use [usage analytics](observability.md) to review model consumption and [account and cost management](../console/account-guide/account-guide-3/) to distinguish bills, transactions, and recharge orders. Reconcile account, currency, time zone, and settlement status consistently. Consult [model billing](../ai-guide/ai-guide-3/ji-fei-shuo-ming.md) for existing text-model billing rules and the model catalog for current prices.
 
 ## Quotas and settlement
 

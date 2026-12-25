@@ -1,3 +1,7 @@
+---
+icon: bell
+---
+
 # Message Center
 
 Read in-app notifications and follow up on related items.

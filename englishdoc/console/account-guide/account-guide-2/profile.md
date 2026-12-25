@@ -1,3 +1,7 @@
+---
+icon: user
+---
+
 # Profile
 
 View and maintain your personal information in the console.

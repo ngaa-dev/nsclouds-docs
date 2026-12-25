@@ -1,3 +1,7 @@
+---
+icon: network-wired
+---
+
 # AI Gateway
 
 Check AI Gateway status and the current billing account, then enter the model service.

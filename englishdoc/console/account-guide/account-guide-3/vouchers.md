@@ -1,3 +1,7 @@
+---
+icon: ticket
+---
+
 # Vouchers
 
 Check voucher balances, validity, and usage for the current billing account.

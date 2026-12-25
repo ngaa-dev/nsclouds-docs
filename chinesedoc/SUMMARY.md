@@ -31,7 +31,6 @@
     * [条款与协议](console/account-guide/account-guide-4/README.md)
       * [新流云服务条款](console/account-guide/account-guide-4/xin-liu-yun-fu-wu-tiao-kuan.md)
       * [新流云隐私政策](console/account-guide/account-guide-4/xin-liu-yun-yin-si-zheng-ce.md)
-    * [账户与团队管理](console/governance.md)
   * [AI网关](ai-guide/README.md)
     * [产品概况](ai-guide/ai-guide-1/README.md)
       * [产品简介](ai-guide/ai-guide-1/documentation.md)
