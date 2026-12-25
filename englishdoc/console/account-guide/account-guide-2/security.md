@@ -1,0 +1,9 @@
+# Security Settings
+
+Manage your sign-in password and account verification.
+
+Entry: [NSCloud Console](https://console.nsclouds.com/account/security) (sign-in required).
+
+1. Open Account & Security → Security Settings.
+2. Select the password or verification item to update and complete the requested verification.
+3. Confirm success before using the updated sign-in information.

@@ -4,6 +4,17 @@ icon: desktop
 
 # Console
 
+
+## Console operation guides
+
+Sign in to [NSCloud Console](https://console.nsclouds.com/) and select the intended personal or team billing account.
+
+* [Account Management](account-guide/account-guide-2/)
+* [Billing Management](account-guide/account-guide-3/)
+* [Product Services](services/)
+* [Support Tickets](tickets.md)
+* [Message Center](messages.md)
+
 ## Navigate by task
 
 After signing in to the [console](https://console.nscloud.ai/), confirm your account and team context. Visible menus and available actions can depend on role, permissions, and service activation.

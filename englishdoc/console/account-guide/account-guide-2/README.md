@@ -11,3 +11,7 @@ Browse the account management documentation.
 * [Team Management](tuan-dui-guan-li.md)
 * [Team Budget Management](tuan-dui-yu-suan-guan-li.md)
 * [Agent Account Management](dai-li-zhang-hu-guan-li.md)
+
+* [Profile](profile.md)
+* [Security Settings](security.md)
+* [Audit Logs](audit-log.md)

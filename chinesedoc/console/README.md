@@ -4,6 +4,17 @@ icon: desktop
 
 # 控制台
 
+
+## 控制台操作手册
+
+登录 [NSCloud 控制台](https://console.nsclouds.com/)，先确认当前个人或团队计费账户。
+
+* [账号管理](account-guide/account-guide-2/)
+* [账单管理](account-guide/account-guide-3/)
+* [产品服务](services/)
+* [支持工单](tickets.md)
+* [消息中心](messages.md)
+
 ## 按任务认识控制台
 
 登录 [NSCloud 控制台](https://console.nscloud.ai/) 后，先确认当前账号与团队上下文。菜单可见性及可操作项可能受身份、权限和服务开通状态影响。
