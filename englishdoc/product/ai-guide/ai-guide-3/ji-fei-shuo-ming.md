@@ -19,13 +19,11 @@ Token prices vary by model. See [Model catalog](https://console.nsclouds.com/ail
 
 <figure><img src="../../../.gitbook/assets/英——日志.png" alt=""><figcaption></figcaption></figure>
 
-**Basic Log Information** deepseek-v4.1-flash-large2 Token count: 319K (319K + 207K + 27K), cached token count = 256K Original input tokens = 319K, output tokens = 207K, cached tokens = 256K.
+**Basic Log Information** deepseek-v4.1-flash-large2 Token count: 31.1K (3.9K + 207 + 27K) Original input tokens = 3.9K, output tokens = 207, cached tokens = 27K.
 
-**Calculation Process** Input price: ¥0.001200 / 1M tokens Output price: ¥0.004000 / 1M tokens Cache read price: ¥0.002400 / 1M tokens
+**Calculation Process** Input price: ¥0.20 / 1M tokens Output price: ¥1.00 / 1M tokens Cache read price: ¥0.0365 / 1M tokens
 
-(319K input tokens / 1M tokens) × ¥0.001200 + (256K cached tokens / 1M tokens) × ¥0.002400
-
-(207K output tokens / 1M tokens) × ¥0.004000 = ¥0.0009972
+(3.9K input tokens / 1M tokens) × ¥0.20 + (207 output tokens / 1M tokens) × ¥1.00 + (27K cached tokens / 1M tokens) × ¥0.0365 = ¥0.001972
 
 ## Billing rules
 
