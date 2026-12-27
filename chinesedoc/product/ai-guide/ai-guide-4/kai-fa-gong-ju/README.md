@@ -1,0 +1,9 @@
+---
+icon: terminal
+---
+
+# 开发工具
+
+支持多种热门开发工具接入新流云 AI 网关，选择下方工具查看详细接入教程。
+
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-type="content-ref"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><img src="../../../../.gitbook/assets/cursor-logo.png" alt="Cursor Logo" data-size="original"></td><td>Cursor</td><td>开发工具</td><td><a href="cursor.md">cursor.md</a></td><td><a href="cursor.md">cursor.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/vscode-logo.png" alt="VS Code Logo" data-size="original"></td><td>Vscode</td><td>开发工具</td><td><a href="vscode.md">vscode.md</a></td><td><a href="vscode.md">vscode.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/zed-logo.png" alt="Zed Logo" data-size="original"></td><td>Zed</td><td>开发工具</td><td><a href="zed.md">zed.md</a></td><td><a href="zed.md">zed.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/claude-code-logo.svg" alt="Claude Code Logo" data-size="original"></td><td>Claude Code</td><td>开发工具</td><td><a href="claude-code.md">claude-code.md</a></td><td><a href="claude-code.md">claude-code.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/codex-logo.png" alt="Codex Logo" data-size="original"></td><td>Codex</td><td>开发工具</td><td><a href="codex.md">codex.md</a></td><td><a href="codex.md">codex.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/opencode-logo.png" alt="OpenCode Logo" data-size="original"></td><td>OpenCode</td><td>开发工具</td><td><a href="opencode.md">opencode.md</a></td><td><a href="opencode.md">opencode.md</a></td></tr><tr><td><img src="../../../../.gitbook/assets/codebuddy-logo.svg" alt="WorkBuddy / CodeBuddy Logo" data-size="original"></td><td>WorkBuddy / CodeBuddy</td><td>开发工具</td><td><a href="workbuddy-codebuddy.md">workbuddy-codebuddy.md</a></td><td><a href="workbuddy-codebuddy.md">workbuddy-codebuddy.md</a></td></tr></tbody></table>

@@ -20,7 +20,7 @@ icon: comments
 {% step %}
 **实名认证**
 
-访问[**实名认证页面**](https://console.nsclouds.com/account/certification)，完成个人或企业认证。具体请参见[**实名认证**](../../console/account-guide/account-guide-2/shi-ming-ren-zheng.md)。
+访问[**实名认证页面**](https://console.nsclouds.com/account/certification)，完成个人或企业认证。具体请参见[**实名认证**](../console/account-guide-2/shi-ming-ren-zheng.md)。
 {% endstep %}
 
 {% step %}

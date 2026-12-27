@@ -9,16 +9,16 @@ NSCloud（新流云）面向开发者与企业提供 AI 模型接入及使用管
 
 ## 按任务查找文档
 
-| 您的目标           | 推荐入口                                                                   |
-| -------------- | ---------------------------------------------------------------------- |
-| 了解平台定位、能力与应用场景 | [产品简介](ai-guide/ai-guide-1/documentation.md)                           |
-| 准备账号并完成首次调用    | [新手入门](product/onboarding/)                                            |
-| 查找模型与能力        | [模型广场](ai-guide/ai-guide-1/mo-xing-guang-chang.md)                     |
-| 在浏览器中体验模型      | [在线体验](ai-guide/ai-guide-2/zai-xian-ti-yan.md)                         |
-| 了解并使用智能路由      | [智能路由](ai-guide/routing/)、[使用教程](ai-guide/routing/routing-tutorial.md) |
-| 配置开发工具或智能体     | [已适配工具列表](ai-guide/ai-guide-4/)                                        |
-| 管理认证、团队、账户与账单  | [账号与账单管理指南](console/account-guide/)                                    |
-| 排查问题或提交工单      | [帮助中心](help-center/)                                                   |
+| 您的目标           | 推荐入口                                                                                   |
+| -------------- | -------------------------------------------------------------------------------------- |
+| 了解平台定位、能力与应用场景 | [产品简介](product/ai-guide/ai-guide-1/documentation.md)                                   |
+| 准备账号并完成首次调用    | [新手入门](product/onboarding/)                                                            |
+| 查找模型与能力        | [模型广场](product/ai-guide/ai-guide-1/mo-xing-guang-chang.md)                             |
+| 在浏览器中体验模型      | [在线体验](product/ai-guide/ai-guide-2/zai-xian-ti-yan.md)                                 |
+| 了解并使用智能路由      | [智能路由](product/ai-guide/routing/)、[使用教程](product/ai-guide/routing/routing-tutorial.md) |
+| 配置开发工具或智能体     | [已适配工具列表](product/ai-guide/ai-guide-4/)                                                |
+| 管理认证、团队、账户与账单  | [账号与账单管理指南](console/account-guide/)                                                    |
+| 排查问题或提交工单      | [帮助中心](help-center/)                                                                   |
 
 ## API 文档
 

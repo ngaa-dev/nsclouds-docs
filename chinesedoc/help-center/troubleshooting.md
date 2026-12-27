@@ -44,12 +44,12 @@ HTTP 状态与业务错误码（如有）：
 
 ## 参考与支持入口
 
-| 需要          | 入口                                                                 |
-| ----------- | ------------------------------------------------------------------ |
-| 理解术语或凭证差异   | [术语表](glossary.md)                                                 |
-| 查找常见问题      | [FAQ](help-center.md)                                              |
-| 排查路由结果或路由调用 | [智能路由教程](../ai-guide/routing/routing-tutorial.md)                  |
-| 获取现有工单提交方式  | [问题工单提交](wen-ti-gong-dan-ti-jiao.md)                               |
-| 核对版本与升级影响   | [版本与更新日志](../product/releases.md)、[迁移指南](../ai-guide/migration.md) |
+| 需要          | 入口                                                                         |
+| ----------- | -------------------------------------------------------------------------- |
+| 理解术语或凭证差异   | [术语表](glossary.md)                                                         |
+| 查找常见问题      | [FAQ](help-center.md)                                                      |
+| 排查路由结果或路由调用 | [智能路由教程](../product/ai-guide/routing/routing-tutorial.md)                  |
+| 获取现有工单提交方式  | [问题工单提交](wen-ti-gong-dan-ti-jiao.md)                                       |
+| 核对版本与升级影响   | [版本与更新日志](../product/releases.md)、[迁移指南](../product/ai-guide/migration.md) |
 
 支持渠道以当前控制台及工单页面为准；响应时间与专项服务范围以适用合同为准。
