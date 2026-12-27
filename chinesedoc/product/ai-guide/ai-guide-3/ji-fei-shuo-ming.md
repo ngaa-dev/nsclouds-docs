@@ -19,19 +19,15 @@ icon: cubes
 
 <figure><img src="../../../.gitbook/assets/中——日志.png" alt=""><figcaption></figcaption></figure>
 
-#### 日志基础信息
+##### 日志基础信息
 
-deepseek-v4.1-flash-large2 词元数：319K（319K + 207K + 27K），缓存词元数 = 256K&#x20;
+deepseek-v4.1-flash-large2 词元数：31.1K（3.9K + 207 + 27K） 原始输入 token = 3.9K，输出 token = 207，缓存词元 = 27K。
 
-原始输入 token=319K，输出 token=207K，缓存词元 256K。
+##### 计算过程
 
-#### 计算过程
+输入价格：¥0.20 / 1M tokens 输出价格：¥1.00 / 1M tokens 缓存读取价格：¥0.0365 / 1M tokens
 
-输入价格：¥0.001200 / 1M tokens 输出价格：¥0.004000 / 1M tokens 缓存读取价格：¥0.002400 / 1M tokens
-
-输入 319K tokens / 1M tokens × ¥0.001200 + 缓存 256K tokens / 1M tokens × ¥0.002400
-
-输出 207K tokens / 1M tokens × ¥0.004000 = ¥0.0009972
+输入 3.9K tokens ÷ 1M × ¥0.20 x 输出 207 tokens ÷ 1M × ¥1.00 x 缓存 27K tokens ÷ 1M × ¥0.0365 = ¥0.001972
 
 
 
