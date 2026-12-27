@@ -11,3 +11,5 @@ icon: user
 1. 进入「账号与安全 → 个人资料」。
 2. 核对账号信息，修改需要更新的资料后保存。
 3. 重新查看页面，确认修改已生效。
+
+<figure><img src="../../../.gitbook/assets/微信图片_20261225120220_5_45.png" alt=""><figcaption></figcaption></figure>

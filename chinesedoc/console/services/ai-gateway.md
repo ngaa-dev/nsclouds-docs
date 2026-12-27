@@ -13,3 +13,5 @@ icon: network-wired
 3. 开通后进入 AI 网关，使用模型、对话、API Keys、用量及日志等功能。
 
 [AI 网关用户指南](../../ai-guide/)
+
+<figure><img src="../../.gitbook/assets/微信图片_20261225175707_13_45.png" alt=""><figcaption></figcaption></figure>

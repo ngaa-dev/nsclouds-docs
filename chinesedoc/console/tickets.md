@@ -13,3 +13,5 @@ icon: headset
 3. 在工单列表打开详情，查看状态与回复，按需补充信息。
 
 建议提供发生时间、受影响产品及脱敏后的错误信息，不要提交密码或 API 密钥。
+
+<figure><img src="../.gitbook/assets/微信图片_20261225182732_14_45.png" alt=""><figcaption></figcaption></figure>

@@ -23,3 +23,4 @@ icon: users
 * **只读成员**\
   只能访问自己创建的资源，无法查看或管理其他团队成员创建的资源
 
+<figure><img src="../../../.gitbook/assets/团队管理.png" alt=""><figcaption></figcaption></figure>
