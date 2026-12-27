@@ -20,7 +20,7 @@ Open the registration link in your email and set a password to complete registra
 {% step %}
 **Identity Verification**
 
-Open [**Identity Verification**](https://console.nsclouds.com/account/certification) and complete personal or enterprise verification. See [**Identity Verification**](../../console/account-guide/account-guide-2/shi-ming-ren-zheng.md).
+Open [**Identity Verification**](https://console.nsclouds.com/account/certification) and complete personal or enterprise verification. See [**Identity Verification**](../console/account-guide-2/shi-ming-ren-zheng.md).
 {% endstep %}
 
 {% step %}

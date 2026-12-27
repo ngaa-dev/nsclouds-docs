@@ -44,12 +44,12 @@ Never include full API Keys, API Tokens, passwords, or sensitive payment informa
 
 ## Reference and support
 
-| Need                              | Entry                                                                          |
-| --------------------------------- | ------------------------------------------------------------------------------ |
-| Terms and credential distinctions | [Glossary](glossary.md)                                                        |
-| Common questions                  | [FAQ](help-center.md)                                                          |
-| Routing decisions or invocation   | [Routing tutorial](../ai-guide/routing/routing-tutorial.md)                    |
-| Ticket submission                 | [Support tickets](wen-ti-gong-dan-ti-jiao.md)                                  |
-| Version and upgrade impact        | [Release notes](../product/releases.md), [migration](../ai-guide/migration.md) |
+| Need                              | Entry                                                                                  |
+| --------------------------------- | -------------------------------------------------------------------------------------- |
+| Terms and credential distinctions | [Glossary](glossary.md)                                                                |
+| Common questions                  | [FAQ](help-center.md)                                                                  |
+| Routing decisions or invocation   | [Routing tutorial](../product/ai-guide/routing/routing-tutorial.md)                    |
+| Ticket submission                 | [Support tickets](wen-ti-gong-dan-ti-jiao.md)                                          |
+| Version and upgrade impact        | [Release notes](../product/releases.md), [migration](../product/ai-guide/migration.md) |
 
 Use current console and ticket channels. Applicable contracts define response commitments and special support scope.
