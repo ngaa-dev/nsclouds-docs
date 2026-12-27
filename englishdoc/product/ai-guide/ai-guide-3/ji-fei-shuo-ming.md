@@ -17,6 +17,16 @@ Total cost = input tokens × input unit price + output tokens × output unit pri
 Token prices vary by model. See [Model catalog](https://console.nsclouds.com/aillm/model) for current prices.
 {% endhint %}
 
+<figure><img src="../../../.gitbook/assets/英——日志.png" alt=""><figcaption></figcaption></figure>
+
+**Basic Log Information** deepseek-v4.1-flash-large2 Token count: 319K (319K + 207K + 27K), cached token count = 256K Original input tokens = 319K, output tokens = 207K, cached tokens = 256K.
+
+**Calculation Process** Input price: ¥0.001200 / 1M tokens Output price: ¥0.004000 / 1M tokens Cache read price: ¥0.002400 / 1M tokens
+
+(319K input tokens / 1M tokens) × ¥0.001200 + (256K cached tokens / 1M tokens) × ¥0.002400
+
+(207K output tokens / 1M tokens) × ¥0.004000 = ¥0.0009972
+
 ## Billing rules
 
 * Requests that do not reach the model, including invalid parameters, authentication failures, or rate limiting, are not billed.
