@@ -27,7 +27,7 @@ deepseek-v4.1-flash-large2 词元数：31.1K（3.9K + 207 + 27K） 原始输入 
 
 输入价格：¥0.20 / 1M tokens 输出价格：¥1.00 / 1M tokens 缓存读取价格：¥0.0365 / 1M tokens
 
-输入 3.9K tokens ÷ 1M × ¥0.20 x 输出 207 tokens ÷ 1M × ¥1.00 x 缓存 27K tokens ÷ 1M × ¥0.0365 = ¥0.001972
+输入 3.9K tokens ÷ 1M × ¥0.20 + 输出 207 tokens ÷ 1M × ¥1.00 + 缓存 27K tokens ÷ 1M × ¥0.0365 = ¥0.001972
 
 
 
