@@ -13,3 +13,5 @@ Entry: [NSCloud Console](https://console.nsclouds.com/services/ai-gateway) (sign
 3. Once enabled, enter AI Gateway to access models, chat, API Keys, usage, and logs.
 
 [AI Gateway user guide](../../ai-guide/)
+
+<figure><img src="../../../.gitbook/assets/微信图片_20261228103940_19_45.png" alt=""><figcaption></figcaption></figure>

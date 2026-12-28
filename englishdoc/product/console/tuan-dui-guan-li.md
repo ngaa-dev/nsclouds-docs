@@ -22,3 +22,5 @@ Accounts are personal by default. To upgrade, open [Team Management](https://con
   Can access NSCloud AI Gateway account resources, except member management and billing.
 * **Read-only member**\
   Can access only their own resources and cannot view or manage other team members' resources.
+
+<figure><img src="../../.gitbook/assets/微信图片_20261228114359_25_45.png" alt=""><figcaption></figcaption></figure>

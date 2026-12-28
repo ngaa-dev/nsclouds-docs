@@ -13,3 +13,5 @@ Entry: [NSCloud Console](https://console.nsclouds.com/tickets) (sign-in required
 3. Open the ticket details to review status and replies and add information as needed.
 
 Include the time, affected product, and redacted error details. Do not include passwords or API keys.
+
+<figure><img src="../../.gitbook/assets/微信图片_20261228115736_26_45.png" alt=""><figcaption></figcaption></figure>
