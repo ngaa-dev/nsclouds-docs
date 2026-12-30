@@ -15,7 +15,7 @@ GET 或 POST `/open-api/account/v1/balance`
 
 ## 请求参数
 
-无业务请求参数。GET 直接请求接口地址且不携带请求体；POST 发送空 JSON 对象 `{}`。传入 `app_key_id`、分页、时间或其他参数时返回业务码 `400`。
+无业务请求参数。GET 直接请求接口地址且不携带请求体；POST 发送空 JSON 对象 `{}`。传入 `subjectType`、`app_key_id`、分页、时间或其他参数时返回业务码 `400`。
 
 ## 返回参数
 

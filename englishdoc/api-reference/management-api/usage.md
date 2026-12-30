@@ -5,7 +5,7 @@ description: Review request counts, settlements, and spending by API Key, hour, 
 
 # Query usage summaries
 
-Return request counts, settlement counts, and total spending grouped by the selected hour or calendar day, API Key, and currency. When `app_key_id` is omitted, each API Key is listed separately.
+Return request counts, settlement counts, and total spending grouped by the selected hour or calendar day and API Key. When `app_key_id` is omitted, each API Key is listed separately.
 
 ## Endpoint
 
@@ -20,6 +20,7 @@ GET or POST `/open-api/ai/v1/billing/usage`
 | `granularity` | string | No | `HOUR` or `DAY` (default). Values must be uppercase; other values return business code `400`. |
 | `startTime` | string | No | Inclusive start in the API time zone, formatted as `yyyy-MM-dd HH:mm:ss`. |
 | `endTime` | string | No | Exclusive end, using the same format and time zone as the start. |
+| `subjectType` | string | No | `PERSONAL` queries your own account; `TEAM` queries the active team you administer. Leave blank to follow [account scope](README.md#account-scope). |
 | `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all API Keys in the current account. |
 
 ## Response fields

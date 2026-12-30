@@ -29,10 +29,12 @@ The Console API connects request-level records, periodic usage, and shared accou
 
 ## Account scope
 
-| Identity at the time of the request                           | Account queried                      |
+| Identity at the time of the request                           | Account queried when subject is omitted                      |
 | ------------------------------------------------------------- | ------------------------------------ |
 | Administrator of the current team                             | The current team's financial account |
 | User without a team, regular team member, or read-only member | The user's own financial account     |
+
+Consumption records and usage summaries accept the optional string `subjectType`. Use `PERSONAL` for the Token user’s own financial account or `TEAM` for the active team they currently administer. Explicit team queries without team administration permission return business code `403`. Each request queries one account; query personal and team consumption separately. Omitted, empty, whitespace-only, and JSON `null` values select the account using the table above. The balance endpoint always follows that table.
 
 Historical queries also use your identity at the time of the API request. After a team or role change, subsequent requests use the new account scope. Consumption records and usage summaries cover all API Keys in that account. To filter by a specific Key, supply its public identifier as `app_key_id`. Balance queries return the account's shared funds.
 

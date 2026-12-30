@@ -19,10 +19,11 @@ GET or POST `/open-api/ai/v1/billing/consumptions`
 | --- | --- | --- | --- |
 | `startTime` | string | No | Inclusive start in the API time zone, formatted as `yyyy-MM-dd HH:mm:ss`. |
 | `endTime` | string | No | Exclusive end, using the same format and time zone as the start. |
-| `requestId` | string | No | Unique request identifier; 1–128 characters, case-sensitive exact match. |
+| `requestId` | string | No | Unique client request identifier; 1–128 characters, case-sensitive exact match. |
+| `subjectType` | string | No | `PERSONAL` queries your own account; `TEAM` queries the active team you administer. Leave blank to follow [account scope](README.md#account-scope). |
 | `app_key_id` | string | No | Public API Key identifier; 1–128 characters, case-sensitive exact match. Omit to query all API Keys in the current account. |
 
-With `requestId`, you can omit both times to locate a request across all available consumption history in the current account. Omitting `startTime` searches back to the start of available data; an explicit start filters from that point, and spans longer than 7 days are allowed. Omitting `endTime` uses the current time minus 10 minutes; an explicit end must also be within that boundary. The start must precede the end. If `app_key_id` is also provided, both identifiers must match. No match returns an empty list.
+With `requestId`, you can omit both times to find settlement records matching that client request ID across all available consumption history in the current account. Omitting `startTime` searches back to the start of available data; an explicit start filters from that point, and queries may exceed both the 3-hour span and the regular history window. Omitting `endTime` uses the current time minus 10 minutes; an explicit end must also be within that boundary. The start must precede the end. If `app_key_id` is also provided, both identifiers must match. No match returns an empty list.
 
 Without `requestId`, the default range, 60-day boundary, and maximum span in [time limits](request.md#time-zones-and-query-limits) apply.
 
@@ -32,7 +33,7 @@ Fields below are in `data.list[]`. Billing and usage details are nested in `bill
 
 | Name | Type | Description |
 | --- | --- | --- |
-| `requestId` | string | Unique model call identifier for reconciliation. |
+| `requestId` | string or null | Client request ID. |
 | `apiKeyId` | string or null | API Key identifier corresponding to `app_key_id`; null when absent from historical data. |
 | `apiKeyAlias` | string or null | Key alias at the time of the call; null if unknown. |
 | `model` | string | Model name. |

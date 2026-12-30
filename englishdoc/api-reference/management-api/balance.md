@@ -15,7 +15,7 @@ GET or POST `/open-api/account/v1/balance`
 
 ## Request parameters
 
-This endpoint does not accept business parameters. GET requests use the endpoint directly with no body. POST requests send an empty JSON object `{}`. Supplying `app_key_id`, pagination, times, or any other parameters returns business code `400`.
+This endpoint does not accept business parameters. GET requests use the endpoint directly with no body. POST requests send an empty JSON object `{}`. Supplying `subjectType`, `app_key_id`, pagination, times, or any other parameters returns business code `400`.
 
 ## Response fields
 

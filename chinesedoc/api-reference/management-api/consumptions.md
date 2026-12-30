@@ -19,10 +19,11 @@ GET 或 POST `/open-api/ai/v1/billing/consumptions`
 | --- | --- | --- | --- |
 | `startTime` | string | 否 | 起点，包含。使用接口时区，格式为 `yyyy-MM-dd HH:mm:ss` |
 | `endTime` | string | 否 | 终点，不包含。格式与时区同起点 |
-| `requestId` | string | 否 | 请求唯一标识。1–128 个字符，区分大小写，精确匹配 |
+| `requestId` | string | 否 | 客户端请求唯一标识。1–128 个字符，区分大小写，精确匹配 |
+| `subjectType` | string | 否 | `PERSONAL` 查询本人，`TEAM` 查询当前管理的有效团队。留空按[查询账户](README.md#查询账户)规则选择账户 |
 | `app_key_id` | string | 否 | API Key 的公开标识。1–128 个字符，区分大小写，精确匹配。省略时查询当前账户下全部 Key |
 
-指定 `requestId` 时，可以省略两个时间参数，直接在当前账户已开放的全部历史明细中定位该笔请求。省略 `startTime` 可查至数据开放起点，传入时按指定起点筛选，允许跨度超过 7 天。省略 `endTime` 时取当前时间减 10 分钟，显式终点也须在此边界以内。起点须早于终点。同时传入 `app_key_id` 时，两项都须匹配，无匹配返回空列表。
+指定 `requestId` 时，可以省略两个时间参数，直接在当前账户已开放的全部历史明细中查询匹配该客户端请求 ID 的结算记录。省略 `startTime` 可查至数据开放起点，传入时按指定起点筛选，可跨越 3 小时及常规历史窗口。省略 `endTime` 时取当前时间减 10 分钟，显式终点也须在此边界以内。起点须早于终点。同时传入 `app_key_id` 时，两项都须匹配，无匹配返回空列表。
 
 ## 返回参数
 
@@ -30,7 +31,7 @@ GET 或 POST `/open-api/ai/v1/billing/consumptions`
 
 | 名称 | 类型 | 描述 |
 | --- | --- | --- |
-| `requestId` | string | 本次模型调用的唯一标识，可用于逐笔对账 |
+| `requestId` | string 或 null | 客户端请求 ID |
 | `apiKeyId` | string 或 null | API Key 标识，对应请求参数 `app_key_id`。历史记录未包含标识时为 null |
 | `apiKeyAlias` | string 或 null | 请求发生时的 Key 别名，未知为 null |
 | `model` | string | 模型名称 |

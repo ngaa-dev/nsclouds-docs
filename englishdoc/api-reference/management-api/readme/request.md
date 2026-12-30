@@ -65,8 +65,8 @@ Consumption `requestedAt` and `finishedAt`, and balance `snapshotTime`, are Unix
 
 | Rule | Consumption records without `requestId` | Usage summary (`HOUR`) | Usage summary (`DAY`, default) |
 | --- | --- | --- | --- |
-| Default interval | Latest queryable 24 hours | Latest queryable 24 complete hours | Latest queryable 7 complete calendar days |
-| Maximum span per request | 7 × 24 hours | 168 hours (7 days) | 31 calendar days |
+| Default interval | Latest queryable 1 hour | Latest queryable 1 complete hour | Latest queryable 1 complete calendar day |
+| Maximum span per request | 3 hours | 24 hours | 7 calendar days |
 | Latest end time | Current time minus 10 minutes, to the second | Current time minus 2 hours, rounded down to the hour | Midnight of the date obtained by subtracting 2 hours from the current time |
 | Time precision | Seconds | Both boundaries on the hour in the API time zone | Both boundaries at midnight in the API time zone |
 
@@ -90,7 +90,7 @@ Responses are JSON. Success requires both an HTTP 2xx status and `code=0`. An HT
 | `data.list` | array | List endpoints only. Records on this page; `[]` if none match. |
 | `data.total` | int64 | List endpoints only. Record count for consumption queries, or group count at the selected granularity for usage summaries. |
 
-Consumption `requestedAt` and `finishedAt` are Unix timestamps in milliseconds. Summary `date` uses the API time zone; see [usage response fields](usage.md#response-fields). Monetary amounts are strings with exactly 10 decimal places. Reconcile each currency separately. int64 values are normally JSON numbers; when their absolute value reaches 9,007,199,254,740,991, they are returned as decimal strings.
+Consumption `requestedAt` and `finishedAt` are Unix timestamps in milliseconds. Summary `date` uses the API time zone; see [usage response fields](usage.md#response-fields). Monetary amounts are strings with exactly 10 decimal places. All three endpoints return the global display currency configured at query time. Changing this configuration does not perform exchange-rate conversion. int64 values are normally JSON numbers; when their absolute value reaches 9,007,199,254,740,991, they are returned as decimal strings.
 
 Keep account identity, granularity, filters, and time boundaries consistent across pages. Historical results may be updated later.
 

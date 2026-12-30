@@ -11,7 +11,7 @@ GET 或 POST `/open-api/ai/v1/billing/usage`
 
 ## 接口描述
 
-按所选的小时或自然日、API Key 和币种分组，返回各组的请求数、结算笔数和消费总额。省略 `app_key_id` 时，各 Key 分别列出。
+按所选的小时或自然日、API Key 分组，返回各组的请求数、结算笔数和消费总额。省略 `app_key_id` 时，各 Key 分别列出。
 
 ## 请求参数
 
@@ -22,6 +22,7 @@ GET 或 POST `/open-api/ai/v1/billing/usage`
 | `granularity` | string | 否  | 汇总粒度。`HOUR` 按小时，`DAY` 按天，默认 `DAY`。使用大写，其他值返回业务码 `400` |
 | `startTime`   | string | 否  | 起点，包含。使用接口时区，格式为 `yyyy-MM-dd HH:mm:ss`                |
 | `endTime`     | string | 否  | 终点，不包含。格式与时区同起点                                       |
+| `subjectType` | string | 否 | `PERSONAL` 查询本人，`TEAM` 查询当前管理的有效团队。留空按[查询账户](README.md#查询账户)规则选择账户 |
 | `app_key_id`  | string | 否  | API Key 的公开标识。1–128 个字符，区分大小写，精确匹配。省略时查询当前账户下全部 Key   |
 
 ## 返回参数
